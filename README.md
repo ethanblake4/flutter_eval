@@ -235,59 +235,38 @@ To allow access to a MethodChannel, add a `MethodChannelPermission` to the `perm
 
 ## Supported widgets and classes
 
-Currently supported widgets and classes include:
-- Widget, StatelessWidget, StatefulWidget, State;
-- ChangeNotifier, ValueNotifier, Key, BuildContext;
-- WidgetsApp, Container, Column, Row, Center;
-- Alignment, Align, AspectRatio, Baseline;
-- Radius, BorderRadius, BorderRadiusGeometry, Clip, ClipRRect;
-- SizedBox, FittedBox, FractionallySizedBox, ColoredBox;
-- Stack, Positioned, StackFit;
-- Padding, EdgeInsetsGeometry, EdgeInsets, Axis, Size;
-- Rect, Offset, Velocity;
-- MainAxisAlignment, MainAxisSize, CrossAxisAlignment;
-- AlignmentGeometry, Alignment, Constraints, BoxConstraints;
-- Color, ColorSpace, ColorSwatch, Colors, FontWeight, FontStyle;
-- MaterialApp, MaterialColor, MaterialAccentColor;
-- MaterialTapTargetSize, VisualDensity, WidgetStateProperty;
-- Theme, ThemeData, TextTheme, Directionality;
-- ButtonStyle, IconAlignment, ButtonStyleButton;
-- Decoration, BoxDecoration, BoxBorder, Border, BorderSide;
-- IconData, Icons, Icon;
-- Curve, Curves, SawTooth, Interval, Threshold, Cubic;
-- Text, TextStyle, TextEditingController, TextField;
-- TextDirection, VerticalDirection, TextBaseline
-- Scaffold, ScaffoldMessenger, AppBar, SnackBar, FloatingActionButton;
-- InkWell, TextButton, ElevatedButton, IconButton;
-- Card, Drawer, ListView, ListTile, Spacer;
-- Image, ImageProvider, NetworkImage, MemoryImage;
-- Navigator, NavigatorState, Builder;
-- PointerDeviceKind, HitTestBehavior;
-- GestureDetector, TapDownDetails, TapUpDetails;
-- LongPressStartDetails, LongPressMoveUpdateDetails, LongPressEndDetails;
-- DragStartDetails, DragUpdateDetails, DragEndDetails, DragDownDetails;
-- KeyEvent, KeyUpEvent, KeyDownEvent, KeyRepeatEvent;
-- KeyEventResult, KeyboardKey, LogicalKeyboardKey, PhysicalKeyboardKey;
-- FocusNode, FocusScopeNode, FocusHighlightMode;
-- DiagnosticsTreeStyle, DiagnosticsNode, DiagnosticsProperty;
-- DiagnosticPropertiesBuilder, DiagnosticsSerializationDelegate;
-- CupertinoDynamicColor;
+`flutter_eval` currently binds **171 classes**, **74 enums**, and **2 top-level functions** (plus 239 opaque supporting types for signature compatibility) across Flutter's core libraries:
 
-Note that some of these have only partial support.
+| Library | Support | Key bound APIs |
+| --- | --- | --- |
+| `package:flutter/widgets.dart` | Partial (broad) | `Widget`, `StatelessWidget`, `StatefulWidget`, `State`, `BuildContext`, `Element`, `GlobalKey`, `WidgetsApp`, `Container`, `Column`, `Row`, `Center`, `Stack`, `Positioned`, `Align`, `Padding`, `Expanded`, `SizedBox`, `FittedBox`, `FractionallySizedBox`, `AspectRatio`, `Baseline`, `ColoredBox`, `ClipRRect`, `LayoutBuilder`, `Builder`, `Spacer`, `Text`, `DefaultTextStyle`, `Icon`, `IconData`, `Image`, `GestureDetector`, `ListView`, `Scrollable`, `ScrollController`, `Navigator`, `NavigatorState`, `Route`, `PageRoute`, `OverlayEntry`, `MediaQuery`, `Directionality`, `FocusNode`, `FocusScopeNode`, `TextEditingController`, `WidgetStateProperty`, `runApp` |
+| `package:flutter/material.dart` | Partial | `MaterialApp`, `Scaffold`, `ScaffoldMessenger`, `AppBar`, `Drawer`, `SnackBar`, `Card`, `ListTile`, `SwitchListTile`, `FloatingActionButton`, `ElevatedButton`, `TextButton`, `IconButton`, `ButtonStyle`, `ButtonStyleButton`, `InkWell`, `TextField`, `Theme`, `ThemeData`, `TextTheme`, `MaterialPageRoute`, `Colors`, `MaterialColor`, `MaterialAccentColor`, `Icons`, `VisualDensity` |
+| `package:flutter/painting.dart` | Partial (broad) | `Alignment`, `AlignmentGeometry`, `EdgeInsets`, `EdgeInsetsGeometry`, `BorderRadius`, `BorderRadiusGeometry`, `Border`, `BoxBorder`, `BorderSide`, `ShapeBorder`, `BoxDecoration`, `Decoration`, `ColorSwatch`, `TextStyle`, `TextPainter`, `TextSpan`, `InlineSpan`, `ImageProvider`, `NetworkImage`, `MemoryImage`, `ResizeImage`, `Axis`, `AxisDirection`, `BoxFit`, `BoxShape`, `TextOverflow`, `axisDirectionToAxis` |
+| `package:flutter/foundation.dart` | Partial | `Key`, `LocalKey`, `ValueKey`, `UniqueKey`, `Listenable`, `ValueListenable`, `ChangeNotifier`, `ValueNotifier`, `Diagnosticable`, `DiagnosticsNode`, `DiagnosticsProperty`, `DiagnosticPropertiesBuilder`, `DiagnosticsSerializationDelegate`, `TextTreeConfiguration` |
+| `package:flutter/animation.dart` | Partial | `Animation`, `AnimationController`, `AnimationStatus`, `Curve`, `ParametricCurve`, `Curves`, `Cubic`, `Interval`, `SawTooth`, `Threshold`, `ElasticInCurve`, `ElasticOutCurve`, `ElasticInOutCurve` |
+| `package:flutter/gestures.dart` | Partial | `TapDownDetails`, `TapUpDetails`, `DragDownDetails`, `DragStartDetails`, `DragUpdateDetails`, `DragEndDetails`, `LongPressDownDetails`, `LongPressStartDetails`, `LongPressMoveUpdateDetails`, `LongPressEndDetails`, `Velocity` |
+| `package:flutter/services.dart` | Partial | `MethodChannel`, `MethodCall`, `MethodCodec`, `BinaryMessenger`, `KeyEvent`, `KeyDownEvent`, `KeyUpEvent`, `KeyRepeatEvent`, `KeyboardKey`, `LogicalKeyboardKey`, `PhysicalKeyboardKey` |
+| `package:flutter/rendering.dart` | Partial | `Constraints`, `BoxConstraints`, `MainAxisAlignment`, `CrossAxisAlignment`, `MainAxisSize`, `FlexFit`, `StackFit`, `HitTestBehavior` |
+| `package:flutter/scheduler.dart` | Partial | `Ticker`, `TickerFuture`, `TickerProvider` |
+| `package:flutter/cupertino.dart` | Minimal | `CupertinoDynamicColor` |
+| `dart:ui` | Partial | `Color`, `Offset`, `Size`, `Rect`, `Radius`, `Canvas`, `Paint`, `Path`, `Picture`, `PictureRecorder`, `Image`, `FontWeight`, `TextDecoration`, `Locale`, `SemanticsAction`, plus 25 enums (`Clip`, `TextAlign`, `TextDirection`, `BlendMode`, `PointerDeviceKind`, etc.) |
+
+See [`.dart_eval/bindgen.yaml`](.dart_eval/bindgen.yaml) for the complete list of bound types and members. Some classes have partial member coverage, and supporting SDK types marked `opaque: true` can be passed through typed APIs without exposing their own constructors or members.
 
 ## App size measurements
 
-| App              | Initial APK size | with EvalWidget     |
-| ---------------- | ---------------- | ------------------- |
-| Flutter Counter  | 16.5 MB          | 17.9 MB (+ 1.4 MB)  |
-| Flutter Gallery  | 110.2 MB         | 110.6 MB (+ 0.4 MB) |
+| App | `arm64-v8a` Split APK | Combined APK (3 ABIs) |
+| --- | --- | --- |
+| Flutter Counter (baseline) | 14.8 MB | 42.1 MB |
+| with `EvalWidget` / `RuntimeWidget` | 25.8 MB (+11.0 MB) | 75.5 MB (+33.4 MB) |
+| with `CompilerWidget` | 30.2 MB (+15.4 MB) | 88.7 MB (+46.6 MB) |
 
-These measurements were last updated for flutter_eval v0.4.5. They do not include the size of an EVC
-bytecode file, which is typically 20-100KB (or 6-30KB zipped) and may be downloaded post-install
-rather than packaged with the app.
+These measurements were taken with `flutter_eval` v1.0.1 and Flutter 3.47.0 (`flutter build apk --release --no-tree-shake-icons`). They do not include an EVC bytecode file, which is typically 20–100 KB (or 6–30 KB gzipped) and can be downloaded at runtime rather than bundled with the app.
 
-Note these measurements are for a generated combined APK which includes multiple architectures.
-APKs downloaded from the Play Store will be about half as large in both APK size and increase.
+Notes:
+- `EvalWidget` and `RuntimeWidget` tree-shake the `dart_eval` compiler out of release builds; `CompilerWidget` includes the compiler and `package:analyzer` for on-device compilation.
+- Release builds using `flutter_eval` currently require `--no-tree-shake-icons` due to dynamic `IconData` construction, which accounts for ~1.6 MB of the APK size increase (the full `MaterialIcons-Regular.otf` font).
+- Play Store / App Store installs deliver a single architecture (comparable to the `arm64-v8a` split APK column).
 
 ## Advanced usage
 
