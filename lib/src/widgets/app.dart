@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/app.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $WidgetsApp;
@@ -46,11 +46,11 @@ import '../supporting/flutter_widgets_router.dart';
 import '../painting/text_style.dart';
 import '../sky_engine/ui/painting.dart';
 import '../supporting/flutter_widgets_localizations.dart';
-import 'package:flutter/src/widgets/navigator.dart' as bindgenNative0;
-import 'package:flutter/src/widgets/framework.dart' as bindgenNative1;
-import 'package:flutter/src/widgets/pages.dart' as bindgenNative2;
-import 'package:flutter/src/widgets/shortcuts.dart' as bindgenNative3;
-import 'package:flutter/src/widgets/actions.dart' as bindgenNative4;
+import 'package:flutter/widgets.dart' as bindgenNative0;
+import 'package:flutter/widgets.dart' as bindgenNative1;
+import 'package:flutter/widgets.dart' as bindgenNative2;
+import 'package:flutter/widgets.dart' as bindgenNative3;
+import 'package:flutter/widgets.dart' as bindgenNative4;
 
 /// dart_eval wrapper binding for [WidgetsApp]
 class $WidgetsApp implements $Instance {

@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/navigator.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -62,7 +62,6 @@ import 'package:dart_eval/stdlib/typed_data.dart'
 import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
 import 'package:dart_eval/src/eval/runtime/typed/typed_interop.dart';
-import 'package:flutter/src/widgets/overlay.dart';
 import 'package:dart_eval/stdlib/core.dart'
     hide $OverlayEntry, $Overlay, $OverlayState;
 import 'package:dart_eval/stdlib/async.dart'
@@ -72,7 +71,7 @@ import 'package:dart_eval/stdlib/typed_data.dart'
 import 'package:dart_eval/src/eval/runtime/runtime.dart';
 import './framework_wrappers.dart';
 import '../foundation/notifiers.dart';
-import 'package:flutter/src/widgets/framework.dart' as bindgenNative0;
+import 'package:flutter/widgets.dart' as bindgenNative0;
 
 /// dart_eval wrapper binding for [RouteSettings]
 class $RouteSettings implements $Instance {

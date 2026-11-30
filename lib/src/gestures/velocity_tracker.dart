@@ -23,13 +23,12 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/gestures/velocity_tracker.dart';
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $Velocity;
 import 'package:dart_eval/stdlib/async.dart' hide $Velocity;
 import 'package:dart_eval/stdlib/typed_data.dart' hide $Velocity;
-import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
 import '../sky_engine/ui/geometry.dart';
 

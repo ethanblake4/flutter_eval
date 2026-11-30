@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/framework.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -99,7 +99,7 @@ import '../supporting/flutter_foundation_diagnostics.dart';
 import '../sky_engine/ui/geometry.dart';
 import '../supporting/flutter_rendering_object.dart';
 import '../foundation/diagnostics.dart';
-import 'package:flutter/src/foundation/diagnostics.dart' as bindgenNative0;
+import 'package:flutter/foundation.dart' as bindgenNative0;
 
 /// dart_eval wrapper binding for [StatelessWidget]
 class $StatelessWidget implements StatelessWidget, $Instance {

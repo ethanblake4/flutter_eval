@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/scrollable.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $Scrollable, $ScrollableState;
@@ -50,14 +50,14 @@ import '../scheduler/ticker.dart';
 import '../supporting/flutter_widgets_scroll_position.dart';
 import '../sky_engine/ui/geometry.dart';
 import '../foundation/diagnostics.dart';
-import 'package:flutter/src/painting/basic_types.dart' as bindgenNative0;
-import 'package:flutter/src/widgets/framework.dart' as bindgenNative1;
-import 'package:flutter/src/rendering/viewport_offset.dart' as bindgenNative2;
-import 'package:flutter/src/widgets/scrollable_helpers.dart' as bindgenNative3;
-import 'package:flutter/src/gestures/recognizer.dart' as bindgenNative4;
-import 'package:flutter/src/rendering/proxy_box.dart' as bindgenNative5;
-import 'package:flutter/src/animation/curves.dart' as bindgenNative6;
-import 'package:flutter/src/widgets/scroll_position.dart' as bindgenNative7;
+import 'package:flutter/painting.dart' as bindgenNative0;
+import 'package:flutter/widgets.dart' as bindgenNative1;
+import 'package:flutter/rendering.dart' as bindgenNative2;
+import 'package:flutter/widgets.dart' as bindgenNative3;
+import 'package:flutter/gestures.dart' as bindgenNative4;
+import 'package:flutter/rendering.dart' as bindgenNative5;
+import 'package:flutter/animation.dart' as bindgenNative6;
+import 'package:flutter/widgets.dart' as bindgenNative7;
 
 /// dart_eval wrapper binding for [Scrollable]
 class $Scrollable implements $Instance {

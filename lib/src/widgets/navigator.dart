@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/navigator.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -76,7 +76,7 @@ import '../supporting/flutter_widgets_overlay.dart';
 import '../foundation/notifiers.dart';
 import '../scheduler/ticker.dart';
 import '../foundation/diagnostics.dart';
-import 'package:flutter/src/widgets/framework.dart' as bindgenNative0;
+import 'package:flutter/widgets.dart' as bindgenNative0;
 
 /// dart_eval wrapper binding for [Navigator]
 class $Navigator implements $Instance {

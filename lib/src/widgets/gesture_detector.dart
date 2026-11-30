@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/gesture_detector.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $GestureDetector;
@@ -31,7 +31,6 @@ import 'package:dart_eval/stdlib/async.dart' hide $GestureDetector;
 import 'package:dart_eval/stdlib/typed_data.dart' hide $GestureDetector;
 import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
-import 'package:flutter/src/gestures/tap.dart';
 import 'package:dart_eval/src/eval/runtime/runtime.dart';
 import 'package:dart_eval/src/eval/runtime/typed/typed_interop.dart';
 import '../gestures/tap.dart';
@@ -46,12 +45,12 @@ import '../rendering/proxy_box.dart';
 import '../supporting/flutter_gestures_recognizer.dart';
 import '../sky_engine/ui/pointer.dart';
 import '../sky_engine/ui/geometry.dart';
-import 'package:flutter/src/gestures/tap.dart' as bindgenNative0;
-import 'package:flutter/src/gestures/long_press.dart' as bindgenNative1;
-import 'package:flutter/src/gestures/drag_details.dart' as bindgenNative2;
-import 'package:flutter/src/gestures/force_press.dart' as bindgenNative3;
-import 'package:flutter/src/gestures/scale.dart' as bindgenNative4;
-import 'package:flutter/src/gestures/recognizer.dart' as bindgenNative5;
+import 'package:flutter/gestures.dart' as bindgenNative0;
+import 'package:flutter/gestures.dart' as bindgenNative1;
+import 'package:flutter/gestures.dart' as bindgenNative2;
+import 'package:flutter/gestures.dart' as bindgenNative3;
+import 'package:flutter/gestures.dart' as bindgenNative4;
+import 'package:flutter/gestures.dart' as bindgenNative5;
 
 /// dart_eval wrapper binding for [GestureDetector]
 class $GestureDetector implements $Instance {

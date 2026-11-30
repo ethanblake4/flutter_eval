@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/framework.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -92,14 +92,11 @@ import 'package:dart_eval/stdlib/typed_data.dart'
 import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
 import './flutter_foundation_diagnostics.dart';
-import 'package:flutter/src/rendering/object.dart';
 import 'package:dart_eval/src/eval/runtime/runtime.dart';
 import '../widgets/framework_wrappers.dart';
-import 'package:flutter/src/widgets/inherited_theme.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $InheritedTheme;
 import 'package:dart_eval/stdlib/async.dart' hide $InheritedTheme;
 import 'package:dart_eval/stdlib/typed_data.dart' hide $InheritedTheme;
-import 'package:flutter/src/widgets/inherited_model.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $InheritedModel;
 import 'package:dart_eval/stdlib/async.dart' hide $InheritedModel;
 import 'package:dart_eval/stdlib/typed_data.dart' hide $InheritedModel;

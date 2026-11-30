@@ -23,7 +23,6 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/material/scaffold.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -66,12 +65,12 @@ import '../sky_engine/ui/painting.dart';
 import '../supporting/flutter_gestures_recognizer.dart';
 import '../scheduler/ticker.dart';
 import '../foundation/diagnostics.dart';
-import 'package:flutter/src/widgets/framework.dart' as bindgenNative0;
-import 'package:flutter/src/painting/alignment.dart' as bindgenNative1;
-import 'package:flutter/src/gestures/recognizer.dart' as bindgenNative2;
-import 'package:flutter/src/animation/animation.dart' as bindgenNative3;
-import 'package:flutter/src/material/snack_bar.dart' as bindgenNative4;
-import 'package:flutter/src/material/banner.dart' as bindgenNative5;
+import 'package:flutter/widgets.dart' as bindgenNative0;
+import 'package:flutter/painting.dart' as bindgenNative1;
+import 'package:flutter/gestures.dart' as bindgenNative2;
+import 'package:flutter/animation.dart' as bindgenNative3;
+import 'package:flutter/material.dart' as bindgenNative4;
+import 'package:flutter/material.dart' as bindgenNative5;
 
 /// dart_eval wrapper binding for [Scaffold]
 class $Scaffold implements $Instance {

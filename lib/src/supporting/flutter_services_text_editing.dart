@@ -23,9 +23,8 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/services/text_editing.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter/material.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $TextSelection;
 import 'package:dart_eval/stdlib/async.dart' hide $TextSelection;
 import 'package:dart_eval/stdlib/typed_data.dart' hide $TextSelection;

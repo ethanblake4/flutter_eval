@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/layout_builder.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -40,9 +40,9 @@ import './framework_wrappers.dart';
 import '../rendering/box.dart';
 import '../foundation/key.dart';
 import '../foundation/diagnostics.dart';
-import 'package:flutter/src/widgets/framework.dart' as bindgenNative0;
-import 'package:flutter/src/rendering/box.dart' as bindgenNative1;
-import 'package:flutter/src/foundation/diagnostics.dart' as bindgenNative2;
+import 'package:flutter/widgets.dart' as bindgenNative0;
+import 'package:flutter/rendering.dart' as bindgenNative1;
+import 'package:flutter/foundation.dart' as bindgenNative2;
 
 /// dart_eval wrapper binding for [LayoutBuilder]
 class $LayoutBuilder implements $Instance {

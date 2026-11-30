@@ -1,3 +1,7 @@
+## 1.0.1
+- Normalize generated Flutter binding imports to public `package:flutter/<lib>.dart` barrels (fixes compatibility with newer Flutter SDKs where `package:flutter/src/foundation/change_notifier.dart` was removed).
+- Require `dart_eval: ^1.0.1` and widen `dev_dependencies` `analyzer` constraint to `>=13.3.0 <15.0.0`.
+
 ## 1.0.0
 - Upgrade to `dart_eval` 1.0.0 (typed-register bytecode runtime and register-style bridge ABI).
 - Support for Flutter 3.47.

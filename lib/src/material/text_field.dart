@@ -23,7 +23,6 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/material/text_field.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $TextField;
@@ -59,14 +58,14 @@ import '../supporting/flutter_services_mouse_cursor.dart';
 import '../supporting/flutter_widgets_scroll_physics.dart';
 import '../widgets/scroll_controller.dart';
 import '../supporting/flutter_widgets_undo_history.dart';
-import 'package:flutter/src/widgets/editable_text.dart' as bindgenNative0;
-import 'package:flutter/src/material/input_decorator.dart' as bindgenNative1;
-import 'package:flutter/src/services/text_input.dart' as bindgenNative2;
-import 'package:flutter/src/services/text_formatter.dart' as bindgenNative3;
-import 'package:flutter/src/painting/edge_insets.dart' as bindgenNative4;
-import 'package:flutter/src/gestures/recognizer.dart' as bindgenNative5;
-import 'package:flutter/src/gestures/events.dart' as bindgenNative6;
-import 'package:flutter/src/widgets/framework.dart' as bindgenNative7;
+import 'package:flutter/widgets.dart' as bindgenNative0;
+import 'package:flutter/material.dart' as bindgenNative1;
+import 'package:flutter/services.dart' as bindgenNative2;
+import 'package:flutter/services.dart' as bindgenNative3;
+import 'package:flutter/painting.dart' as bindgenNative4;
+import 'package:flutter/gestures.dart' as bindgenNative5;
+import 'package:flutter/gestures.dart' as bindgenNative6;
+import 'package:flutter/widgets.dart' as bindgenNative7;
 
 /// dart_eval wrapper binding for [TextField]
 class $TextField implements $Instance {

@@ -23,7 +23,6 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/material/switch_list_tile.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $SwitchListTile;
@@ -44,7 +43,7 @@ import '../widgets/focus_manager.dart';
 import '../painting/edge_insets.dart';
 import '../supporting/flutter_material_list_tile.dart';
 import '../painting/borders.dart';
-import 'package:flutter/src/gestures/recognizer.dart' as bindgenNative0;
+import 'package:flutter/gestures.dart' as bindgenNative0;
 
 /// dart_eval wrapper binding for [SwitchListTile]
 class $SwitchListTile implements $Instance {

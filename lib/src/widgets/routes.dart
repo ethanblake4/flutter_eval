@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/navigator.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -67,7 +67,6 @@ import './overlay.dart';
 import '../foundation/notifiers.dart';
 import '../supporting/flutter_widgets_navigator.dart';
 import 'package:dart_eval/src/eval/runtime/typed/typed_interop.dart';
-import 'package:flutter/src/widgets/routes.dart';
 import 'package:dart_eval/stdlib/core.dart'
     hide
         $OverlayRoute,

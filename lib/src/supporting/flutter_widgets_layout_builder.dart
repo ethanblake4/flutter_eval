@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/layout_builder.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -36,7 +36,6 @@ import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
 import './flutter_widgets_framework.dart';
 import 'package:dart_eval/src/eval/runtime/runtime.dart';
-import 'package:flutter/src/rendering/object.dart';
 
 /// dart_eval wrapper binding for [AbstractLayoutBuilder]
 class $AbstractLayoutBuilder<LayoutInfoType> implements $Instance {

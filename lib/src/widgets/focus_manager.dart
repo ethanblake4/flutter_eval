@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/focus_manager.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -61,9 +61,9 @@ import '../sky_engine/ui/geometry.dart';
 import '../supporting/flutter_widgets_focus_manager.dart';
 import '../foundation/diagnostics.dart';
 import '../supporting/flutter_widgets_focus_traversal.dart';
-import 'package:flutter/src/services/raw_keyboard.dart' as bindgenNative0;
-import 'package:flutter/src/services/hardware_keyboard.dart' as bindgenNative1;
-import 'package:flutter/src/widgets/focus_traversal.dart' as bindgenNative2;
+import 'package:flutter/services.dart' as bindgenNative0;
+import 'package:flutter/services.dart' as bindgenNative1;
+import 'package:flutter/widgets.dart' as bindgenNative2;
 
 /// dart_eval enum wrapper binding for [KeyEventResult]
 class $KeyEventResult implements $Instance {

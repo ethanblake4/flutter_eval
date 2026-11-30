@@ -13,6 +13,7 @@ import 'package:dart_style/dart_style.dart';
 import 'package:pub_semver/pub_semver.dart';
 
 const _outputOption = '--output=';
+final _flutterSrcImport = RegExp(r"package:flutter/src/([a-z_]+)/[^']+");
 
 Set<String>? _parseOutputAllowlist(List<String> arguments) {
   final outputs = <String>{};
@@ -106,10 +107,16 @@ Future<void> main(List<String> arguments) async {
       imports
           .putIfAbsent(path, () => {})
           .addAll(
-            directives.map(
-              (directive) =>
-                  entry.value.substring(directive.offset, directive.end),
-            ),
+            directives.map((directive) {
+              final text = entry.value.substring(
+                directive.offset,
+                directive.end,
+              );
+              return text.replaceFirstMapped(
+                _flutterSrcImport,
+                (m) => 'package:flutter/${m[1]}.dart',
+              );
+            }),
           );
       bodies
           .putIfAbsent(path, StringBuffer.new)

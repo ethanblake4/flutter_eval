@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/image.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $Image;
@@ -45,11 +45,11 @@ import '../painting/box_fit.dart';
 import '../painting/alignment.dart';
 import '../supporting/flutter_painting_decoration_image.dart';
 import '../sky_engine/ui/geometry.dart';
-import 'package:flutter/src/widgets/framework.dart' as bindgenNative0;
-import 'package:flutter/src/painting/image_stream.dart' as bindgenNative1;
-import 'package:flutter/src/painting/alignment.dart' as bindgenNative2;
-import 'package:flutter/src/painting/decoration_image.dart' as bindgenNative3;
-import 'package:flutter/src/painting/image_provider.dart' as bindgenNative4;
+import 'package:flutter/widgets.dart' as bindgenNative0;
+import 'package:flutter/painting.dart' as bindgenNative1;
+import 'package:flutter/painting.dart' as bindgenNative2;
+import 'package:flutter/painting.dart' as bindgenNative3;
+import 'package:flutter/painting.dart' as bindgenNative4;
 
 /// dart_eval wrapper binding for [Image]
 class $Image implements $Instance {

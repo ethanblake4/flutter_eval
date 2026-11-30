@@ -23,7 +23,6 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/material/button_style.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $ButtonStyle;
@@ -39,8 +38,8 @@ import './button_style_button.dart';
 import './theme_data.dart';
 import '../painting/alignment.dart';
 import '../supporting/flutter_material_ink_well.dart';
-import 'package:flutter/src/widgets/framework.dart' as bindgenNative0;
-import 'package:flutter/src/widgets/widget_state.dart' as bindgenNative1;
+import 'package:flutter/widgets.dart' as bindgenNative0;
+import 'package:flutter/widgets.dart' as bindgenNative1;
 
 /// dart_eval wrapper binding for [ButtonStyle]
 class $ButtonStyle implements $Instance {

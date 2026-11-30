@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/pages.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $PageRoute;
@@ -51,8 +51,8 @@ import 'dart:async';
 import '../supporting/flutter_widgets_routes.dart';
 import './routes.dart';
 import '../sky_engine/ui/painting.dart';
-import 'package:flutter/src/widgets/framework.dart' as bindgenNative0;
-import 'package:flutter/src/animation/animation.dart' as bindgenNative1;
+import 'package:flutter/widgets.dart' as bindgenNative0;
+import 'package:flutter/animation.dart' as bindgenNative1;
 
 /// dart_eval bridge binding for [PageRoute]
 class $PageRoute$bridge<T> extends PageRoute<T> with $Bridge<PageRoute<T>> {

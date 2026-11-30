@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/scroll_controller.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $ScrollController;
@@ -35,7 +35,7 @@ import 'package:dart_eval/src/eval/runtime/runtime.dart';
 import 'package:dart_eval/src/eval/runtime/typed/typed_interop.dart';
 import '../supporting/flutter_widgets_scroll_position.dart';
 import '../foundation/notifiers.dart';
-import 'package:flutter/src/widgets/scroll_position.dart' as bindgenNative0;
+import 'package:flutter/widgets.dart' as bindgenNative0;
 
 /// dart_eval wrapper binding for [ScrollController]
 class $ScrollController implements $Instance {

@@ -23,7 +23,6 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/material/elevated_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $ElevatedButton;
@@ -37,8 +36,8 @@ import 'dart:ui';
 import '../widgets/framework_wrappers.dart';
 import './button_style.dart';
 import './button_style_button.dart';
-import 'package:flutter/src/widgets/framework.dart' as bindgenNative0;
-import 'package:flutter/src/widgets/widget_state.dart' as bindgenNative1;
+import 'package:flutter/widgets.dart' as bindgenNative0;
+import 'package:flutter/widgets.dart' as bindgenNative1;
 
 /// dart_eval wrapper binding for [ElevatedButton]
 class $ElevatedButton implements $Instance {

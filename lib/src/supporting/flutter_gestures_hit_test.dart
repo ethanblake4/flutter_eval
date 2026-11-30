@@ -23,14 +23,13 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/gestures/hit_test.dart';
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $HitTestTarget, $HitTestEntry;
 import 'package:dart_eval/stdlib/async.dart' hide $HitTestTarget, $HitTestEntry;
 import 'package:dart_eval/stdlib/typed_data.dart'
     hide $HitTestTarget, $HitTestEntry;
-import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
 import 'package:dart_eval/src/eval/runtime/runtime.dart';
 

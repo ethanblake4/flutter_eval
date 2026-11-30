@@ -23,14 +23,13 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/rendering/viewport_offset.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $ViewportOffset;
 import 'package:dart_eval/stdlib/async.dart' hide $ViewportOffset;
 import 'package:dart_eval/stdlib/typed_data.dart' hide $ViewportOffset;
 import 'package:flutter/gestures.dart';
-import 'package:flutter/rendering.dart';
 import '../foundation/notifiers.dart';
 
 /// dart_eval wrapper binding for [ViewportOffset]

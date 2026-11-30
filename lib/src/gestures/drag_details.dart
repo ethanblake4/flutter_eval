@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/gestures/drag_details.dart';
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -44,13 +44,12 @@ import 'package:dart_eval/stdlib/typed_data.dart'
         $DragStartDetails,
         $DragUpdateDetails,
         $DragEndDetails;
-import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
 import '../supporting/flutter_gestures_gesture_details.dart';
 import '../sky_engine/ui/geometry.dart';
 import '../sky_engine/ui/pointer.dart';
 import './velocity_tracker.dart';
-import 'package:flutter/src/gestures/velocity_tracker.dart' as bindgenNative0;
+import 'package:flutter/gestures.dart' as bindgenNative0;
 
 /// dart_eval wrapper binding for [DragDownDetails]
 class $DragDownDetails implements $Instance {

@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/gestures/recognizer.dart';
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -32,10 +32,8 @@ import 'package:dart_eval/stdlib/async.dart'
     hide $DragStartBehavior, $GestureRecognizer;
 import 'package:dart_eval/stdlib/typed_data.dart'
     hide $DragStartBehavior, $GestureRecognizer;
-import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
 import 'package:dart_eval/src/eval/runtime/runtime.dart';
-import 'package:flutter/src/gestures/arena.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $GestureArenaMember;
 import 'package:dart_eval/stdlib/async.dart' hide $GestureArenaMember;
 import 'package:dart_eval/stdlib/typed_data.dart' hide $GestureArenaMember;

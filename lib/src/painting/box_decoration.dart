@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/painting/box_decoration.dart';
+import 'package:flutter/painting.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $BoxDecoration;
@@ -44,8 +44,8 @@ import '../sky_engine/ui/text.dart';
 import '../supporting/flutter_painting_box_border.dart';
 import './edge_insets.dart';
 import '../supporting/flutter_painting_decoration.dart';
-import 'package:flutter/src/painting/box_shadow.dart' as bindgenNative0;
-import 'package:flutter/src/painting/box_border.dart' as bindgenNative1;
+import 'package:flutter/painting.dart' as bindgenNative0;
+import 'package:flutter/painting.dart' as bindgenNative1;
 
 /// dart_eval wrapper binding for [BoxDecoration]
 class $BoxDecoration implements $Instance {

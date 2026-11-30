@@ -1,6 +1,6 @@
 name: flutter_eval
 description: Flutter bridge library for dart_eval, enabling creation of fully dynamic Flutter apps and widgets that can be loaded from a file or the Internet at runtime.
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/ethanblake4/flutter_eval
 
 platforms:
@@ -25,13 +25,13 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  dart_eval: ^1.0.0
+  dart_eval: ^1.0.1
   path_provider: ^2.1.0
   http: ^1.1.0
   vector_math: ^2.4.3
 
 dev_dependencies:
-  analyzer: ^13.0.0
+  analyzer: '>=13.3.0 <15.0.0'
   dart_style: ^3.1.0
   pub_semver: ^2.2.0
   flutter_test:

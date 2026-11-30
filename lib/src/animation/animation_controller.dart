@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/animation/animation_controller.dart';
+import 'package:flutter/animation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -39,8 +39,8 @@ import '../supporting/flutter_animation_animation_controller.dart';
 import 'package:dart_eval/src/eval/runtime/runtime.dart';
 import 'package:dart_eval/src/eval/runtime/typed/typed_interop.dart';
 import '../scheduler/ticker.dart';
-import 'package:flutter/src/animation/animation.dart' as bindgenNative0;
-import 'package:flutter/src/animation/curves.dart' as bindgenNative1;
+import 'package:flutter/animation.dart' as bindgenNative0;
+import 'package:flutter/animation.dart' as bindgenNative1;
 
 /// dart_eval wrapper binding for [AnimationController]
 class $AnimationController implements $Instance {

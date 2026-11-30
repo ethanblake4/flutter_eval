@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/painting/text_span.dart';
+import 'package:flutter/painting.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $TextSpan;
@@ -37,8 +37,8 @@ import './flutter_gestures_events.dart';
 import './flutter_painting_inline_span.dart';
 import './flutter_gestures_recognizer.dart';
 import '../foundation/diagnostics.dart';
-import 'package:flutter/src/painting/inline_span.dart' as bindgenNative0;
-import 'package:flutter/src/gestures/events.dart' as bindgenNative1;
+import 'package:flutter/painting.dart' as bindgenNative0;
+import 'package:flutter/gestures.dart' as bindgenNative1;
 
 /// dart_eval wrapper binding for [TextSpan]
 class $TextSpan implements $Instance {

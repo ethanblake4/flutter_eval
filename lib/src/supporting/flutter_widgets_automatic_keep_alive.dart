@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/automatic_keep_alive.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $AutomaticKeepAliveClientMixin;
@@ -33,7 +33,6 @@ import 'package:dart_eval/stdlib/typed_data.dart'
     hide $AutomaticKeepAliveClientMixin;
 import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
-import 'package:flutter/src/widgets/framework.dart';
 import 'package:dart_eval/src/eval/runtime/runtime.dart';
 
 /// Opaque dart_eval wrapper for [AutomaticKeepAliveClientMixin].

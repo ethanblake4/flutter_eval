@@ -23,7 +23,6 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/material/app.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $MaterialApp, $ThemeMode;
@@ -51,12 +50,12 @@ import '../supporting/flutter_widgets_shortcuts.dart';
 import '../supporting/flutter_widgets_actions.dart';
 import '../supporting/flutter_widgets_scroll_configuration.dart';
 import '../supporting/flutter_animation_animation_style.dart';
-import 'package:flutter/src/widgets/framework.dart' as bindgenNative0;
-import 'package:flutter/src/widgets/navigator.dart' as bindgenNative1;
-import 'package:flutter/src/material/theme.dart' as bindgenNative2;
-import 'package:flutter/src/animation/curves.dart' as bindgenNative3;
-import 'package:flutter/src/widgets/shortcuts.dart' as bindgenNative4;
-import 'package:flutter/src/widgets/actions.dart' as bindgenNative5;
+import 'package:flutter/widgets.dart' as bindgenNative0;
+import 'package:flutter/widgets.dart' as bindgenNative1;
+import 'package:flutter/material.dart' as bindgenNative2;
+import 'package:flutter/animation.dart' as bindgenNative3;
+import 'package:flutter/widgets.dart' as bindgenNative4;
+import 'package:flutter/widgets.dart' as bindgenNative5;
 
 /// dart_eval wrapper binding for [MaterialApp]
 class $MaterialApp implements $Instance {

@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/text.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $DefaultTextStyle, $Text;
@@ -42,7 +42,7 @@ import '../supporting/flutter_painting_inline_span.dart';
 import '../supporting/flutter_painting_strut_style.dart';
 import '../supporting/flutter_painting_text_scaler.dart';
 import '../sky_engine/ui/painting.dart';
-import 'package:flutter/src/painting/text_painter.dart' as bindgenNative0;
+import 'package:flutter/painting.dart' as bindgenNative0;
 
 /// dart_eval wrapper binding for [DefaultTextStyle]
 class $DefaultTextStyle implements $Instance {

@@ -23,14 +23,13 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/rendering/viewport.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $ScrollCacheExtent;
 import 'package:dart_eval/stdlib/async.dart' hide $ScrollCacheExtent;
 import 'package:dart_eval/stdlib/typed_data.dart' hide $ScrollCacheExtent;
 import 'package:flutter/gestures.dart';
-import 'package:flutter/rendering.dart';
 
 /// dart_eval wrapper binding for [ScrollCacheExtent]
 class $ScrollCacheExtent implements $Instance {

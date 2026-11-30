@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/painting/text_style.dart';
+import 'package:flutter/painting.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $TextStyle;
@@ -39,7 +39,7 @@ import '../sky_engine/ui/text.dart';
 import '../supporting/ui.dart';
 import './basic_types.dart';
 import '../supporting/flutter_painting_basic_types.dart';
-import 'package:flutter/src/painting/text_scaler.dart' as bindgenNative0;
+import 'package:flutter/painting.dart' as bindgenNative0;
 
 /// dart_eval wrapper binding for [TextStyle]
 class $TextStyle implements $Instance {

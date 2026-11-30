@@ -23,7 +23,6 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/material/page.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -49,8 +48,8 @@ import '../animation/curves.dart';
 import '../animation/animation_controller.dart';
 import '../supporting/flutter_physics_simulation.dart';
 import 'dart:async';
-import 'package:flutter/src/widgets/framework.dart' as bindgenNative0;
-import 'package:flutter/src/animation/animation.dart' as bindgenNative1;
+import 'package:flutter/widgets.dart' as bindgenNative0;
+import 'package:flutter/animation.dart' as bindgenNative1;
 
 /// dart_eval wrapper binding for [MaterialPageRoute]
 class $MaterialPageRoute<T> implements $Instance {

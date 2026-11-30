@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/painting/box_border.dart';
+import 'package:flutter/painting.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $BoxBorder, $Border, $BoxShape;
@@ -37,7 +37,7 @@ import './borders.dart';
 import '../sky_engine/ui/painting.dart';
 import 'dart:ui';
 import './edge_insets.dart';
-import 'package:flutter/src/painting/borders.dart' as bindgenNative0;
+import 'package:flutter/painting.dart' as bindgenNative0;
 
 /// dart_eval wrapper binding for [BoxBorder]
 class $BoxBorder implements $Instance {

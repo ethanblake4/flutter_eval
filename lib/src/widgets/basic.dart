@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/widgets/basic.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -110,12 +110,12 @@ import '../painting/box_fit.dart';
 import '../painting/edge_insets.dart';
 import '../rendering/stack.dart';
 import '../supporting/flutter_rendering_stack.dart';
-import 'package:flutter/src/painting/alignment.dart' as bindgenNative0;
-import 'package:flutter/src/widgets/framework.dart' as bindgenNative1;
-import 'package:flutter/src/painting/border_radius.dart' as bindgenNative2;
-import 'package:flutter/src/foundation/diagnostics.dart' as bindgenNative3;
-import 'package:flutter/src/painting/box_fit.dart' as bindgenNative4;
-import 'package:flutter/src/rendering/stack.dart' as bindgenNative5;
+import 'package:flutter/painting.dart' as bindgenNative0;
+import 'package:flutter/widgets.dart' as bindgenNative1;
+import 'package:flutter/painting.dart' as bindgenNative2;
+import 'package:flutter/foundation.dart' as bindgenNative3;
+import 'package:flutter/painting.dart' as bindgenNative4;
+import 'package:flutter/rendering.dart' as bindgenNative5;
 
 /// dart_eval wrapper binding for [Align]
 class $Align implements $Instance {

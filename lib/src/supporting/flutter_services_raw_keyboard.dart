@@ -23,9 +23,8 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/services/raw_keyboard.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter/material.dart';
 import 'package:dart_eval/stdlib/core.dart' hide $RawKeyEvent;
 import 'package:dart_eval/stdlib/async.dart' hide $RawKeyEvent;
 import 'package:dart_eval/stdlib/typed_data.dart' hide $RawKeyEvent;

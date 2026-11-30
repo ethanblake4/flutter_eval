@@ -23,7 +23,7 @@
 import 'package:dart_eval/dart_eval.dart';
 import 'package:dart_eval/dart_eval_bridge.dart';
 
-import 'package:flutter/src/rendering/box.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:dart_eval/stdlib/core.dart'
@@ -48,10 +48,9 @@ import 'package:dart_eval/stdlib/typed_data.dart'
         $RenderBox,
         $RenderBoxContainerDefaultsMixin;
 import 'package:flutter/gestures.dart';
-import 'package:flutter/rendering.dart';
 import './object.dart';
 import '../sky_engine/ui/geometry.dart';
-import 'package:flutter/src/foundation/diagnostics.dart' as bindgenNative0;
+import 'package:flutter/foundation.dart' as bindgenNative0;
 
 /// dart_eval wrapper binding for [BoxConstraints]
 class $BoxConstraints implements $Instance {
