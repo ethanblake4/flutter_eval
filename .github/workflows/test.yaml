@@ -29,6 +29,11 @@ jobs:
             dart_eval:
               path: ../dart_eval
           YAML
+          cat > example/pubspec_overrides.yaml <<'YAML'
+          dependency_overrides:
+            dart_eval:
+              path: ../../dart_eval
+          YAML
       - run: flutter pub get
       - run: dart run tool/generate_bindings.dart --check
       - run: flutter analyze --no-pub
