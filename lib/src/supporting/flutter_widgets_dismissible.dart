@@ -67,7 +67,6 @@ class $DismissDirection implements $Instance {
   /// Compile-time class declaration of [$DismissDirection]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: [
       'vertical',
       'horizontal',
@@ -77,30 +76,17 @@ class $DismissDirection implements $Instance {
       'down',
       'none',
     ],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/widgets/dismissible.dart',
-                  'DismissDirection',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'vertical': $DismissDirection.wrap(DismissDirection.vertical),
     'horizontal': $DismissDirection.wrap(DismissDirection.horizontal),

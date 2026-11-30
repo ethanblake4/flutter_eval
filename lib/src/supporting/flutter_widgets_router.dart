@@ -78,13 +78,8 @@ class $BackButtonDispatcher implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, isAbstract: true),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -135,13 +130,8 @@ class $RouteInformation implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -193,17 +183,11 @@ class $RouteInformationParser<T> implements $Instance {
     BridgeClassType(
       $type,
       isAbstract: true,
-
       generics: {'T': BridgeGenericParam()},
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -259,8 +243,6 @@ class $RouteInformationProvider implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -274,7 +256,6 @@ class $RouteInformationProvider implements $Instance {
                   'package:flutter/src/widgets/router.dart',
                   'RouteInformation',
                 ),
-                [],
               ),
             ),
           ],
@@ -284,18 +265,13 @@ class $RouteInformationProvider implements $Instance {
             'package:flutter/src/foundation/change_notifier.dart',
             'Listenable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -346,13 +322,8 @@ class $RouterConfig<T> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, generics: {'T': BridgeGenericParam()}),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -408,36 +379,26 @@ class $RouterDelegate<T> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
-      generics: {'T': BridgeGenericParam()},
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/foundation/change_notifier.dart',
           'Listenable',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/change_notifier.dart',
             'Listenable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
+      generics: {'T': BridgeGenericParam()},
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

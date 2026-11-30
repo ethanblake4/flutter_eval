@@ -68,11 +68,9 @@ class $Icons implements $Instance {
 
   /// Compile-time type declaration of [$Icons]
   static const $type = BridgeTypeRef($spec);
-
   static const _compactConstantType0 = BridgeTypeAnnotation(
     BridgeTypeRef(
       BridgeTypeSpec('package:flutter/src/widgets/icon_data.dart', 'IconData'),
-      [],
     ),
   );
 
@@ -81,16 +79,9 @@ class $Icons implements $Instance {
     BridgeClassType($type, isAbstract: true),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
-    methods: {},
     getters: {
       'adaptive': BridgeMethodDef(
         BridgeFunctionDef(
@@ -100,17 +91,12 @@ class $Icons implements $Instance {
                 'package:flutter/src/material/icons.dart',
                 'PlatformAdaptiveIcons',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isStatic: true,
       ),
     },
-    setters: {},
     fields: {
       'ten_k': BridgeFieldDef(_compactConstantType0, isStatic: true),
       'ten_k_sharp': BridgeFieldDef(_compactConstantType0, isStatic: true),
@@ -23815,8 +23801,8 @@ class $Icons implements $Instance {
         isStatic: true,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Icons.adaptive] getter

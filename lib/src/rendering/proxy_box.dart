@@ -94,32 +94,18 @@ class $HitTestBehavior implements $Instance {
   /// Compile-time class declaration of [$HitTestBehavior]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['deferToChild', 'opaque', 'translucent'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/rendering/proxy_box.dart',
-                  'HitTestBehavior',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'deferToChild': $HitTestBehavior.wrap(HitTestBehavior.deferToChild),
     'opaque': $HitTestBehavior.wrap(HitTestBehavior.opaque),

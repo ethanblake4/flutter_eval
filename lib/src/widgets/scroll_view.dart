@@ -105,57 +105,48 @@ class $ListView implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/scroll_view.dart',
           'BoxScrollView',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/scroll_view.dart',
             'BoxScrollView',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/scroll_view.dart',
             'ScrollView',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatelessWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -172,13 +163,11 @@ class $ListView implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollDirection',
               BridgeTypeAnnotation(
@@ -187,22 +176,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/painting/basic_types.dart',
                     'Axis',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Axis.vertical",
             ),
-
             BridgeParameter(
               'reverse',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'controller',
               BridgeTypeAnnotation(
@@ -211,22 +197,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/scroll_controller.dart',
                     'ScrollController',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primary',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'physics',
               BridgeTypeAnnotation(
@@ -235,22 +218,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/scroll_physics.dart',
                     'ScrollPhysics',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shrinkWrap',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'padding',
               BridgeTypeAnnotation(
@@ -259,40 +239,36 @@ class $ListView implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'itemExtent',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'itemExtentBuilder',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                       nullable: true,
                     ),
                     params: [
                       BridgeParameter(
                         'index',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'dimensions',
                         BridgeTypeAnnotation(
@@ -301,20 +277,17 @@ class $ListView implements $Instance {
                               'package:flutter/src/rendering/sliver.dart',
                               'SliverLayoutDimensions',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'prototypeItem',
               BridgeTypeAnnotation(
@@ -323,49 +296,43 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'addAutomaticKeepAlives',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'addRepaintBoundaries',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'addSemanticIndexes',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'cacheExtent',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollCacheExtent',
               BridgeTypeAnnotation(
@@ -374,13 +341,11 @@ class $ListView implements $Instance {
                     'package:flutter/src/rendering/viewport.dart',
                     'ScrollCacheExtent',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'children',
               BridgeTypeAnnotation(
@@ -391,7 +356,6 @@ class $ListView implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'Widget',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -399,16 +363,14 @@ class $ListView implements $Instance {
               true,
               defaultValueSource: "const <Widget>[]",
             ),
-
             BridgeParameter(
               'semanticChildCount',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dragStartBehavior',
               BridgeTypeAnnotation(
@@ -417,13 +379,11 @@ class $ListView implements $Instance {
                     'package:flutter/src/gestures/recognizer.dart',
                     'DragStartBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DragStartBehavior.start",
             ),
-
             BridgeParameter(
               'keyboardDismissBehavior',
               BridgeTypeAnnotation(
@@ -432,31 +392,27 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/scroll_view.dart',
                     'ScrollViewKeyboardDismissBehavior',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'restorationId',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.hardEdge",
             ),
-
             BridgeParameter(
               'hitTestBehavior',
               BridgeTypeAnnotation(
@@ -465,18 +421,14 @@ class $ListView implements $Instance {
                     'package:flutter/src/rendering/proxy_box.dart',
                     'HitTestBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "HitTestBehavior.opaque",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'builder': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -489,13 +441,11 @@ class $ListView implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollDirection',
               BridgeTypeAnnotation(
@@ -504,22 +454,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/painting/basic_types.dart',
                     'Axis',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Axis.vertical",
             ),
-
             BridgeParameter(
               'reverse',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'controller',
               BridgeTypeAnnotation(
@@ -528,22 +475,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/scroll_controller.dart',
                     'ScrollController',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primary',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'physics',
               BridgeTypeAnnotation(
@@ -552,22 +496,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/scroll_physics.dart',
                     'ScrollPhysics',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shrinkWrap',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'padding',
               BridgeTypeAnnotation(
@@ -576,40 +517,36 @@ class $ListView implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'itemExtent',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'itemExtentBuilder',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                       nullable: true,
                     ),
                     params: [
                       BridgeParameter(
                         'index',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'dimensions',
                         BridgeTypeAnnotation(
@@ -618,20 +555,17 @@ class $ListView implements $Instance {
                               'package:flutter/src/rendering/sliver.dart',
                               'SliverLayoutDimensions',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'prototypeItem',
               BridgeTypeAnnotation(
@@ -640,13 +574,11 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'itemBuilder',
               BridgeTypeAnnotation(
@@ -658,7 +590,6 @@ class $ListView implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -671,34 +602,30 @@ class $ListView implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'index',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'findChildIndexCallback',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                       nullable: true,
                     ),
                     params: [
@@ -710,65 +637,57 @@ class $ListView implements $Instance {
                               'package:flutter/src/foundation/key.dart',
                               'Key',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'itemCount',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'addAutomaticKeepAlives',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'addRepaintBoundaries',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'addSemanticIndexes',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'cacheExtent',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollCacheExtent',
               BridgeTypeAnnotation(
@@ -777,22 +696,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/rendering/viewport.dart',
                     'ScrollCacheExtent',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'semanticChildCount',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dragStartBehavior',
               BridgeTypeAnnotation(
@@ -801,13 +717,11 @@ class $ListView implements $Instance {
                     'package:flutter/src/gestures/recognizer.dart',
                     'DragStartBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DragStartBehavior.start",
             ),
-
             BridgeParameter(
               'keyboardDismissBehavior',
               BridgeTypeAnnotation(
@@ -816,31 +730,27 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/scroll_view.dart',
                     'ScrollViewKeyboardDismissBehavior',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'restorationId',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.hardEdge",
             ),
-
             BridgeParameter(
               'hitTestBehavior',
               BridgeTypeAnnotation(
@@ -849,18 +759,14 @@ class $ListView implements $Instance {
                     'package:flutter/src/rendering/proxy_box.dart',
                     'HitTestBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "HitTestBehavior.opaque",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'separated': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -873,13 +779,11 @@ class $ListView implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollDirection',
               BridgeTypeAnnotation(
@@ -888,22 +792,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/painting/basic_types.dart',
                     'Axis',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Axis.vertical",
             ),
-
             BridgeParameter(
               'reverse',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'controller',
               BridgeTypeAnnotation(
@@ -912,22 +813,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/scroll_controller.dart',
                     'ScrollController',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primary',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'physics',
               BridgeTypeAnnotation(
@@ -936,22 +834,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/scroll_physics.dart',
                     'ScrollPhysics',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shrinkWrap',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'padding',
               BridgeTypeAnnotation(
@@ -960,13 +855,11 @@ class $ListView implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'itemBuilder',
               BridgeTypeAnnotation(
@@ -978,7 +871,6 @@ class $ListView implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -991,34 +883,30 @@ class $ListView implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'index',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'findChildIndexCallback',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                       nullable: true,
                     ),
                     params: [
@@ -1030,27 +918,24 @@ class $ListView implements $Instance {
                               'package:flutter/src/foundation/key.dart',
                               'Key',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'findItemIndexCallback',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                       nullable: true,
                     ),
                     params: [
@@ -1062,20 +947,17 @@ class $ListView implements $Instance {
                               'package:flutter/src/foundation/key.dart',
                               'Key',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'separatorBuilder',
               BridgeTypeAnnotation(
@@ -1087,7 +969,6 @@ class $ListView implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -1099,71 +980,62 @@ class $ListView implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'index',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'itemCount',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
-
             BridgeParameter(
               'addAutomaticKeepAlives',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'addRepaintBoundaries',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'addSemanticIndexes',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'cacheExtent',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollCacheExtent',
               BridgeTypeAnnotation(
@@ -1172,13 +1044,11 @@ class $ListView implements $Instance {
                     'package:flutter/src/rendering/viewport.dart',
                     'ScrollCacheExtent',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dragStartBehavior',
               BridgeTypeAnnotation(
@@ -1187,13 +1057,11 @@ class $ListView implements $Instance {
                     'package:flutter/src/gestures/recognizer.dart',
                     'DragStartBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DragStartBehavior.start",
             ),
-
             BridgeParameter(
               'keyboardDismissBehavior',
               BridgeTypeAnnotation(
@@ -1202,31 +1070,27 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/scroll_view.dart',
                     'ScrollViewKeyboardDismissBehavior',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'restorationId',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.hardEdge",
             ),
-
             BridgeParameter(
               'hitTestBehavior',
               BridgeTypeAnnotation(
@@ -1235,18 +1099,14 @@ class $ListView implements $Instance {
                     'package:flutter/src/rendering/proxy_box.dart',
                     'HitTestBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "HitTestBehavior.opaque",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'custom': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -1259,13 +1119,11 @@ class $ListView implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollDirection',
               BridgeTypeAnnotation(
@@ -1274,22 +1132,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/painting/basic_types.dart',
                     'Axis',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Axis.vertical",
             ),
-
             BridgeParameter(
               'reverse',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'controller',
               BridgeTypeAnnotation(
@@ -1298,22 +1153,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/scroll_controller.dart',
                     'ScrollController',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primary',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'physics',
               BridgeTypeAnnotation(
@@ -1322,22 +1174,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/scroll_physics.dart',
                     'ScrollPhysics',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shrinkWrap',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'padding',
               BridgeTypeAnnotation(
@@ -1346,22 +1195,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'itemExtent',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'prototypeItem',
               BridgeTypeAnnotation(
@@ -1370,31 +1216,28 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'itemExtentBuilder',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                       nullable: true,
                     ),
                     params: [
                       BridgeParameter(
                         'index',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'dimensions',
                         BridgeTypeAnnotation(
@@ -1403,20 +1246,17 @@ class $ListView implements $Instance {
                               'package:flutter/src/rendering/sliver.dart',
                               'SliverLayoutDimensions',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'childrenDelegate',
               BridgeTypeAnnotation(
@@ -1425,21 +1265,18 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/scroll_delegate.dart',
                     'SliverChildDelegate',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'cacheExtent',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollCacheExtent',
               BridgeTypeAnnotation(
@@ -1448,22 +1285,19 @@ class $ListView implements $Instance {
                     'package:flutter/src/rendering/viewport.dart',
                     'ScrollCacheExtent',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'semanticChildCount',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dragStartBehavior',
               BridgeTypeAnnotation(
@@ -1472,13 +1306,11 @@ class $ListView implements $Instance {
                     'package:flutter/src/gestures/recognizer.dart',
                     'DragStartBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DragStartBehavior.start",
             ),
-
             BridgeParameter(
               'keyboardDismissBehavior',
               BridgeTypeAnnotation(
@@ -1487,31 +1319,27 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/scroll_view.dart',
                     'ScrollViewKeyboardDismissBehavior',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'restorationId',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.hardEdge",
             ),
-
             BridgeParameter(
               'hitTestBehavior',
               BridgeTypeAnnotation(
@@ -1520,19 +1348,15 @@ class $ListView implements $Instance {
                     'package:flutter/src/rendering/proxy_box.dart',
                     'HitTestBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "HitTestBehavior.opaque",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'buildChildLayout': BridgeMethodDef(
         BridgeFunctionDef(
@@ -1542,10 +1366,8 @@ class $ListView implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -1555,7 +1377,6 @@ class $ListView implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1563,11 +1384,9 @@ class $ListView implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -1577,7 +1396,6 @@ class $ListView implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1586,34 +1404,29 @@ class $ListView implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'itemExtent': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'itemExtentBuilder': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               params: [
                 BridgeParameter(
                   'index',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'dimensions',
                   BridgeTypeAnnotation(
@@ -1622,20 +1435,16 @@ class $ListView implements $Instance {
                         'package:flutter/src/rendering/sliver.dart',
                         'SliverLayoutDimensions',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'prototypeItem': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1643,13 +1452,10 @@ class $ListView implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'childrenDelegate': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1657,14 +1463,12 @@ class $ListView implements $Instance {
               'package:flutter/src/widgets/scroll_delegate.dart',
               'SliverChildDelegate',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ListView.new] constructor
@@ -1718,8 +1522,8 @@ class $ListView implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg9OrNull! as EvalCallable,
-                  "double? Function(int, SliverLayoutDimensions);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "double? Function(int, SliverLayoutDimensions);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (
                         int index,
@@ -1828,8 +1632,8 @@ class $ListView implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg9OrNull! as EvalCallable,
-                  "double? Function(int, SliverLayoutDimensions);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "double? Function(int, SliverLayoutDimensions);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (
                         int index,
@@ -1865,8 +1669,8 @@ class $ListView implements $Instance {
           );
           return runtime.cachedCallback(
             _arg11! as EvalCallable,
-            "Widget? Function(BuildContext, int);export=false" +
-                ";types=$_callbackType0,$_callbackType1",
+            "Widget? Function(BuildContext, int);export=false"
+            ";types=$_callbackType0,$_callbackType1",
             (_callable) => (bindgenNative1.BuildContext context, int index) {
               return _callable
                       .call(
@@ -1896,7 +1700,8 @@ class $ListView implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg12OrNull! as EvalCallable,
-                  "int? Function(Key);export=false" + ";types=$_callbackType0",
+                  "int? Function(Key);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.Key key) {
                     return _callable
                             .call(
@@ -1991,8 +1796,8 @@ class $ListView implements $Instance {
           );
           return runtime.cachedCallback(
             _arg8! as EvalCallable,
-            "Widget? Function(BuildContext, int);export=false" +
-                ";types=$_callbackType0,$_callbackType1",
+            "Widget? Function(BuildContext, int);export=false"
+            ";types=$_callbackType0,$_callbackType1",
             (_callable) => (bindgenNative1.BuildContext context, int index) {
               return _callable
                       .call(
@@ -2022,7 +1827,8 @@ class $ListView implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg9OrNull! as EvalCallable,
-                  "int? Function(Key);export=false" + ";types=$_callbackType0",
+                  "int? Function(Key);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.Key key) {
                     return _callable
                             .call(
@@ -2052,7 +1858,8 @@ class $ListView implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg10OrNull! as EvalCallable,
-                  "int? Function(Key);export=false" + ";types=$_callbackType0",
+                  "int? Function(Key);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.Key key) {
                     return _callable
                             .call(
@@ -2083,8 +1890,8 @@ class $ListView implements $Instance {
           );
           return runtime.cachedCallback(
             _arg11! as EvalCallable,
-            "Widget Function(BuildContext, int);export=false" +
-                ";types=$_callbackType0,$_callbackType1",
+            "Widget Function(BuildContext, int);export=false"
+            ";types=$_callbackType0,$_callbackType1",
             (_callable) => (bindgenNative1.BuildContext context, int index) {
               return _callable
                       .call(
@@ -2179,8 +1986,8 @@ class $ListView implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg10OrNull! as EvalCallable,
-                  "double? Function(int, SliverLayoutDimensions);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "double? Function(int, SliverLayoutDimensions);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (
                         int index,

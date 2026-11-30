@@ -46,8 +46,6 @@ class $MaterialRouteTransitionMixin<T> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-      generics: {'T': BridgeGenericParam()},
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/widgets/pages.dart', 'PageRoute'),
@@ -83,7 +81,6 @@ class $MaterialRouteTransitionMixin<T> implements $Instance {
             'package:flutter/src/widgets/routes.dart',
             'PredictiveBackRoute',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -93,10 +90,12 @@ class $MaterialRouteTransitionMixin<T> implements $Instance {
           [BridgeTypeAnnotation(BridgeTypeRef.ref('T'))],
         ),
       ],
+      isAbstract: true,
+      generics: {'T': BridgeGenericParam()},
     ),
     constructors: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
   static void configureForRuntime(Runtime runtime) {}
   static void configureForCompile(BridgeDeclarationRegistry registry) =>

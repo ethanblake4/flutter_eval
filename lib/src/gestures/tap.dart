@@ -34,7 +34,6 @@ import 'package:dart_eval/stdlib/typed_data.dart'
     hide $TapDownDetails, $TapUpDetails, $TapMoveDetails;
 import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
-import 'dart:ui';
 import '../supporting/flutter_gestures_gesture_details.dart';
 import '../sky_engine/ui/geometry.dart';
 import '../sky_engine/ui/pointer.dart';
@@ -68,21 +67,18 @@ class $TapDownDetails implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/gesture_details.dart',
             'PositionedGestureDetails',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -94,44 +90,35 @@ class $TapDownDetails implements $Instance {
             BridgeParameter(
               'globalPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               true,
               defaultValueSource: "Offset.zero",
             ),
-
             BridgeParameter(
               'localPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'kind',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'PointerDeviceKind'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -141,7 +128,6 @@ class $TapDownDetails implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -150,33 +136,26 @@ class $TapDownDetails implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'globalPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'localPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'kind': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [TapDownDetails.new] constructor
@@ -275,21 +254,18 @@ class $TapUpDetails implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/gesture_details.dart',
             'PositionedGestureDetails',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -301,43 +277,34 @@ class $TapUpDetails implements $Instance {
             BridgeParameter(
               'globalPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               true,
               defaultValueSource: "Offset.zero",
             ),
-
             BridgeParameter(
               'localPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'kind',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'PointerDeviceKind'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind')),
               ),
               false,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -347,7 +314,6 @@ class $TapUpDetails implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -356,32 +322,25 @@ class $TapUpDetails implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'globalPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'localPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'kind': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [TapUpDetails.new] constructor

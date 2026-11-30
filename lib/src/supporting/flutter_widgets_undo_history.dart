@@ -58,7 +58,6 @@ class $UndoHistoryController implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -72,7 +71,6 @@ class $UndoHistoryController implements $Instance {
                   'package:flutter/src/widgets/undo_history.dart',
                   'UndoHistoryValue',
                 ),
-                [],
               ),
             ),
           ],
@@ -82,14 +80,12 @@ class $UndoHistoryController implements $Instance {
             'package:flutter/src/foundation/change_notifier.dart',
             'ChangeNotifier',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/change_notifier.dart',
             'Listenable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -103,7 +99,6 @@ class $UndoHistoryController implements $Instance {
                   'package:flutter/src/widgets/undo_history.dart',
                   'UndoHistoryValue',
                 ),
-                [],
               ),
             ),
           ],
@@ -111,13 +106,8 @@ class $UndoHistoryController implements $Instance {
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -168,13 +158,8 @@ class $UndoHistoryValue implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

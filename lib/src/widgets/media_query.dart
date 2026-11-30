@@ -65,7 +65,6 @@ class $MediaQuery implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -77,18 +76,14 @@ class $MediaQuery implements $Instance {
       ],
     ),
     constructors: {},
-
     methods: {
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'toDiagnosticsNode': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -97,19 +92,17 @@ class $MediaQuery implements $Instance {
                 'package:flutter/src/foundation/diagnostics.dart',
                 'DiagnosticsNode',
               ),
-              [],
             ),
           ),
           namedParams: [
             BridgeParameter(
               'name',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -118,32 +111,28 @@ class $MediaQuery implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsTreeStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'toStringShallow': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
           namedParams: [
             BridgeParameter(
               'joiner',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "', '",
             ),
-
             BridgeParameter(
               'minLevel',
               BridgeTypeAnnotation(
@@ -152,41 +141,36 @@ class $MediaQuery implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticLevel',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DiagnosticLevel.debug",
             ),
           ],
-          params: [],
         ),
       ),
-
       'toStringDeep': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
           namedParams: [
             BridgeParameter(
               'prefixLineOne',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'prefixOtherLines',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'minLevel',
               BridgeTypeAnnotation(
@@ -195,32 +179,27 @@ class $MediaQuery implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticLevel',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DiagnosticLevel.debug",
             ),
-
             BridgeParameter(
               'wrapWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               true,
               defaultValueSource: "65",
             ),
           ],
-          params: [],
         ),
       ),
-
       'textScaleFactorOf': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -230,19 +209,15 @@ class $MediaQuery implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'child': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -251,25 +226,20 @@ class $MediaQuery implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'key': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
             BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'Key'),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [MediaQuery.textScaleFactorOf] method

@@ -64,142 +64,94 @@ class $Decoration implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'debugAssertIsValid': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/decoration.dart',
-                'Decoration',
-              ),
-              [],
-            ),
-            nullable: true,
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type, nullable: true),
           params: [
             BridgeParameter(
               'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/decoration.dart',
-                    'Decoration',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/decoration.dart',
-                    'Decoration',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'hitTest': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
+          params: [
+            BridgeParameter(
+              'size',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
+              ),
+              false,
+            ),
+            BridgeParameter(
+              'position',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'textDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'size',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'position',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
-              ),
-              false,
-            ),
-          ],
         ),
       ),
-
       'createBoxPainter': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -208,10 +160,8 @@ class $Decoration implements $Instance {
                 'package:flutter/src/painting/decoration.dart',
                 'BoxPainter',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'onChanged',
@@ -221,8 +171,6 @@ class $Decoration implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -230,29 +178,25 @@ class $Decoration implements $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'getClipPath': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'textDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
               ),
               false,
             ),
@@ -269,28 +213,20 @@ class $Decoration implements $Instance {
                 'package:flutter/src/painting/edge_insets.dart',
                 'EdgeInsetsGeometry',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isComplex': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Decoration.lerp] method

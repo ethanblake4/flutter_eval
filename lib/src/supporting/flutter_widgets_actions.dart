@@ -56,8 +56,15 @@ class $Action<T extends Intent> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
+      $implements: [
+        BridgeTypeRef(
+          BridgeTypeSpec(
+            'package:flutter/src/foundation/diagnostics.dart',
+            'Diagnosticable',
+          ),
+        ),
+      ],
       isAbstract: true,
-
       generics: {
         'T': BridgeGenericParam(
           $extends: BridgeTypeRef(
@@ -65,29 +72,13 @@ class $Action<T extends Intent> implements $Instance {
               'package:flutter/src/widgets/actions.dart',
               'Intent',
             ),
-            [],
           ),
         ),
       },
-
-      $implements: [
-        BridgeTypeRef(
-          BridgeTypeSpec(
-            'package:flutter/src/foundation/diagnostics.dart',
-            'Diagnosticable',
-          ),
-          [],
-        ),
-      ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -143,26 +134,19 @@ class $Intent implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

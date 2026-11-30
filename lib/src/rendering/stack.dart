@@ -70,32 +70,18 @@ class $StackFit implements $Instance {
   /// Compile-time class declaration of [$StackFit]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['loose', 'expand', 'passthrough'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/rendering/stack.dart',
-                  'StackFit',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'loose': $StackFit.wrap(StackFit.loose),
     'expand': $StackFit.wrap(StackFit.expand),

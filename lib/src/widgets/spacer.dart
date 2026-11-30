@@ -62,43 +62,36 @@ class $Spacer implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatelessWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatelessWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -115,28 +108,23 @@ class $Spacer implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'flex',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               true,
               defaultValueSource: "1",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'build': BridgeMethodDef(
         BridgeFunctionDef(
@@ -146,10 +134,8 @@ class $Spacer implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -159,7 +145,6 @@ class $Spacer implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -168,18 +153,13 @@ class $Spacer implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'flex': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Spacer.new] constructor

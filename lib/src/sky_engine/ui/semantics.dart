@@ -403,26 +403,20 @@ class $SemanticsAction implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
     methods: {
       'fromIndex': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-            nullable: true,
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type, nullable: true),
           params: [
             BridgeParameter(
               'index',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
     },
@@ -431,218 +425,84 @@ class $SemanticsAction implements $Instance {
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isStatic: true,
       ),
     },
-    setters: {},
     fields: {
       'index': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
       ),
-
       'name': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
-      'tap': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'longPress': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'scrollLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
-
+      'tap': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'longPress': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'scrollLeft': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'scrollRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'scrollUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'scrollDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
-
+      'scrollUp': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'scrollDown': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'scrollToOffset': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'increase': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'decrease': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
-
+      'increase': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'decrease': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'showOnScreen': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'moveCursorForwardByCharacter': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'moveCursorBackwardByCharacter': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'setText': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
-
+      'setText': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'setSelection': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'copy': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'cut': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'paste': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
-
+      'copy': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'cut': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'paste': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'didGainAccessibilityFocus': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'didLoseAccessibilityFocus': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'customAction': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'dismiss': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
-
+      'dismiss': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'moveCursorForwardByWord': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'moveCursorBackwardByWord': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'focus': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'expand': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'collapse': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'SemanticsAction'), []),
-        ),
-        isStatic: true,
-      ),
+      'focus': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'expand': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'collapse': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [SemanticsAction.fromIndex] method

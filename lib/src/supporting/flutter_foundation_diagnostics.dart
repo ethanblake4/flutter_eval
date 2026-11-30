@@ -82,9 +82,7 @@ class $Diagnosticable$bridge with Diagnosticable, $Bridge<Diagnosticable> {
     'package:flutter/src/foundation/diagnostics.dart',
     'Diagnosticable',
   );
-
   static const $type = BridgeTypeRef($spec);
-
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, isAbstract: true, isMixinClass: true),
     constructors: {
@@ -92,22 +90,18 @@ class $Diagnosticable$bridge with Diagnosticable, $Bridge<Diagnosticable> {
         BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'toString': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
           namedParams: [
             BridgeParameter(
@@ -118,17 +112,14 @@ class $Diagnosticable$bridge with Diagnosticable, $Bridge<Diagnosticable> {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticLevel',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DiagnosticLevel.info",
             ),
           ],
-          params: [],
         ),
       ),
-
       'toDiagnosticsNode': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -137,19 +128,17 @@ class $Diagnosticable$bridge with Diagnosticable, $Bridge<Diagnosticable> {
                 'package:flutter/src/foundation/diagnostics.dart',
                 'DiagnosticsNode',
               ),
-              [],
             ),
           ),
           namedParams: [
             BridgeParameter(
               'name',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -158,21 +147,17 @@ class $Diagnosticable$bridge with Diagnosticable, $Bridge<Diagnosticable> {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsTreeStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -182,7 +167,6 @@ class $Diagnosticable$bridge with Diagnosticable, $Bridge<Diagnosticable> {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -191,13 +175,9 @@ class $Diagnosticable$bridge with Diagnosticable, $Bridge<Diagnosticable> {
         ),
       ),
     },
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: false,
     bridge: true,
+    wrap: false,
   );
-
   @override
   $Value? $bridgeGet(String identifier) {
     final runtime = $runtime;
@@ -294,9 +274,7 @@ class $Diagnosticable implements $Instance {
     'package:flutter/src/foundation/diagnostics.dart',
     'Diagnosticable',
   );
-
   static const $type = BridgeTypeRef($spec);
-
   final $Instance _superclass;
 
   @override
@@ -419,26 +397,19 @@ class $DiagnosticableTree implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -476,28 +447,25 @@ class $DiagnosticableTreeMixin implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
   static void configureForRuntime(Runtime runtime) {}
   static void configureForCompile(BridgeDeclarationRegistry registry) =>

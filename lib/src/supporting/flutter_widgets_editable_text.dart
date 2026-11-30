@@ -74,13 +74,8 @@ class $ContentInsertionConfiguration implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -132,54 +127,42 @@ class $EditableText implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatefulWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatefulWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -230,7 +213,6 @@ class $EditableTextState implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/widgets/framework.dart', 'State'),
@@ -241,7 +223,6 @@ class $EditableTextState implements $Instance {
                   'package:flutter/src/widgets/editable_text.dart',
                   'EditableText',
                 ),
-                [],
               ),
             ),
           ],
@@ -251,14 +232,12 @@ class $EditableTextState implements $Instance {
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/services/autofill.dart',
             'AutofillClient',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -272,7 +251,6 @@ class $EditableTextState implements $Instance {
                   'package:flutter/src/widgets/editable_text.dart',
                   'EditableText',
                 ),
-                [],
               ),
             ),
           ],
@@ -282,7 +260,6 @@ class $EditableTextState implements $Instance {
             'package:flutter/src/widgets/binding.dart',
             'WidgetsBindingObserver',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -296,7 +273,6 @@ class $EditableTextState implements $Instance {
                   'package:flutter/src/widgets/editable_text.dart',
                   'EditableText',
                 ),
-                [],
               ),
             ),
           ],
@@ -306,32 +282,24 @@ class $EditableTextState implements $Instance {
             'package:flutter/src/scheduler/ticker.dart',
             'TickerProvider',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/services/text_input.dart',
             'TextSelectionDelegate',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/services/text_input.dart',
             'TextInputClient',
           ),
-          [],
         ),
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -382,13 +350,8 @@ class $ToolbarOptions implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

@@ -66,40 +66,46 @@ class $IconData implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
+          params: [
+            BridgeParameter(
+              'codePoint',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'fontFamily',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontPackage',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'matchTextDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'fontFamilyFallback',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                 ]),
                 nullable: true,
@@ -107,68 +113,43 @@ class $IconData implements $Instance {
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'codePoint',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-              ),
-              false,
-            ),
-          ],
         ),
-        isFactory: false,
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'codePoint': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
       ),
-
       'fontFamily': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'fontPackage': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'matchTextDirection': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'fontFamilyFallback': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
             ),
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [IconData.new] constructor

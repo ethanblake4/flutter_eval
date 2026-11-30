@@ -1,3 +1,9 @@
+## 1.0.0
+- Upgrade to `dart_eval` 1.0.0 (typed-register bytecode runtime and register-style bridge ABI).
+- Support for Flutter 3.47.
+- Migrated Flutter bindings to `dart_eval` YAML sidecar generation (`tool/generate_bindings.dart`), with expanded coverage for layout, text, scrolling, diagnostics, graphics lifecycle, and public rendering APIs.
+- Preserved generic method result witnesses, native callback conversions, and image typedef bindings.
+
 ## 0.8.2
 - Support for Flutter 3.38
 - Exported multiple wrappers (thanks @Zverik)

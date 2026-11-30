@@ -76,14 +76,12 @@ class $TextStyle implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -95,253 +93,221 @@ class $TextStyle implements $Instance {
             BridgeParameter(
               'inherit',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'backgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontSize',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontWeight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontStyle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontStyle'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontStyle')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'letterSpacing',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'wordSpacing',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textBaseline',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'height',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'leadingDistribution',
               BridgeTypeAnnotation(
                 BridgeTypeRef(
                   BridgeTypeSpec('dart:ui', 'TextLeadingDistribution'),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'locale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'foreground',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'background',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shadows',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontFeatures',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontFeature'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontFeature')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontVariations',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(
-                      BridgeTypeSpec('dart:ui', 'FontVariation'),
-                      [],
-                    ),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontVariation')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decoration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decorationColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decorationStyle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'TextDecorationStyle'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecorationStyle')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decorationThickness',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'debugLabel',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontFamily',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontFamilyFallback',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'package',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'overflow',
               BridgeTypeAnnotation(
@@ -350,282 +316,238 @@ class $TextStyle implements $Instance {
                     'package:flutter/src/painting/text_painter.dart',
                     'TextOverflow',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'copyWith': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/text_style.dart',
-                'TextStyle',
-              ),
-              [],
-            ),
-          ),
+          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'inherit',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'backgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontSize',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontWeight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontStyle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontStyle'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontStyle')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'letterSpacing',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'wordSpacing',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textBaseline',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'height',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'leadingDistribution',
               BridgeTypeAnnotation(
                 BridgeTypeRef(
                   BridgeTypeSpec('dart:ui', 'TextLeadingDistribution'),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'locale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'foreground',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'background',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shadows',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontFeatures',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontFeature'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontFeature')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontVariations',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(
-                      BridgeTypeSpec('dart:ui', 'FontVariation'),
-                      [],
-                    ),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontVariation')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decoration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decorationColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decorationStyle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'TextDecorationStyle'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecorationStyle')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decorationThickness',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'debugLabel',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontFamily',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontFamilyFallback',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'package',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'overflow',
               BridgeTypeAnnotation(
@@ -634,288 +556,244 @@ class $TextStyle implements $Instance {
                     'package:flutter/src/painting/text_painter.dart',
                     'TextOverflow',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'apply': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/text_style.dart',
-                'TextStyle',
-              ),
-              [],
-            ),
-          ),
+          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'backgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decoration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decorationColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decorationStyle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'TextDecorationStyle'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecorationStyle')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decorationThicknessFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'decorationThicknessDelta',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'fontFamily',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontFamilyFallback',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontSizeFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'fontSizeDelta',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'fontWeightDelta',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               true,
               defaultValueSource: "0",
             ),
-
             BridgeParameter(
               'fontStyle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontStyle'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontStyle')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'letterSpacingFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'letterSpacingDelta',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'wordSpacingFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'wordSpacingDelta',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'heightFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'heightDelta',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'textBaseline',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'leadingDistribution',
               BridgeTypeAnnotation(
                 BridgeTypeRef(
                   BridgeTypeSpec('dart:ui', 'TextLeadingDistribution'),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'locale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shadows',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontFeatures',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontFeature'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontFeature')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontVariations',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(
-                      BridgeTypeSpec('dart:ui', 'FontVariation'),
-                      [],
-                    ),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontVariation')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'package',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'overflow',
               BridgeTypeAnnotation(
@@ -924,120 +802,65 @@ class $TextStyle implements $Instance {
                     'package:flutter/src/painting/text_painter.dart',
                     'TextOverflow',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'merge': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/text_style.dart',
-                'TextStyle',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/text_style.dart',
-                    'TextStyle',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
           ],
         ),
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/text_style.dart',
-                'TextStyle',
-              ),
-              [],
-            ),
-            nullable: true,
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type, nullable: true),
           params: [
             BridgeParameter(
               'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/text_style.dart',
-                    'TextStyle',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/text_style.dart',
-                    'TextStyle',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'getTextStyle': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextStyle'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextStyle')),
           ),
           namedParams: [
             BridgeParameter(
               'textScaleFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'textScaler',
               BridgeTypeAnnotation(
@@ -1046,41 +869,36 @@ class $TextStyle implements $Instance {
                     'package:flutter/src/painting/text_scaler.dart',
                     'TextScaler',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "TextScaler.noScaling",
             ),
           ],
-          params: [],
         ),
       ),
-
       'getParagraphStyle': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ParagraphStyle'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ParagraphStyle')),
           ),
           namedParams: [
             BridgeParameter(
               'textAlign',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextAlign'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextAlign')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textScaler',
               BridgeTypeAnnotation(
@@ -1089,97 +907,83 @@ class $TextStyle implements $Instance {
                     'package:flutter/src/painting/text_scaler.dart',
                     'TextScaler',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "TextScaler.noScaling",
             ),
-
             BridgeParameter(
               'ellipsis',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'maxLines',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textHeightBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'TextHeightBehavior'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextHeightBehavior')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'locale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontFamily',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontSize',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontWeight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontStyle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontStyle'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontStyle')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'height',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'strutStyle',
               BridgeTypeAnnotation(
@@ -1188,17 +992,14 @@ class $TextStyle implements $Instance {
                     'package:flutter/src/painting/strut_style.dart',
                     'StrutStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'compareTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1207,51 +1008,23 @@ class $TextStyle implements $Instance {
                 'package:flutter/src/painting/basic_types.dart',
                 'RenderComparison',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
-            BridgeParameter(
-              'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/text_style.dart',
-                    'TextStyle',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('other', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
-
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [
-            BridgeParameter(
-              'prefix',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-              ),
-              true,
-              defaultValueSource: "''",
-            ),
-          ],
           params: [
             BridgeParameter(
               'properties',
@@ -1261,10 +1034,19 @@ class $TextStyle implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
+            ),
+          ],
+          namedParams: [
+            BridgeParameter(
+              'prefix',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+              ),
+              true,
+              defaultValueSource: "''",
             ),
           ],
         ),
@@ -1276,216 +1058,164 @@ class $TextStyle implements $Instance {
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
             ]),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'inherit': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'color': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'backgroundColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'fontFamily': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'fontSize': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'fontWeight': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'fontStyle': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontStyle'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontStyle')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'letterSpacing': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'wordSpacing': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'textBaseline': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'height': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'leadingDistribution': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec('dart:ui', 'TextLeadingDistribution'),
-            [],
-          ),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextLeadingDistribution')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'locale': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'foreground': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'background': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'decoration': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'decorationColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'decorationStyle': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecorationStyle'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecorationStyle')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'decorationThickness': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'debugLabel': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'shadows': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow')),
             ),
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'fontFeatures': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontFeature'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontFeature')),
             ),
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'fontVariations': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontVariation'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontVariation')),
             ),
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'overflow': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1493,15 +1223,13 @@ class $TextStyle implements $Instance {
               'package:flutter/src/painting/text_painter.dart',
               'TextOverflow',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [TextStyle.new] constructor

@@ -66,29 +66,24 @@ class $ScrollController implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/foundation/change_notifier.dart',
           'ChangeNotifier',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/change_notifier.dart',
             'ChangeNotifier',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/change_notifier.dart',
             'Listenable',
           ),
-          [],
         ),
       ],
     ),
@@ -100,30 +95,27 @@ class $ScrollController implements $Instance {
             BridgeParameter(
               'initialScrollOffset',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'keepScrollOffset',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'debugLabel',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onAttach',
               BridgeTypeAnnotation(
@@ -141,20 +133,17 @@ class $ScrollController implements $Instance {
                               'package:flutter/src/widgets/scroll_position.dart',
                               'ScrollPosition',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onDetach',
               BridgeTypeAnnotation(
@@ -172,13 +161,11 @@ class $ScrollController implements $Instance {
                               'package:flutter/src/widgets/scroll_position.dart',
                               'ScrollPosition',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
@@ -186,12 +173,9 @@ class $ScrollController implements $Instance {
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'animateTo': BridgeMethodDef(
         BridgeFunctionDef(
@@ -200,15 +184,23 @@ class $ScrollController implements $Instance {
               BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
             ]),
           ),
+          params: [
+            BridgeParameter(
+              'offset',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'duration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
               ),
               false,
             ),
-
             BridgeParameter(
               'curve',
               BridgeTypeAnnotation(
@@ -217,44 +209,30 @@ class $ScrollController implements $Instance {
                     'package:flutter/src/animation/curves.dart',
                     'Curve',
                   ),
-                  [],
                 ),
-              ),
-              false,
-            ),
-          ],
-          params: [
-            BridgeParameter(
-              'offset',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'jumpTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'attach': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'position',
@@ -264,7 +242,6 @@ class $ScrollController implements $Instance {
                     'package:flutter/src/widgets/scroll_position.dart',
                     'ScrollPosition',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -272,11 +249,9 @@ class $ScrollController implements $Instance {
           ],
         ),
       ),
-
       'detach': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'position',
@@ -286,7 +261,6 @@ class $ScrollController implements $Instance {
                     'package:flutter/src/widgets/scroll_position.dart',
                     'ScrollPosition',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -294,15 +268,11 @@ class $ScrollController implements $Instance {
           ],
         ),
       ),
-
       'dispose': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'createScrollPosition': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -311,10 +281,8 @@ class $ScrollController implements $Instance {
                 'package:flutter/src/widgets/scroll_position.dart',
                 'ScrollPosition',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'physics',
@@ -324,12 +292,10 @@ class $ScrollController implements $Instance {
                     'package:flutter/src/widgets/scroll_physics.dart',
                     'ScrollPhysics',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'context',
               BridgeTypeAnnotation(
@@ -338,12 +304,10 @@ class $ScrollController implements $Instance {
                     'package:flutter/src/widgets/scroll_context.dart',
                     'ScrollContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'oldPosition',
               BridgeTypeAnnotation(
@@ -352,7 +316,6 @@ class $ScrollController implements $Instance {
                     'package:flutter/src/widgets/scroll_position.dart',
                     'ScrollPosition',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -361,18 +324,16 @@ class $ScrollController implements $Instance {
           ],
         ),
       ),
-
       'debugFillDescription': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'description',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                 ]),
               ),
@@ -386,13 +347,10 @@ class $ScrollController implements $Instance {
       'initialScrollOffset': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'positions': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -403,26 +361,19 @@ class $ScrollController implements $Instance {
                     'package:flutter/src/widgets/scroll_position.dart',
                     'ScrollPosition',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'hasClients': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'position': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -431,33 +382,24 @@ class $ScrollController implements $Instance {
                 'package:flutter/src/widgets/scroll_position.dart',
                 'ScrollPosition',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'offset': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'keepScrollOffset': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'onAttach': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -472,20 +414,16 @@ class $ScrollController implements $Instance {
                         'package:flutter/src/widgets/scroll_position.dart',
                         'ScrollPosition',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onDetach': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -500,30 +438,25 @@ class $ScrollController implements $Instance {
                         'package:flutter/src/widgets/scroll_position.dart',
                         'ScrollPosition',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'debugLabel': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ScrollController.new] constructor
@@ -552,8 +485,8 @@ class $ScrollController implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg3OrNull! as EvalCallable,
-                  "void Function(ScrollPosition);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(ScrollPosition);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.ScrollPosition position) {
                     _callable.call(
                       runtime,
@@ -580,8 +513,8 @@ class $ScrollController implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg4OrNull! as EvalCallable,
-                  "void Function(ScrollPosition);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(ScrollPosition);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.ScrollPosition position) {
                     _callable.call(
                       runtime,

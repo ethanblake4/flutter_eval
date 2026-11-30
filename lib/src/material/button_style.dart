@@ -77,14 +77,12 @@ class $ButtonStyle implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -108,7 +106,6 @@ class $ButtonStyle implements $Instance {
                           'package:flutter/src/painting/text_style.dart',
                           'TextStyle',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -118,7 +115,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'backgroundColor',
               BridgeTypeAnnotation(
@@ -129,7 +125,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -138,7 +134,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'foregroundColor',
               BridgeTypeAnnotation(
@@ -149,7 +144,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -158,7 +153,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'overlayColor',
               BridgeTypeAnnotation(
@@ -169,7 +163,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -178,7 +172,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'shadowColor',
               BridgeTypeAnnotation(
@@ -189,7 +182,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -198,7 +191,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'surfaceTintColor',
               BridgeTypeAnnotation(
@@ -209,7 +201,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -218,7 +210,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'elevation',
               BridgeTypeAnnotation(
@@ -229,7 +220,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                       nullable: true,
                     ),
                   ],
@@ -238,7 +229,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'padding',
               BridgeTypeAnnotation(
@@ -254,7 +244,6 @@ class $ButtonStyle implements $Instance {
                           'package:flutter/src/painting/edge_insets.dart',
                           'EdgeInsetsGeometry',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -264,7 +253,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'minimumSize',
               BridgeTypeAnnotation(
@@ -275,7 +263,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
                       nullable: true,
                     ),
                   ],
@@ -284,7 +272,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'fixedSize',
               BridgeTypeAnnotation(
@@ -295,7 +282,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
                       nullable: true,
                     ),
                   ],
@@ -304,7 +291,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'maximumSize',
               BridgeTypeAnnotation(
@@ -315,7 +301,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
                       nullable: true,
                     ),
                   ],
@@ -324,7 +310,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'iconColor',
               BridgeTypeAnnotation(
@@ -335,7 +320,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -344,7 +329,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'iconSize',
               BridgeTypeAnnotation(
@@ -355,7 +339,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                       nullable: true,
                     ),
                   ],
@@ -364,7 +348,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'iconAlignment',
               BridgeTypeAnnotation(
@@ -373,13 +356,11 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/material/button_style_button.dart',
                     'IconAlignment',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'side',
               BridgeTypeAnnotation(
@@ -395,7 +376,6 @@ class $ButtonStyle implements $Instance {
                           'package:flutter/src/painting/borders.dart',
                           'BorderSide',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -405,7 +385,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'shape',
               BridgeTypeAnnotation(
@@ -421,7 +400,6 @@ class $ButtonStyle implements $Instance {
                           'package:flutter/src/painting/borders.dart',
                           'OutlinedBorder',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -431,7 +409,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'mouseCursor',
               BridgeTypeAnnotation(
@@ -447,7 +424,6 @@ class $ButtonStyle implements $Instance {
                           'package:flutter/src/services/mouse_cursor.dart',
                           'MouseCursor',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -457,7 +433,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'visualDensity',
               BridgeTypeAnnotation(
@@ -466,13 +441,11 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'VisualDensity',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'tapTargetSize',
               BridgeTypeAnnotation(
@@ -481,31 +454,27 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'MaterialTapTargetSize',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'animationDuration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'enableFeedback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'alignment',
               BridgeTypeAnnotation(
@@ -514,13 +483,11 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'splashFactory',
               BridgeTypeAnnotation(
@@ -529,13 +496,11 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/material/ink_well.dart',
                     'InteractiveInkFeatureFactory',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'backgroundBuilder',
               BridgeTypeAnnotation(
@@ -547,7 +512,6 @@ class $ButtonStyle implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -559,12 +523,10 @@ class $ButtonStyle implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'states',
                         BridgeTypeAnnotation(
@@ -575,14 +537,12 @@ class $ButtonStyle implements $Instance {
                                   'package:flutter/src/widgets/widget_state.dart',
                                   'WidgetState',
                                 ),
-                                [],
                               ),
                             ),
                           ]),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -591,21 +551,18 @@ class $ButtonStyle implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'foregroundBuilder',
               BridgeTypeAnnotation(
@@ -617,7 +574,6 @@ class $ButtonStyle implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -629,12 +585,10 @@ class $ButtonStyle implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'states',
                         BridgeTypeAnnotation(
@@ -645,14 +599,12 @@ class $ButtonStyle implements $Instance {
                                   'package:flutter/src/widgets/widget_state.dart',
                                   'WidgetState',
                                 ),
-                                [],
                               ),
                             ),
                           ]),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -661,14 +613,12 @@ class $ButtonStyle implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
@@ -676,24 +626,13 @@ class $ButtonStyle implements $Instance {
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'copyWith': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/button_style.dart',
-                'ButtonStyle',
-              ),
-              [],
-            ),
-          ),
+          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'textStyle',
@@ -710,7 +649,6 @@ class $ButtonStyle implements $Instance {
                           'package:flutter/src/painting/text_style.dart',
                           'TextStyle',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -720,7 +658,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'backgroundColor',
               BridgeTypeAnnotation(
@@ -731,7 +668,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -740,7 +677,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'foregroundColor',
               BridgeTypeAnnotation(
@@ -751,7 +687,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -760,7 +696,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'overlayColor',
               BridgeTypeAnnotation(
@@ -771,7 +706,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -780,7 +715,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'shadowColor',
               BridgeTypeAnnotation(
@@ -791,7 +725,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -800,7 +734,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'surfaceTintColor',
               BridgeTypeAnnotation(
@@ -811,7 +744,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -820,7 +753,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'elevation',
               BridgeTypeAnnotation(
@@ -831,7 +763,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                       nullable: true,
                     ),
                   ],
@@ -840,7 +772,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'padding',
               BridgeTypeAnnotation(
@@ -856,7 +787,6 @@ class $ButtonStyle implements $Instance {
                           'package:flutter/src/painting/edge_insets.dart',
                           'EdgeInsetsGeometry',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -866,7 +796,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'minimumSize',
               BridgeTypeAnnotation(
@@ -877,7 +806,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
                       nullable: true,
                     ),
                   ],
@@ -886,7 +815,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'fixedSize',
               BridgeTypeAnnotation(
@@ -897,7 +825,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
                       nullable: true,
                     ),
                   ],
@@ -906,7 +834,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'maximumSize',
               BridgeTypeAnnotation(
@@ -917,7 +844,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
                       nullable: true,
                     ),
                   ],
@@ -926,7 +853,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'iconColor',
               BridgeTypeAnnotation(
@@ -937,7 +863,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -946,7 +872,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'iconSize',
               BridgeTypeAnnotation(
@@ -957,7 +882,7 @@ class $ButtonStyle implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                       nullable: true,
                     ),
                   ],
@@ -966,7 +891,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'iconAlignment',
               BridgeTypeAnnotation(
@@ -975,13 +899,11 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/material/button_style_button.dart',
                     'IconAlignment',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'side',
               BridgeTypeAnnotation(
@@ -997,7 +919,6 @@ class $ButtonStyle implements $Instance {
                           'package:flutter/src/painting/borders.dart',
                           'BorderSide',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -1007,7 +928,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'shape',
               BridgeTypeAnnotation(
@@ -1023,7 +943,6 @@ class $ButtonStyle implements $Instance {
                           'package:flutter/src/painting/borders.dart',
                           'OutlinedBorder',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -1033,7 +952,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'mouseCursor',
               BridgeTypeAnnotation(
@@ -1049,7 +967,6 @@ class $ButtonStyle implements $Instance {
                           'package:flutter/src/services/mouse_cursor.dart',
                           'MouseCursor',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -1059,7 +976,6 @@ class $ButtonStyle implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'visualDensity',
               BridgeTypeAnnotation(
@@ -1068,13 +984,11 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'VisualDensity',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'tapTargetSize',
               BridgeTypeAnnotation(
@@ -1083,31 +997,27 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'MaterialTapTargetSize',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'animationDuration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'enableFeedback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'alignment',
               BridgeTypeAnnotation(
@@ -1116,13 +1026,11 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'splashFactory',
               BridgeTypeAnnotation(
@@ -1131,13 +1039,11 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/material/ink_well.dart',
                     'InteractiveInkFeatureFactory',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'backgroundBuilder',
               BridgeTypeAnnotation(
@@ -1149,7 +1055,6 @@ class $ButtonStyle implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -1161,12 +1066,10 @@ class $ButtonStyle implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'states',
                         BridgeTypeAnnotation(
@@ -1177,14 +1080,12 @@ class $ButtonStyle implements $Instance {
                                   'package:flutter/src/widgets/widget_state.dart',
                                   'WidgetState',
                                 ),
-                                [],
                               ),
                             ),
                           ]),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -1193,21 +1094,18 @@ class $ButtonStyle implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'foregroundBuilder',
               BridgeTypeAnnotation(
@@ -1219,7 +1117,6 @@ class $ButtonStyle implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -1231,12 +1128,10 @@ class $ButtonStyle implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'states',
                         BridgeTypeAnnotation(
@@ -1247,14 +1142,12 @@ class $ButtonStyle implements $Instance {
                                   'package:flutter/src/widgets/widget_state.dart',
                                   'WidgetState',
                                 ),
-                                [],
                               ),
                             ),
                           ]),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -1263,14 +1156,12 @@ class $ButtonStyle implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
@@ -1278,45 +1169,23 @@ class $ButtonStyle implements $Instance {
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'merge': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/button_style.dart',
-                'ButtonStyle',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'style',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/material/button_style.dart',
-                    'ButtonStyle',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -1326,7 +1195,6 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1334,66 +1202,32 @@ class $ButtonStyle implements $Instance {
           ],
         ),
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/button_style.dart',
-                'ButtonStyle',
-              ),
-              [],
-            ),
-            nullable: true,
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type, nullable: true),
           params: [
             BridgeParameter(
               'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/material/button_style.dart',
-                    'ButtonStyle',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/material/button_style.dart',
-                    'ButtonStyle',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'textStyle': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -1409,7 +1243,6 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -1417,9 +1250,7 @@ class $ButtonStyle implements $Instance {
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'backgroundColor': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1429,16 +1260,14 @@ class $ButtonStyle implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'foregroundColor': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1448,16 +1277,14 @@ class $ButtonStyle implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'overlayColor': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1467,16 +1294,14 @@ class $ButtonStyle implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'shadowColor': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1486,16 +1311,14 @@ class $ButtonStyle implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'surfaceTintColor': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1505,16 +1328,14 @@ class $ButtonStyle implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'elevation': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1524,16 +1345,14 @@ class $ButtonStyle implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'padding': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1548,7 +1367,6 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -1556,9 +1374,7 @@ class $ButtonStyle implements $Instance {
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'minimumSize': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1568,16 +1384,14 @@ class $ButtonStyle implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'fixedSize': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1587,16 +1401,14 @@ class $ButtonStyle implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'maximumSize': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1606,16 +1418,14 @@ class $ButtonStyle implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'iconColor': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1625,16 +1435,14 @@ class $ButtonStyle implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'iconSize': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1644,16 +1452,14 @@ class $ButtonStyle implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'iconAlignment': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1661,13 +1467,10 @@ class $ButtonStyle implements $Instance {
               'package:flutter/src/material/button_style_button.dart',
               'IconAlignment',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'side': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1682,7 +1485,6 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/painting/borders.dart',
                     'BorderSide',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -1690,9 +1492,7 @@ class $ButtonStyle implements $Instance {
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'shape': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1707,7 +1507,6 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/painting/borders.dart',
                     'OutlinedBorder',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -1715,9 +1514,7 @@ class $ButtonStyle implements $Instance {
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'mouseCursor': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1732,7 +1529,6 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/services/mouse_cursor.dart',
                     'MouseCursor',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -1740,9 +1536,7 @@ class $ButtonStyle implements $Instance {
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'visualDensity': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1750,13 +1544,10 @@ class $ButtonStyle implements $Instance {
               'package:flutter/src/material/theme_data.dart',
               'VisualDensity',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'tapTargetSize': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1764,29 +1555,22 @@ class $ButtonStyle implements $Instance {
               'package:flutter/src/material/theme_data.dart',
               'MaterialTapTargetSize',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'animationDuration': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'enableFeedback': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'alignment': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1794,13 +1578,10 @@ class $ButtonStyle implements $Instance {
               'package:flutter/src/painting/alignment.dart',
               'AlignmentGeometry',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'splashFactory': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1808,13 +1589,10 @@ class $ButtonStyle implements $Instance {
               'package:flutter/src/material/ink_well.dart',
               'InteractiveInkFeatureFactory',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'backgroundBuilder': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1825,7 +1603,6 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               params: [
@@ -1837,12 +1614,10 @@ class $ButtonStyle implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'BuildContext',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'states',
                   BridgeTypeAnnotation(
@@ -1853,14 +1628,12 @@ class $ButtonStyle implements $Instance {
                             'package:flutter/src/widgets/widget_state.dart',
                             'WidgetState',
                           ),
-                          [],
                         ),
                       ),
                     ]),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'child',
                   BridgeTypeAnnotation(
@@ -1869,21 +1642,17 @@ class $ButtonStyle implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'Widget',
                       ),
-                      [],
                     ),
                     nullable: true,
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'foregroundBuilder': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1894,7 +1663,6 @@ class $ButtonStyle implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               params: [
@@ -1906,12 +1674,10 @@ class $ButtonStyle implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'BuildContext',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'states',
                   BridgeTypeAnnotation(
@@ -1922,14 +1688,12 @@ class $ButtonStyle implements $Instance {
                             'package:flutter/src/widgets/widget_state.dart',
                             'WidgetState',
                           ),
-                          [],
                         ),
                       ),
                     ]),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'child',
                   BridgeTypeAnnotation(
@@ -1938,23 +1702,20 @@ class $ButtonStyle implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'Widget',
                       ),
-                      [],
                     ),
                     nullable: true,
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ButtonStyle.new] constructor
@@ -2038,8 +1799,8 @@ class $ButtonStyle implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg23OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Set<WidgetState>, Widget?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2",
+                  "Widget Function(BuildContext, Set<WidgetState>, Widget?);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -2103,8 +1864,8 @@ class $ButtonStyle implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg24OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Set<WidgetState>, Widget?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2",
+                  "Widget Function(BuildContext, Set<WidgetState>, Widget?);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -2472,8 +2233,8 @@ class $ButtonStyle implements $Instance {
                         ? (c as List)[21] as $Value?
                         : null)!
                     as EvalCallable,
-                "Widget Function(BuildContext, Set<WidgetState>, Widget?);export=false" +
-                    ";types=$_callbackType0,$_callbackType1,$_callbackType2",
+                "Widget Function(BuildContext, Set<WidgetState>, Widget?);export=false"
+                ";types=$_callbackType0,$_callbackType1,$_callbackType2",
                 (_callable) =>
                     (
                       bindgenNative0.BuildContext context,
@@ -2546,8 +2307,8 @@ class $ButtonStyle implements $Instance {
                         ? (c as List)[22] as $Value?
                         : null)!
                     as EvalCallable,
-                "Widget Function(BuildContext, Set<WidgetState>, Widget?);export=false" +
-                    ";types=$_callbackType0,$_callbackType1,$_callbackType2",
+                "Widget Function(BuildContext, Set<WidgetState>, Widget?);export=false"
+                ";types=$_callbackType0,$_callbackType1,$_callbackType2",
                 (_callable) =>
                     (
                       bindgenNative0.BuildContext context,

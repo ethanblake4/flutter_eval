@@ -47,18 +47,6 @@ class $AutomaticKeepAliveClientMixin<T extends StatefulWidget>
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-      generics: {
-        'T': BridgeGenericParam(
-          $extends: BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/widgets/framework.dart',
-              'StatefulWidget',
-            ),
-            [],
-          ),
-        ),
-      },
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/widgets/framework.dart', 'State'),
@@ -69,13 +57,23 @@ class $AutomaticKeepAliveClientMixin<T extends StatefulWidget>
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
+      generics: {
+        'T': BridgeGenericParam(
+          $extends: BridgeTypeRef(
+            BridgeTypeSpec(
+              'package:flutter/src/widgets/framework.dart',
+              'StatefulWidget',
+            ),
+          ),
+        ),
+      },
     ),
     constructors: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
   static void configureForRuntime(Runtime runtime) {}
   static void configureForCompile(BridgeDeclarationRegistry registry) =>

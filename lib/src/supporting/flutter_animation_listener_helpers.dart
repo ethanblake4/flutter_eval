@@ -54,8 +54,8 @@ class $AnimationEagerListenerMixin implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, isAbstract: true),
     constructors: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
   static void configureForRuntime(Runtime runtime) {}
   static void configureForCompile(BridgeDeclarationRegistry registry) =>
@@ -96,8 +96,8 @@ class $AnimationLocalListenersMixin implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, isAbstract: true),
     constructors: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
   static void configureForRuntime(Runtime runtime) {}
   static void configureForCompile(BridgeDeclarationRegistry registry) =>
@@ -138,8 +138,8 @@ class $AnimationLocalStatusListenersMixin implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, isAbstract: true),
     constructors: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
   static void configureForRuntime(Runtime runtime) {}
   static void configureForCompile(BridgeDeclarationRegistry registry) =>

@@ -69,32 +69,18 @@ class $BoxShape implements $Instance {
   /// Compile-time class declaration of [$BoxShape]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['rectangle', 'circle'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/painting/box_border.dart',
-                  'BoxShape',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'rectangle': $BoxShape.wrap(BoxShape.rectangle),
     'circle': $BoxShape.wrap(BoxShape.circle),

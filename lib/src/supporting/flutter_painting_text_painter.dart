@@ -70,32 +70,18 @@ class $TextWidthBasis implements $Instance {
   /// Compile-time class declaration of [$TextWidthBasis]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['parent', 'longestLine'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/painting/text_painter.dart',
-                  'TextWidthBasis',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'parent': $TextWidthBasis.wrap(TextWidthBasis.parent),
     'longestLine': $TextWidthBasis.wrap(TextWidthBasis.longestLine),

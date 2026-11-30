@@ -99,32 +99,18 @@ class $KeyEventResult implements $Instance {
   /// Compile-time class declaration of [$KeyEventResult]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['handled', 'ignored', 'skipRemainingHandlers'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/widgets/focus_manager.dart',
-                  'KeyEventResult',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'handled': $KeyEventResult.wrap(KeyEventResult.handled),
     'ignored': $KeyEventResult.wrap(KeyEventResult.ignored),
@@ -205,42 +191,36 @@ class $FocusNode implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTreeMixin',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/change_notifier.dart',
             'ChangeNotifier',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/change_notifier.dart',
             'Listenable',
           ),
-          [],
         ),
       ],
     ),
@@ -252,12 +232,11 @@ class $FocusNode implements $Instance {
             BridgeParameter(
               'debugLabel',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onKey',
               BridgeTypeAnnotation(
@@ -269,24 +248,14 @@ class $FocusNode implements $Instance {
                           'package:flutter/src/widgets/focus_manager.dart',
                           'KeyEventResult',
                         ),
-                        [],
                       ),
                     ),
                     params: [
                       BridgeParameter(
                         'node',
-                        BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec(
-                              'package:flutter/src/widgets/focus_manager.dart',
-                              'FocusNode',
-                            ),
-                            [],
-                          ),
-                        ),
+                        BridgeTypeAnnotation($type),
                         false,
                       ),
-
                       BridgeParameter(
                         'event',
                         BridgeTypeAnnotation(
@@ -295,20 +264,17 @@ class $FocusNode implements $Instance {
                               'package:flutter/src/services/raw_keyboard.dart',
                               'RawKeyEvent',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onKeyEvent',
               BridgeTypeAnnotation(
@@ -320,24 +286,14 @@ class $FocusNode implements $Instance {
                           'package:flutter/src/widgets/focus_manager.dart',
                           'KeyEventResult',
                         ),
-                        [],
                       ),
                     ),
                     params: [
                       BridgeParameter(
                         'node',
-                        BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec(
-                              'package:flutter/src/widgets/focus_manager.dart',
-                              'FocusNode',
-                            ),
-                            [],
-                          ),
-                        ),
+                        BridgeTypeAnnotation($type),
                         false,
                       ),
-
                       BridgeParameter(
                         'event',
                         BridgeTypeAnnotation(
@@ -346,62 +302,53 @@ class $FocusNode implements $Instance {
                               'package:flutter/src/services/hardware_keyboard.dart',
                               'KeyEvent',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'skipTraversal',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'canRequestFocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'descendantsAreFocusable',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'descendantsAreTraversable',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'unfocus': BridgeMethodDef(
         BridgeFunctionDef(
@@ -415,27 +362,21 @@ class $FocusNode implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'UnfocusDisposition',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "UnfocusDisposition.scope",
             ),
           ],
-          params: [],
         ),
       ),
-
       'consumeKeyboardToken': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'attach': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -444,9 +385,23 @@ class $FocusNode implements $Instance {
                 'package:flutter/src/widgets/focus_manager.dart',
                 'FocusAttachment',
               ),
-              [],
             ),
           ),
+          params: [
+            BridgeParameter(
+              'context',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/widgets/framework.dart',
+                    'BuildContext',
+                  ),
+                ),
+                nullable: true,
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'onKeyEvent',
@@ -459,24 +414,14 @@ class $FocusNode implements $Instance {
                           'package:flutter/src/widgets/focus_manager.dart',
                           'KeyEventResult',
                         ),
-                        [],
                       ),
                     ),
                     params: [
                       BridgeParameter(
                         'node',
-                        BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec(
-                              'package:flutter/src/widgets/focus_manager.dart',
-                              'FocusNode',
-                            ),
-                            [],
-                          ),
-                        ),
+                        BridgeTypeAnnotation($type),
                         false,
                       ),
-
                       BridgeParameter(
                         'event',
                         BridgeTypeAnnotation(
@@ -485,20 +430,17 @@ class $FocusNode implements $Instance {
                               'package:flutter/src/services/hardware_keyboard.dart',
                               'KeyEvent',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onKey',
               BridgeTypeAnnotation(
@@ -510,24 +452,14 @@ class $FocusNode implements $Instance {
                           'package:flutter/src/widgets/focus_manager.dart',
                           'KeyEventResult',
                         ),
-                        [],
                       ),
                     ),
                     params: [
                       BridgeParameter(
                         'node',
-                        BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec(
-                              'package:flutter/src/widgets/focus_manager.dart',
-                              'FocusNode',
-                            ),
-                            [],
-                          ),
-                        ),
+                        BridgeTypeAnnotation($type),
                         false,
                       ),
-
                       BridgeParameter(
                         'event',
                         BridgeTypeAnnotation(
@@ -536,13 +468,11 @@ class $FocusNode implements $Instance {
                               'package:flutter/src/services/raw_keyboard.dart',
                               'RawKeyEvent',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
@@ -550,82 +480,44 @@ class $FocusNode implements $Instance {
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'context',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/framework.dart',
-                    'BuildContext',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
-              false,
-            ),
-          ],
         ),
       ),
-
       'dispose': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'requestFocus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'node',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/focus_manager.dart',
-                    'FocusNode',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               true,
             ),
           ],
         ),
       ),
-
       'nextFocus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'previousFocus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'focusInDirection': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'direction',
@@ -635,7 +527,6 @@ class $FocusNode implements $Instance {
                     'package:flutter/src/widgets/focus_traversal.dart',
                     'TraversalDirection',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -643,11 +534,9 @@ class $FocusNode implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -657,7 +546,6 @@ class $FocusNode implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -665,7 +553,6 @@ class $FocusNode implements $Instance {
           ],
         ),
       ),
-
       'debugDescribeChildren': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -676,23 +563,17 @@ class $FocusNode implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsNode',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -700,43 +581,31 @@ class $FocusNode implements $Instance {
       'skipTraversal': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'canRequestFocus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'descendantsAreFocusable': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'descendantsAreTraversable': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'context': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -745,163 +614,81 @@ class $FocusNode implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'BuildContext',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'parent': BridgeMethodDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/widgets/focus_manager.dart',
-                'FocusNode',
-              ),
-              [],
-            ),
-            nullable: true,
-          ),
-          namedParams: [],
-          params: [],
-        ),
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type, nullable: true)),
       ),
-
       'children': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/focus_manager.dart',
-                    'FocusNode',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'traversalChildren': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/focus_manager.dart',
-                    'FocusNode',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'debugLabel': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'descendants': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/focus_manager.dart',
-                    'FocusNode',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'traversalDescendants': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/focus_manager.dart',
-                    'FocusNode',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'ancestors': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/focus_manager.dart',
-                    'FocusNode',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'hasFocus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'hasPrimaryFocus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'highlightMode': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -910,14 +697,10 @@ class $FocusNode implements $Instance {
                 'package:flutter/src/widgets/focus_manager.dart',
                 'FocusHighlightMode',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'nearestScope': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -926,15 +709,11 @@ class $FocusNode implements $Instance {
                 'package:flutter/src/widgets/focus_manager.dart',
                 'FocusScopeNode',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'enclosingScope': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -943,42 +722,30 @@ class $FocusNode implements $Instance {
                 'package:flutter/src/widgets/focus_manager.dart',
                 'FocusScopeNode',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'size': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'offset': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'rect': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -986,76 +753,67 @@ class $FocusNode implements $Instance {
       'skipTraversal': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'canRequestFocus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'descendantsAreFocusable': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'descendantsAreTraversable': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'debugLabel': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               false,
@@ -1075,24 +833,10 @@ class $FocusNode implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'KeyEventResult',
                   ),
-                  [],
                 ),
               ),
               params: [
-                BridgeParameter(
-                  'node',
-                  BridgeTypeAnnotation(
-                    BridgeTypeRef(
-                      BridgeTypeSpec(
-                        'package:flutter/src/widgets/focus_manager.dart',
-                        'FocusNode',
-                      ),
-                      [],
-                    ),
-                  ),
-                  false,
-                ),
-
+                BridgeParameter('node', BridgeTypeAnnotation($type), false),
                 BridgeParameter(
                   'event',
                   BridgeTypeAnnotation(
@@ -1101,20 +845,16 @@ class $FocusNode implements $Instance {
                         'package:flutter/src/services/raw_keyboard.dart',
                         'RawKeyEvent',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onKeyEvent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1125,24 +865,10 @@ class $FocusNode implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'KeyEventResult',
                   ),
-                  [],
                 ),
               ),
               params: [
-                BridgeParameter(
-                  'node',
-                  BridgeTypeAnnotation(
-                    BridgeTypeRef(
-                      BridgeTypeSpec(
-                        'package:flutter/src/widgets/focus_manager.dart',
-                        'FocusNode',
-                      ),
-                      [],
-                    ),
-                  ),
-                  false,
-                ),
-
+                BridgeParameter('node', BridgeTypeAnnotation($type), false),
                 BridgeParameter(
                   'event',
                   BridgeTypeAnnotation(
@@ -1151,22 +877,19 @@ class $FocusNode implements $Instance {
                         'package:flutter/src/services/hardware_keyboard.dart',
                         'KeyEvent',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [FocusNode.new] constructor
@@ -1199,8 +922,8 @@ class $FocusNode implements $Instance {
                 );
                 return runtime.cachedCallback(
                   (s is $Value ? s : null)! as EvalCallable,
-                  "KeyEventResult Function(FocusNode, RawKeyEvent);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "KeyEventResult Function(FocusNode, RawKeyEvent);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (FocusNode node, bindgenNative0.RawKeyEvent event) {
                         return _callable
@@ -1241,8 +964,8 @@ class $FocusNode implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg2OrNull! as EvalCallable,
-                  "KeyEventResult Function(FocusNode, KeyEvent);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "KeyEventResult Function(FocusNode, KeyEvent);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (FocusNode node, bindgenNative1.KeyEvent event) {
                         return _callable
@@ -1577,8 +1300,8 @@ class $FocusNode implements $Instance {
               );
               return runtime.cachedCallback(
                 (s is $Value ? s : null)! as EvalCallable,
-                "KeyEventResult Function(FocusNode, KeyEvent);export=false" +
-                    ";types=$_callbackType0,$_callbackType1",
+                "KeyEventResult Function(FocusNode, KeyEvent);export=false"
+                ";types=$_callbackType0,$_callbackType1",
                 (_callable) => (FocusNode node, bindgenNative1.KeyEvent event) {
                   return _callable
                           .call(
@@ -1629,8 +1352,8 @@ class $FocusNode implements $Instance {
                         ? (c as List)[0] as $Value?
                         : null)!
                     as EvalCallable,
-                "KeyEventResult Function(FocusNode, RawKeyEvent);export=false" +
-                    ";types=$_callbackType0,$_callbackType1",
+                "KeyEventResult Function(FocusNode, RawKeyEvent);export=false"
+                ";types=$_callbackType0,$_callbackType1",
                 (_callable) =>
                     (FocusNode node, bindgenNative0.RawKeyEvent event) {
                       return _callable
@@ -1794,7 +1517,7 @@ class $FocusNode implements $Instance {
         $value.descendantsAreTraversable = value.$reified;
         return;
       case 'onKey':
-        $value.onKey = value == null || value is $null
+        $value.onKey = value is $null
             ? null
             : (() {
                 final _callbackType0 = runtime.lookupType(
@@ -1810,9 +1533,9 @@ class $FocusNode implements $Instance {
                   ),
                 );
                 return runtime.cachedCallback(
-                  value! as EvalCallable,
-                  "KeyEventResult Function(FocusNode, RawKeyEvent);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  value as EvalCallable,
+                  "KeyEventResult Function(FocusNode, RawKeyEvent);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (FocusNode node, bindgenNative0.RawKeyEvent event) {
                         return _callable
@@ -1838,7 +1561,7 @@ class $FocusNode implements $Instance {
               })();
         return;
       case 'onKeyEvent':
-        $value.onKeyEvent = value == null || value is $null
+        $value.onKeyEvent = value is $null
             ? null
             : (() {
                 final _callbackType0 = runtime.lookupType(
@@ -1854,9 +1577,9 @@ class $FocusNode implements $Instance {
                   ),
                 );
                 return runtime.cachedCallback(
-                  value! as EvalCallable,
-                  "KeyEventResult Function(FocusNode, KeyEvent);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  value as EvalCallable,
+                  "KeyEventResult Function(FocusNode, KeyEvent);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (FocusNode node, bindgenNative1.KeyEvent event) {
                         return _callable
@@ -1918,57 +1641,48 @@ class $FocusScopeNode implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/focus_manager.dart',
           'FocusNode',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/focus_manager.dart',
             'FocusNode',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTreeMixin',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/change_notifier.dart',
             'ChangeNotifier',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/change_notifier.dart',
             'Listenable',
           ),
-          [],
         ),
       ],
     ),
@@ -1980,12 +1694,11 @@ class $FocusScopeNode implements $Instance {
             BridgeParameter(
               'debugLabel',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onKeyEvent',
               BridgeTypeAnnotation(
@@ -1997,7 +1710,6 @@ class $FocusScopeNode implements $Instance {
                           'package:flutter/src/widgets/focus_manager.dart',
                           'KeyEventResult',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -2009,12 +1721,10 @@ class $FocusScopeNode implements $Instance {
                               'package:flutter/src/widgets/focus_manager.dart',
                               'FocusNode',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'event',
                         BridgeTypeAnnotation(
@@ -2023,20 +1733,17 @@ class $FocusScopeNode implements $Instance {
                               'package:flutter/src/services/hardware_keyboard.dart',
                               'KeyEvent',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onKey',
               BridgeTypeAnnotation(
@@ -2048,7 +1755,6 @@ class $FocusScopeNode implements $Instance {
                           'package:flutter/src/widgets/focus_manager.dart',
                           'KeyEventResult',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -2060,12 +1766,10 @@ class $FocusScopeNode implements $Instance {
                               'package:flutter/src/widgets/focus_manager.dart',
                               'FocusNode',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'event',
                         BridgeTypeAnnotation(
@@ -2074,38 +1778,33 @@ class $FocusScopeNode implements $Instance {
                               'package:flutter/src/services/raw_keyboard.dart',
                               'RawKeyEvent',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'skipTraversal',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'canRequestFocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'traversalEdgeBehavior',
               BridgeTypeAnnotation(
@@ -2114,13 +1813,11 @@ class $FocusScopeNode implements $Instance {
                     'package:flutter/src/widgets/focus_traversal.dart',
                     'TraversalEdgeBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "TraversalEdgeBehavior.closedLoop",
             ),
-
             BridgeParameter(
               'directionalTraversalEdgeBehavior',
               BridgeTypeAnnotation(
@@ -2129,46 +1826,27 @@ class $FocusScopeNode implements $Instance {
                     'package:flutter/src/widgets/focus_traversal.dart',
                     'TraversalEdgeBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "TraversalEdgeBehavior.stop",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'setFirstFocus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
-            BridgeParameter(
-              'scope',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/focus_manager.dart',
-                    'FocusScopeNode',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('scope', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
-
       'autofocus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'node',
@@ -2178,7 +1856,6 @@ class $FocusScopeNode implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'FocusNode',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -2186,19 +1863,14 @@ class $FocusScopeNode implements $Instance {
           ],
         ),
       ),
-
       'requestScopeFocus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -2208,7 +1880,6 @@ class $FocusScopeNode implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -2219,41 +1890,22 @@ class $FocusScopeNode implements $Instance {
     },
     getters: {
       'nearestScope': BridgeMethodDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/widgets/focus_manager.dart',
-                'FocusScopeNode',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
-          params: [],
-        ),
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
-
       'descendantsAreFocusable': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isFirstFocus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'focusedChild': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -2262,15 +1914,11 @@ class $FocusScopeNode implements $Instance {
                 'package:flutter/src/widgets/focus_manager.dart',
                 'FocusNode',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'traversalChildren': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -2281,16 +1929,12 @@ class $FocusScopeNode implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'FocusNode',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'traversalDescendants': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -2301,17 +1945,13 @@ class $FocusScopeNode implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'FocusNode',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'traversalEdgeBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -2320,12 +1960,9 @@ class $FocusScopeNode implements $Instance {
               'package:flutter/src/widgets/focus_traversal.dart',
               'TraversalEdgeBehavior',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'directionalTraversalEdgeBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2333,14 +1970,12 @@ class $FocusScopeNode implements $Instance {
               'package:flutter/src/widgets/focus_traversal.dart',
               'TraversalEdgeBehavior',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [FocusScopeNode.new] constructor
@@ -2373,8 +2008,8 @@ class $FocusScopeNode implements $Instance {
                 );
                 return runtime.cachedCallback(
                   (s is $Value ? s : null)! as EvalCallable,
-                  "KeyEventResult Function(FocusNode, KeyEvent);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "KeyEventResult Function(FocusNode, KeyEvent);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (FocusNode node, bindgenNative1.KeyEvent event) {
                         return _callable
@@ -2415,8 +2050,8 @@ class $FocusScopeNode implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg2OrNull! as EvalCallable,
-                  "KeyEventResult Function(FocusNode, RawKeyEvent);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "KeyEventResult Function(FocusNode, RawKeyEvent);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (FocusNode node, bindgenNative0.RawKeyEvent event) {
                         return _callable
@@ -2655,32 +2290,18 @@ class $FocusHighlightMode implements $Instance {
   /// Compile-time class declaration of [$FocusHighlightMode]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['touch', 'traditional'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/widgets/focus_manager.dart',
-                  'FocusHighlightMode',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'touch': $FocusHighlightMode.wrap(FocusHighlightMode.touch),
     'traditional': $FocusHighlightMode.wrap(FocusHighlightMode.traditional),

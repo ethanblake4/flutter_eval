@@ -251,26 +251,18 @@ class $ColorSpace implements $Instance {
   /// Compile-time class declaration of [$ColorSpace]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['sRGB', 'extendedSRGB', 'displayP3'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'sRGB': $ColorSpace.wrap(ColorSpace.sRGB),
     'extendedSRGB': $ColorSpace.wrap(ColorSpace.extendedSRGB),
@@ -368,20 +360,17 @@ class $Color implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
-        isFactory: false,
       ),
-
       'from': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -389,382 +378,295 @@ class $Color implements $Instance {
             BridgeParameter(
               'alpha',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'red',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'green',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'blue',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'colorSpace',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace')),
               ),
               true,
               defaultValueSource: "ColorSpace.sRGB",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'fromARGB': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'a',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
-
             BridgeParameter(
               'r',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
-
             BridgeParameter(
               'g',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
-
             BridgeParameter(
               'b',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
-        isFactory: false,
       ),
-
       'fromRGBO': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'r',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
-
             BridgeParameter(
               'g',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
-
             BridgeParameter(
               'b',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
-
             BridgeParameter(
               'opacity',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'toARGB32': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'withValues': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-          ),
+          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'alpha',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'red',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'green',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'blue',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'colorSpace',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'withAlpha': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'a',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'withOpacity': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'opacity',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'withRed': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'r',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'withGreen': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'g',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'withBlue': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'b',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'computeLuminance': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-            nullable: true,
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type, nullable: true),
           params: [
             BridgeParameter(
               'x',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               'y',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'alphaBlend': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'foreground',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'background',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-              ),
-              false,
-            ),
+            BridgeParameter('foreground', BridgeTypeAnnotation($type), false),
+            BridgeParameter('background', BridgeTypeAnnotation($type), false),
           ],
         ),
-
         isStatic: true,
       ),
-
       'getAlphaFromOpacity': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'opacity',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
     },
@@ -772,102 +674,75 @@ class $Color implements $Instance {
       'value': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'alpha': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'opacity': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'red': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'green': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'blue': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'a': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'r': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'g': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'b': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'colorSpace': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Color.new] constructor
@@ -1201,25 +1076,18 @@ class $UiImage implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
     methods: {
       'dispose': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'toByteData': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:typed_data', 'ByteData'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'ByteData')),
                 nullable: true,
               ),
             ]),
@@ -1228,55 +1096,36 @@ class $UiImage implements $Instance {
             BridgeParameter(
               'format',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ImageByteFormat'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ImageByteFormat')),
               ),
               true,
               defaultValueSource: "ImageByteFormat.rawRgba",
             ),
           ],
-          params: [],
         ),
       ),
-
       'debugGetOpenHandleStackTraces': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'StackTrace'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'StackTrace')),
               ),
             ]),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'clone': BridgeMethodDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image'), []),
-          ),
-          namedParams: [],
-          params: [],
-        ),
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
-
       'isCloneOf': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
-            BridgeParameter(
-              'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image'), []),
-              ),
-              false,
-            ),
+            BridgeParameter('other', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
@@ -1285,24 +1134,18 @@ class $UiImage implements $Instance {
       'debugDisposed': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'colorSpace': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'onCreate': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -1310,60 +1153,37 @@ class $UiImage implements $Instance {
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
               params: [
-                BridgeParameter(
-                  'image',
-                  BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image'), []),
-                  ),
-                  false,
-                ),
+                BridgeParameter('image', BridgeTypeAnnotation($type), false),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
         isStatic: true,
       ),
-
       'onDispose': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
               params: [
-                BridgeParameter(
-                  'image',
-                  BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image'), []),
-                  ),
-                  false,
-                ),
+                BridgeParameter('image', BridgeTypeAnnotation($type), false),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
         isStatic: true,
       ),
-
       'width': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
       ),
-
       'height': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Image.onCreate] getter
@@ -1403,7 +1223,8 @@ class $UiImage implements $Instance {
             );
             return runtime.cachedCallback(
               (r as $Value?)! as EvalCallable,
-              "void Function(Image);export=false" + ";types=$_callbackType0",
+              "void Function(Image);export=false"
+              ";types=$_callbackType0",
               (_callable) => (Image image) {
                 _callable.call(
                   runtime,
@@ -1437,7 +1258,8 @@ class $UiImage implements $Instance {
             );
             return runtime.cachedCallback(
               (r as $Value?)! as EvalCallable,
-              "void Function(Image);export=false" + ";types=$_callbackType0",
+              "void Function(Image);export=false"
+              ";types=$_callbackType0",
               (_callable) => (Image image) {
                 _callable.call(
                   runtime,
@@ -1626,26 +1448,18 @@ class $Clip implements $Instance {
   /// Compile-time class declaration of [$Clip]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['none', 'hardEdge', 'antiAlias', 'antiAliasWithSaveLayer'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'none': $Clip.wrap(Clip.none),
     'hardEdge': $Clip.wrap(Clip.hardEdge),
@@ -1716,20 +1530,18 @@ class $Canvas implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'recorder',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PictureRecorder'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PictureRecorder')),
               ),
               false,
             ),
-
             BridgeParameter(
               'cullRect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
                 nullable: true,
               ),
               true,
@@ -1739,1159 +1551,971 @@ class $Canvas implements $Instance {
         isFactory: true,
       ),
     },
-
     methods: {
       'save': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'saveLayer': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'bounds',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'restore': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'restoreToCount': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'count',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'getSaveCount': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'translate': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'dx',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'dy',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'scale': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'sx',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'sy',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'rotate': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'radians',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'skew': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'sx',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'sy',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'transform': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'matrix4',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:typed_data', 'Float64List'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'Float64List')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'getTransform': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'Float64List'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'Float64List')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'clipRect': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
+          params: [
+            BridgeParameter(
+              'rect',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'clipOp',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ClipOp'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ClipOp')),
               ),
               true,
               defaultValueSource: "ClipOp.intersect",
             ),
-
             BridgeParameter(
               'doAntiAlias',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
-            ),
-          ],
-          params: [
-            BridgeParameter(
-              'rect',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
-              ),
-              false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'clipRRect': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [
-            BridgeParameter(
-              'doAntiAlias',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
-              ),
-              true,
-              defaultValueSource: "true",
-            ),
-          ],
           params: [
             BridgeParameter(
               'rrect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect')),
               ),
               false,
             ),
           ],
-        ),
-
-        isAbstract: true,
-      ),
-
-      'clipRSuperellipse': BridgeMethodDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           namedParams: [
             BridgeParameter(
               'doAntiAlias',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
           ],
+        ),
+        isAbstract: true,
+      ),
+      'clipRSuperellipse': BridgeMethodDef(
+        BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           params: [
             BridgeParameter(
               'rsuperellipse',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RSuperellipse'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RSuperellipse')),
               ),
               false,
             ),
           ],
-        ),
-
-        isAbstract: true,
-      ),
-
-      'clipPath': BridgeMethodDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           namedParams: [
             BridgeParameter(
               'doAntiAlias',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
           ],
+        ),
+        isAbstract: true,
+      ),
+      'clipPath': BridgeMethodDef(
+        BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           params: [
             BridgeParameter(
               'path',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path')),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'doAntiAlias',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
+              ),
+              true,
+              defaultValueSource: "true",
+            ),
+          ],
         ),
-
         isAbstract: true,
       ),
-
       'getLocalClipBounds': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'getDestinationClipBounds': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'drawColor': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'blendMode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawLine': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'p1',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               false,
             ),
-
             BridgeParameter(
               'p2',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawPaint': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawRect': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawRRect': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rrect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawDRRect': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'outer',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'inner',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawRSuperellipse': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rsuperellipse',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RSuperellipse'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RSuperellipse')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawOval': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawCircle': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'c',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               false,
             ),
-
             BridgeParameter(
               'radius',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawArc': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'startAngle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'sweepAngle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'useCenter',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawPath': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'path',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawImage': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'image',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image')),
               ),
               false,
             ),
-
             BridgeParameter(
               'offset',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawImageRect': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'image',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image')),
               ),
               false,
             ),
-
             BridgeParameter(
               'src',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'dst',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawImageNine': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'image',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image')),
               ),
               false,
             ),
-
             BridgeParameter(
               'center',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'dst',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawPicture': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'picture',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Picture'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Picture')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawParagraph': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'paragraph',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paragraph'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paragraph')),
               ),
               false,
             ),
-
             BridgeParameter(
               'offset',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawPoints': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'pointMode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointMode'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointMode')),
               ),
               false,
             ),
-
             BridgeParameter(
               'points',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
                   ),
                 ]),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawRawPoints': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'pointMode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointMode'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointMode')),
               ),
               false,
             ),
-
             BridgeParameter(
               'points',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:typed_data', 'Float32List'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'Float32List')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawVertices': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'vertices',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Vertices'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Vertices')),
               ),
               false,
             ),
-
             BridgeParameter(
               'blendMode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawAtlas': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'atlas',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image')),
               ),
               false,
             ),
-
             BridgeParameter(
               'transforms',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RSTransform'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RSTransform')),
                   ),
                 ]),
               ),
               false,
             ),
-
             BridgeParameter(
               'rects',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
                   ),
                 ]),
               ),
               false,
             ),
-
             BridgeParameter(
               'colors',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                   ),
                 ]),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'blendMode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode')),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'cullRect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawRawAtlas': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'atlas',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image')),
               ),
               false,
             ),
-
             BridgeParameter(
               'rstTransforms',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:typed_data', 'Float32List'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'Float32List')),
               ),
               false,
             ),
-
             BridgeParameter(
               'rects',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:typed_data', 'Float32List'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'Float32List')),
               ),
               false,
             ),
-
             BridgeParameter(
               'colors',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:typed_data', 'Int32List'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'Int32List')),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'blendMode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode')),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'cullRect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drawShadow': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'path',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path')),
               ),
               false,
             ),
-
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'elevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'transparentOccluder',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
     },
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Canvas.new] constructor
@@ -3707,95 +3331,76 @@ class $Picture implements $Instance {
     BridgeClassType($type, isAbstract: true),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       'toImage': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image')),
               ),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'width',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
-
             BridgeParameter(
               'height',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'toImageSync': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Image')),
           ),
+          params: [
+            BridgeParameter(
+              'width',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
+              ),
+              false,
+            ),
+            BridgeParameter(
+              'height',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'targetFormat',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'TargetPixelFormat'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TargetPixelFormat')),
               ),
               true,
               defaultValueSource: "TargetPixelFormat.dontCare",
             ),
           ],
-          params: [
-            BridgeParameter(
-              'width',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'height',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-              ),
-              false,
-            ),
-          ],
         ),
-
         isAbstract: true,
       ),
-
       'dispose': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
     },
@@ -3803,28 +3408,20 @@ class $Picture implements $Instance {
       'debugDisposed': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'approximateBytesUsed': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
     },
-    setters: {},
     fields: {
       'onCreate': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -3832,37 +3429,22 @@ class $Picture implements $Instance {
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
               params: [
-                BridgeParameter(
-                  'picture',
-                  BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Picture'), []),
-                  ),
-                  false,
-                ),
+                BridgeParameter('picture', BridgeTypeAnnotation($type), false),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
         isStatic: true,
       ),
-
       'onDispose': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
               params: [
-                BridgeParameter(
-                  'picture',
-                  BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Picture'), []),
-                  ),
-                  false,
-                ),
+                BridgeParameter('picture', BridgeTypeAnnotation($type), false),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
@@ -3870,8 +3452,8 @@ class $Picture implements $Instance {
         isStatic: true,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Picture.onCreate] getter
@@ -3911,7 +3493,8 @@ class $Picture implements $Instance {
             );
             return runtime.cachedCallback(
               (r as $Value?)! as EvalCallable,
-              "void Function(Picture);export=false" + ";types=$_callbackType0",
+              "void Function(Picture);export=false"
+              ";types=$_callbackType0",
               (_callable) => (Picture picture) {
                 _callable.call(
                   runtime,
@@ -3945,7 +3528,8 @@ class $Picture implements $Instance {
             );
             return runtime.cachedCallback(
               (r as $Value?)! as EvalCallable,
-              "void Function(Picture);export=false" + ";types=$_callbackType0",
+              "void Function(Picture);export=false"
+              ";types=$_callbackType0",
               (_callable) => (Picture picture) {
                 _callable.call(
                   runtime,
@@ -4090,25 +3674,17 @@ class $PictureRecorder implements $Instance {
     BridgeClassType($type, isAbstract: true),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
         isFactory: true,
       ),
     },
-
     methods: {
       'endRecording': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Picture'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Picture')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
     },
@@ -4116,19 +3692,14 @@ class $PictureRecorder implements $Instance {
       'isRecording': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [PictureRecorder.new] constructor
@@ -4212,26 +3783,18 @@ class $TargetPixelFormat implements $Instance {
   /// Compile-time class declaration of [$TargetPixelFormat]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['dontCare', 'rgbaFloat32', 'rFloat32'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TargetPixelFormat'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'dontCare': $TargetPixelFormat.wrap(TargetPixelFormat.dontCare),
     'rgbaFloat32': $TargetPixelFormat.wrap(TargetPixelFormat.rgbaFloat32),
@@ -4301,175 +3864,118 @@ class $Paint implements $Instance {
     BridgeClassType($type),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
-
       'from': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
-            BridgeParameter(
-              'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
-              ),
-              false,
-            ),
+            BridgeParameter('other', BridgeTypeAnnotation($type), false),
           ],
         ),
-        isFactory: false,
       ),
     },
-
-    methods: {},
     getters: {
       'isAntiAlias': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'color': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'blendMode': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'style': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PaintingStyle'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PaintingStyle')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'strokeWidth': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'strokeCap': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'StrokeCap'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'StrokeCap')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'strokeJoin': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'StrokeJoin'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'StrokeJoin')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'strokeMiterLimit': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'maskFilter': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'MaskFilter'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'MaskFilter')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'filterQuality': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shader': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shader'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shader')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'colorFilter': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorFilter'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorFilter')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'imageFilter': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ImageFilter'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ImageFilter')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'invertColors': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -4477,140 +3983,123 @@ class $Paint implements $Instance {
       'isAntiAlias': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'color': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'blendMode': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'style': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PaintingStyle'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PaintingStyle')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'strokeWidth': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'strokeCap': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'StrokeCap'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'StrokeCap')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'strokeJoin': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'StrokeJoin'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'StrokeJoin')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'strokeMiterLimit': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'maskFilter': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'MaskFilter'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'MaskFilter')),
                 nullable: true,
               ),
               false,
@@ -4618,32 +4107,28 @@ class $Paint implements $Instance {
           ],
         ),
       ),
-
       'filterQuality': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'shader': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shader'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shader')),
                 nullable: true,
               ),
               false,
@@ -4651,16 +4136,14 @@ class $Paint implements $Instance {
           ],
         ),
       ),
-
       'colorFilter': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorFilter'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorFilter')),
                 nullable: true,
               ),
               false,
@@ -4668,16 +4151,14 @@ class $Paint implements $Instance {
           ],
         ),
       ),
-
       'imageFilter': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ImageFilter'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ImageFilter')),
                 nullable: true,
               ),
               false,
@@ -4685,16 +4166,14 @@ class $Paint implements $Instance {
           ],
         ),
       ),
-
       'invertColors': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
@@ -4702,9 +4181,8 @@ class $Paint implements $Instance {
         ),
       ),
     },
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Paint.new] constructor
@@ -4867,948 +4345,767 @@ class $Path implements $Instance {
     BridgeClassType($type, isAbstract: true),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
         isFactory: true,
       ),
-
       'from': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
-            BridgeParameter(
-              'source',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path'), []),
-              ),
-              false,
-            ),
+            BridgeParameter('source', BridgeTypeAnnotation($type), false),
           ],
         ),
         isFactory: true,
       ),
     },
-
     methods: {
       'moveTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'x',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'relativeMoveTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'dx',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'dy',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'lineTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'x',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'relativeLineTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'dx',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'dy',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'quadraticBezierTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'x1',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y1',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'x2',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y2',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'relativeQuadraticBezierTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'x1',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y1',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'x2',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y2',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'cubicTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'x1',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y1',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'x2',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y2',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'x3',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y3',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'relativeCubicTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'x1',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y1',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'x2',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y2',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'x3',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y3',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'conicTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'x1',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y1',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'x2',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y2',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'w',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'relativeConicTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'x1',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y1',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'x2',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'y2',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'w',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'arcTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'startAngle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'sweepAngle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'forceMoveTo',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'arcToPoint': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [
-            BridgeParameter(
-              'radius',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
-              ),
-              true,
-              defaultValueSource: "Radius.zero",
-            ),
-
-            BridgeParameter(
-              'rotation',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
-              ),
-              true,
-              defaultValueSource: "0.0",
-            ),
-
-            BridgeParameter(
-              'largeArc',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
-              ),
-              true,
-              defaultValueSource: "false",
-            ),
-
-            BridgeParameter(
-              'clockwise',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
-              ),
-              true,
-              defaultValueSource: "true",
-            ),
-          ],
           params: [
             BridgeParameter(
               'arcEnd',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               false,
             ),
           ],
-        ),
-
-        isAbstract: true,
-      ),
-
-      'relativeArcToPoint': BridgeMethodDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           namedParams: [
             BridgeParameter(
               'radius',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
               defaultValueSource: "Radius.zero",
             ),
-
             BridgeParameter(
               'rotation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'largeArc',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'clockwise',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
           ],
+        ),
+        isAbstract: true,
+      ),
+      'relativeArcToPoint': BridgeMethodDef(
+        BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           params: [
             BridgeParameter(
               'arcEndDelta',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'radius',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
+              ),
+              true,
+              defaultValueSource: "Radius.zero",
+            ),
+            BridgeParameter(
+              'rotation',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
+              ),
+              true,
+              defaultValueSource: "0.0",
+            ),
+            BridgeParameter(
+              'largeArc',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
+              ),
+              true,
+              defaultValueSource: "false",
+            ),
+            BridgeParameter(
+              'clockwise',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
+              ),
+              true,
+              defaultValueSource: "true",
+            ),
+          ],
         ),
-
         isAbstract: true,
       ),
-
       'addRect': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'addOval': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'oval',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'addArc': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'oval',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'startAngle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'sweepAngle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'addPolygon': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'points',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
                   ),
                 ]),
               ),
               false,
             ),
-
             BridgeParameter(
               'close',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'addRRect': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rrect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'addRSuperellipse': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rsuperellipse',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RSuperellipse'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RSuperellipse')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'addPath': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
+          params: [
+            BridgeParameter('path', BridgeTypeAnnotation($type), false),
+            BridgeParameter(
+              'offset',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'matrix4',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:typed_data', 'Float64List'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'Float64List')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'path',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path'), []),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'offset',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
-              ),
-              false,
-            ),
-          ],
         ),
-
         isAbstract: true,
       ),
-
       'extendWithPath': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
+          params: [
+            BridgeParameter('path', BridgeTypeAnnotation($type), false),
+            BridgeParameter(
+              'offset',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'matrix4',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:typed_data', 'Float64List'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'Float64List')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'path',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path'), []),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'offset',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
-              ),
-              false,
-            ),
-          ],
         ),
-
         isAbstract: true,
       ),
-
       'close': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'reset': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'contains': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'point',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'shift': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path'), []),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'offset',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'transform': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path'), []),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'matrix4',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:typed_data', 'Float64List'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'Float64List')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'getBounds': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'combine': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path'), []),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'operation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PathOperation'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PathOperation')),
               ),
               false,
             ),
-
-            BridgeParameter(
-              'path1',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path'), []),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'path2',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path'), []),
-              ),
-              false,
-            ),
+            BridgeParameter('path1', BridgeTypeAnnotation($type), false),
+            BridgeParameter('path2', BridgeTypeAnnotation($type), false),
           ],
         ),
-
         isStatic: true,
       ),
-
       'computeMetrics': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PathMetrics'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PathMetrics')),
           ),
           namedParams: [
             BridgeParameter(
               'forceClosed',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
           ],
-          params: [],
         ),
-
         isAbstract: true,
       ),
     },
@@ -5816,12 +5113,9 @@ class $Path implements $Instance {
       'fillType': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PathFillType'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PathFillType')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
     },
@@ -5829,24 +5123,21 @@ class $Path implements $Instance {
       'fillType': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PathFillType'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PathFillType')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
     },
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Path.new] constructor

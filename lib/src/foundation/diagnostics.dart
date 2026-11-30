@@ -102,7 +102,6 @@ class $DiagnosticLevel implements $Instance {
   /// Compile-time class declaration of [$DiagnosticLevel]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: [
       'hidden',
       'fine',
@@ -114,30 +113,17 @@ class $DiagnosticLevel implements $Instance {
       'error',
       'off',
     ],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/foundation/diagnostics.dart',
-                  'DiagnosticLevel',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'hidden': $DiagnosticLevel.wrap(DiagnosticLevel.hidden),
     'fine': $DiagnosticLevel.wrap(DiagnosticLevel.fine),
@@ -227,7 +213,6 @@ class $DiagnosticsTreeStyle implements $Instance {
   /// Compile-time class declaration of [$DiagnosticsTreeStyle]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: [
       'none',
       'sparse',
@@ -242,30 +227,17 @@ class $DiagnosticsTreeStyle implements $Instance {
       'shallow',
       'truncateChildren',
     ],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/foundation/diagnostics.dart',
-                  'DiagnosticsTreeStyle',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'none': $DiagnosticsTreeStyle.wrap(DiagnosticsTreeStyle.none),
     'sparse': $DiagnosticsTreeStyle.wrap(DiagnosticsTreeStyle.sparse),
@@ -364,415 +336,334 @@ class $TextTreeConfiguration implements $Instance {
             BridgeParameter(
               'prefixLineOne',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
-
             BridgeParameter(
               'prefixOtherLines',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
-
             BridgeParameter(
               'prefixLastChildLineOne',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
-
             BridgeParameter(
               'prefixOtherLinesRootNode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
-
             BridgeParameter(
               'linkCharacter',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
-
             BridgeParameter(
               'propertyPrefixIfChildren',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
-
             BridgeParameter(
               'propertyPrefixNoChildren',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
-
             BridgeParameter(
               'lineBreak',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "'\\n'",
             ),
-
             BridgeParameter(
               'lineBreakProperties',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'afterName',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "':'",
             ),
-
             BridgeParameter(
               'afterDescriptionIfBody',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'afterDescription',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'beforeProperties',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'afterProperties',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'mandatoryAfterProperties',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'propertySeparator',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'bodyIndent',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'footer',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'showChildren',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'addBlankLineIfNoChildren',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'isNameOnOwnLine',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'isBlankLineBetweenPropertiesAndChildren',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'beforeName',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'suffixLineOne',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'mandatoryFooter',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'prefixLineOne': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'suffixLineOne': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'prefixOtherLines': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'prefixLastChildLineOne': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'prefixOtherLinesRootNode': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'propertyPrefixIfChildren': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'propertyPrefixNoChildren': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'linkCharacter': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'childLinkSpace': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'lineBreak': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'lineBreakProperties': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'beforeName': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'afterName': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'afterDescriptionIfBody': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'afterDescription': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'beforeProperties': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'afterProperties': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'mandatoryAfterProperties': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'propertySeparator': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'bodyIndent': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'showChildren': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'addBlankLineIfNoChildren': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'isNameOnOwnLine': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'footer': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'mandatoryFooter': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'isBlankLineBetweenPropertiesAndChildren': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [TextTreeConfiguration.new] constructor
@@ -1010,12 +901,11 @@ class $DiagnosticsNode implements $Instance {
             BridgeParameter(
               'name',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -1024,48 +914,50 @@ class $DiagnosticsNode implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsTreeStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'showName',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'showSeparator',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'linePrefix',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'message': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
+          params: [
+            BridgeParameter(
+              'message',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'style',
@@ -1075,13 +967,11 @@ class $DiagnosticsNode implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsTreeStyle',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DiagnosticsTreeStyle.singleLine",
             ),
-
             BridgeParameter(
               'level',
               BridgeTypeAnnotation(
@@ -1090,41 +980,29 @@ class $DiagnosticsNode implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticLevel',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DiagnosticLevel.info",
             ),
-
             BridgeParameter(
               'allowWrap',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
-            ),
-          ],
-          params: [
-            BridgeParameter(
-              'message',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-              ),
-              false,
             ),
           ],
         ),
         isFactory: true,
       ),
     },
-
     methods: {
       'toDescription': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
           namedParams: [
             BridgeParameter(
@@ -1135,25 +1013,20 @@ class $DiagnosticsNode implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'TextTreeConfiguration',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'isFiltered': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'minLevel',
@@ -1163,7 +1036,6 @@ class $DiagnosticsNode implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticLevel',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1171,83 +1043,54 @@ class $DiagnosticsNode implements $Instance {
           ],
         ),
       ),
-
       'getProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/foundation/diagnostics.dart',
-                    'DiagnosticsNode',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'getChildren': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/foundation/diagnostics.dart',
-                    'DiagnosticsNode',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'toTimelineArguments': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
             ]),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'toJsonMap': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'delegate',
@@ -1257,7 +1100,6 @@ class $DiagnosticsNode implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsSerializationDelegate',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1265,21 +1107,19 @@ class $DiagnosticsNode implements $Instance {
           ],
         ),
       ),
-
       'toJsonMapIterative': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'delegate',
@@ -1289,7 +1129,6 @@ class $DiagnosticsNode implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsSerializationDelegate',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1297,7 +1136,6 @@ class $DiagnosticsNode implements $Instance {
           ],
         ),
       ),
-
       'toJsonList': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1305,52 +1143,32 @@ class $DiagnosticsNode implements $Instance {
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                     nullable: true,
                   ),
                 ]),
               ),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'nodes',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-                  BridgeTypeAnnotation(
-                    BridgeTypeRef(
-                      BridgeTypeSpec(
-                        'package:flutter/src/foundation/diagnostics.dart',
-                        'DiagnosticsNode',
-                      ),
-                      [],
-                    ),
-                  ),
+                  BridgeTypeAnnotation($type),
                 ]),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'parent',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/foundation/diagnostics.dart',
-                    'DiagnosticsNode',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               'delegate',
               BridgeTypeAnnotation(
@@ -1359,41 +1177,36 @@ class $DiagnosticsNode implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsSerializationDelegate',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'toStringDeep': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
           namedParams: [
             BridgeParameter(
               'prefixLineOne',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'prefixOtherLines',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'parentConfiguration',
               BridgeTypeAnnotation(
@@ -1402,13 +1215,11 @@ class $DiagnosticsNode implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'TextTreeConfiguration',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'minLevel',
               BridgeTypeAnnotation(
@@ -1417,23 +1228,20 @@ class $DiagnosticsNode implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticLevel',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DiagnosticLevel.debug",
             ),
-
             BridgeParameter(
               'wrapWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               true,
               defaultValueSource: "65",
             ),
           ],
-          params: [],
         ),
       ),
     },
@@ -1446,100 +1254,72 @@ class $DiagnosticsNode implements $Instance {
                 'package:flutter/src/foundation/diagnostics.dart',
                 'DiagnosticLevel',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'emptyBodyDescription': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'value': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'allowWrap': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'allowNameWrap': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'allowTruncate': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'name': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'showSeparator': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'showName': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'linePrefix': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'style': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1547,15 +1327,13 @@ class $DiagnosticsNode implements $Instance {
               'package:flutter/src/foundation/diagnostics.dart',
               'DiagnosticsTreeStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [DiagnosticsNode.message] constructor
@@ -1906,295 +1684,139 @@ class $DiagnosticsProperty<T> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
-      generics: {'T': BridgeGenericParam()},
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/foundation/diagnostics.dart',
           'DiagnosticsNode',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticsNode',
           ),
-          [],
         ),
       ],
+      generics: {'T': BridgeGenericParam()},
     ),
     constructors: {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [
-            BridgeParameter(
-              'description',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'ifNull',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'ifEmpty',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'showName',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
-              ),
-              true,
-              defaultValueSource: "true",
-            ),
-
-            BridgeParameter(
-              'showSeparator',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
-              ),
-              true,
-              defaultValueSource: "true",
-            ),
-
-            BridgeParameter(
-              'defaultValue',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
-              defaultValueSource: "kNoDefaultValue",
-            ),
-
-            BridgeParameter(
-              'tooltip',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'missingIfNull',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
-              ),
-              true,
-              defaultValueSource: "false",
-            ),
-
-            BridgeParameter(
-              'linePrefix',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'expandableValue',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
-              ),
-              true,
-              defaultValueSource: "false",
-            ),
-
-            BridgeParameter(
-              'allowWrap',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
-              ),
-              true,
-              defaultValueSource: "true",
-            ),
-
-            BridgeParameter(
-              'allowNameWrap',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
-              ),
-              true,
-              defaultValueSource: "true",
-            ),
-
-            BridgeParameter(
-              'style',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/foundation/diagnostics.dart',
-                    'DiagnosticsTreeStyle',
-                  ),
-                  [],
-                ),
-              ),
-              true,
-              defaultValueSource: "DiagnosticsTreeStyle.singleLine",
-            ),
-
-            BridgeParameter(
-              'level',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/foundation/diagnostics.dart',
-                    'DiagnosticLevel',
-                  ),
-                  [],
-                ),
-              ),
-              true,
-              defaultValueSource: "DiagnosticLevel.info",
-            ),
-          ],
           params: [
             BridgeParameter(
               'name',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
               false,
             ),
           ],
-        ),
-        isFactory: false,
-      ),
-
-      'lazy': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'description',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'ifNull',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'ifEmpty',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'showName',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'showSeparator',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'defaultValue',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
               defaultValueSource: "kNoDefaultValue",
             ),
-
             BridgeParameter(
               'tooltip',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'missingIfNull',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
+            BridgeParameter(
+              'linePrefix',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+                nullable: true,
+              ),
+              true,
+            ),
             BridgeParameter(
               'expandableValue',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'allowWrap',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'allowNameWrap',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -2203,13 +1825,11 @@ class $DiagnosticsProperty<T> implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsTreeStyle',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DiagnosticsTreeStyle.singleLine",
             ),
-
             BridgeParameter(
               'level',
               BridgeTypeAnnotation(
@@ -2218,23 +1838,26 @@ class $DiagnosticsProperty<T> implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticLevel',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DiagnosticLevel.info",
             ),
           ],
+        ),
+      ),
+      'lazy': BridgeConstructorDef(
+        BridgeFunctionDef(
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'name',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'computeValue',
               BridgeTypeAnnotation(
@@ -2244,34 +1867,146 @@ class $DiagnosticsProperty<T> implements $Instance {
                       BridgeTypeRef.ref('T'),
                       nullable: true,
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'description',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'ifNull',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'ifEmpty',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'showName',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
+              ),
+              true,
+              defaultValueSource: "true",
+            ),
+            BridgeParameter(
+              'showSeparator',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
+              ),
+              true,
+              defaultValueSource: "true",
+            ),
+            BridgeParameter(
+              'defaultValue',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+              defaultValueSource: "kNoDefaultValue",
+            ),
+            BridgeParameter(
+              'tooltip',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'missingIfNull',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
+              ),
+              true,
+              defaultValueSource: "false",
+            ),
+            BridgeParameter(
+              'expandableValue',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
+              ),
+              true,
+              defaultValueSource: "false",
+            ),
+            BridgeParameter(
+              'allowWrap',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
+              ),
+              true,
+              defaultValueSource: "true",
+            ),
+            BridgeParameter(
+              'allowNameWrap',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
+              ),
+              true,
+              defaultValueSource: "true",
+            ),
+            BridgeParameter(
+              'style',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/foundation/diagnostics.dart',
+                    'DiagnosticsTreeStyle',
+                  ),
+                ),
+              ),
+              true,
+              defaultValueSource: "DiagnosticsTreeStyle.singleLine",
+            ),
+            BridgeParameter(
+              'level',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/foundation/diagnostics.dart',
+                    'DiagnosticLevel',
+                  ),
+                ),
+              ),
+              true,
+              defaultValueSource: "DiagnosticLevel.info",
+            ),
+          ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'toJsonMap': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'delegate',
@@ -2281,7 +2016,6 @@ class $DiagnosticsProperty<T> implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsSerializationDelegate',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -2289,11 +2023,10 @@ class $DiagnosticsProperty<T> implements $Instance {
           ],
         ),
       ),
-
       'valueToString': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
           namedParams: [
             BridgeParameter(
@@ -2304,21 +2037,18 @@ class $DiagnosticsProperty<T> implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'TextTreeConfiguration',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'toDescription': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
           namedParams: [
             BridgeParameter(
@@ -2329,17 +2059,14 @@ class $DiagnosticsProperty<T> implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'TextTreeConfiguration',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'getProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -2350,16 +2077,12 @@ class $DiagnosticsProperty<T> implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsNode',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'getChildren': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -2370,13 +2093,10 @@ class $DiagnosticsProperty<T> implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsNode',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -2384,42 +2104,30 @@ class $DiagnosticsProperty<T> implements $Instance {
       'propertyType': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'value': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'exception': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isInteresting': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'level': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -2428,78 +2136,59 @@ class $DiagnosticsProperty<T> implements $Instance {
                 'package:flutter/src/foundation/diagnostics.dart',
                 'DiagnosticLevel',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'expandableValue': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'allowWrap': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'allowNameWrap': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'ifNull': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'ifEmpty': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'tooltip': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'missingIfNull': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'defaultValue': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [DiagnosticsProperty.new] constructor
@@ -2844,18 +2533,11 @@ class $DiagnosticPropertiesBuilder implements $Instance {
     BridgeClassType($type),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
-
       'fromProperties': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -2867,7 +2549,6 @@ class $DiagnosticPropertiesBuilder implements $Instance {
                         'package:flutter/src/foundation/diagnostics.dart',
                         'DiagnosticsNode',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -2876,15 +2557,12 @@ class $DiagnosticPropertiesBuilder implements $Instance {
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'add': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'property',
@@ -2894,7 +2572,6 @@ class $DiagnosticPropertiesBuilder implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsNode',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -2903,8 +2580,6 @@ class $DiagnosticPropertiesBuilder implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'properties': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -2915,14 +2590,11 @@ class $DiagnosticPropertiesBuilder implements $Instance {
                   'package:flutter/src/foundation/diagnostics.dart',
                   'DiagnosticsNode',
                 ),
-                [],
               ),
             ),
           ]),
         ),
-        isStatic: false,
       ),
-
       'defaultDiagnosticsTreeStyle': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2930,22 +2602,18 @@ class $DiagnosticPropertiesBuilder implements $Instance {
               'package:flutter/src/foundation/diagnostics.dart',
               'DiagnosticsTreeStyle',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'emptyBodyDescription': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [DiagnosticPropertiesBuilder.new] constructor
@@ -3078,49 +2746,36 @@ class $DiagnosticsSerializationDelegate implements $Instance {
             BridgeParameter(
               'subtreeDepth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               true,
             ),
-
             BridgeParameter(
               'includeProperties',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
     },
-
     methods: {
       'additionalNodeProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
             ]),
           ),
-          namedParams: [
-            BridgeParameter(
-              'fullDetails',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
-              ),
-              true,
-              defaultValueSource: "true",
-            ),
-          ],
           params: [
             BridgeParameter(
               'node',
@@ -3130,17 +2785,24 @@ class $DiagnosticsSerializationDelegate implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsNode',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'fullDetails',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
+              ),
+              true,
+              defaultValueSource: "true",
+            ),
+          ],
         ),
-
         isAbstract: true,
       ),
-
       'filterChildren': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -3151,12 +2813,10 @@ class $DiagnosticsSerializationDelegate implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsNode',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'nodes',
@@ -3168,14 +2828,12 @@ class $DiagnosticsSerializationDelegate implements $Instance {
                         'package:flutter/src/foundation/diagnostics.dart',
                         'DiagnosticsNode',
                       ),
-                      [],
                     ),
                   ),
                 ]),
               ),
               false,
             ),
-
             BridgeParameter(
               'owner',
               BridgeTypeAnnotation(
@@ -3184,17 +2842,14 @@ class $DiagnosticsSerializationDelegate implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsNode',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'filterProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -3205,12 +2860,10 @@ class $DiagnosticsSerializationDelegate implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsNode',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'nodes',
@@ -3222,14 +2875,12 @@ class $DiagnosticsSerializationDelegate implements $Instance {
                         'package:flutter/src/foundation/diagnostics.dart',
                         'DiagnosticsNode',
                       ),
-                      [],
                     ),
                   ),
                 ]),
               ),
               false,
             ),
-
             BridgeParameter(
               'owner',
               BridgeTypeAnnotation(
@@ -3238,17 +2889,14 @@ class $DiagnosticsSerializationDelegate implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsNode',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'truncateNodesList': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -3259,12 +2907,10 @@ class $DiagnosticsSerializationDelegate implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsNode',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'nodes',
@@ -3276,14 +2922,12 @@ class $DiagnosticsSerializationDelegate implements $Instance {
                         'package:flutter/src/foundation/diagnostics.dart',
                         'DiagnosticsNode',
                       ),
-                      [],
                     ),
                   ),
                 ]),
               ),
               false,
             ),
-
             BridgeParameter(
               'owner',
               BridgeTypeAnnotation(
@@ -3292,7 +2936,6 @@ class $DiagnosticsSerializationDelegate implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsNode',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -3300,22 +2943,11 @@ class $DiagnosticsSerializationDelegate implements $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'delegateForNode': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/foundation/diagnostics.dart',
-                'DiagnosticsSerializationDelegate',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'node',
@@ -3325,48 +2957,34 @@ class $DiagnosticsSerializationDelegate implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsNode',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'copyWith': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/foundation/diagnostics.dart',
-                'DiagnosticsSerializationDelegate',
-              ),
-              [],
-            ),
-          ),
+          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'subtreeDepth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               true,
             ),
-
             BridgeParameter(
               'includeProperties',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
             ),
           ],
-          params: [],
         ),
-
         isAbstract: true,
       ),
     },
@@ -3374,43 +2992,30 @@ class $DiagnosticsSerializationDelegate implements $Instance {
       'subtreeDepth': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'includeProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'expandPropertyValues': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [DiagnosticsSerializationDelegate.new] constructor

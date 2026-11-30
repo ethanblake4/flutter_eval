@@ -69,43 +69,36 @@ class $Container implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatelessWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatelessWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -122,13 +115,11 @@ class $Container implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'alignment',
               BridgeTypeAnnotation(
@@ -137,13 +128,11 @@ class $Container implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'padding',
               BridgeTypeAnnotation(
@@ -152,31 +141,27 @@ class $Container implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'isAntiAlias',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'decoration',
               BridgeTypeAnnotation(
@@ -185,13 +170,11 @@ class $Container implements $Instance {
                     'package:flutter/src/painting/decoration.dart',
                     'Decoration',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'foregroundDecoration',
               BridgeTypeAnnotation(
@@ -200,31 +183,27 @@ class $Container implements $Instance {
                     'package:flutter/src/painting/decoration.dart',
                     'Decoration',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'width',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'height',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'constraints',
               BridgeTypeAnnotation(
@@ -233,13 +212,11 @@ class $Container implements $Instance {
                     'package:flutter/src/rendering/box.dart',
                     'BoxConstraints',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'margin',
               BridgeTypeAnnotation(
@@ -248,13 +225,11 @@ class $Container implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'transform',
               BridgeTypeAnnotation(
@@ -263,13 +238,11 @@ class $Container implements $Instance {
                     'package:vector_math/vector_math_64.dart',
                     'Matrix4',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'transformAlignment',
               BridgeTypeAnnotation(
@@ -278,13 +251,11 @@ class $Container implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -293,28 +264,23 @@ class $Container implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.none",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'build': BridgeMethodDef(
         BridgeFunctionDef(
@@ -324,10 +290,8 @@ class $Container implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -337,7 +301,6 @@ class $Container implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -345,11 +308,9 @@ class $Container implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -359,7 +320,6 @@ class $Container implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -368,8 +328,6 @@ class $Container implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'child': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -378,13 +336,10 @@ class $Container implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'alignment': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -392,13 +347,10 @@ class $Container implements $Instance {
               'package:flutter/src/painting/alignment.dart',
               'AlignmentGeometry',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'padding': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -406,28 +358,21 @@ class $Container implements $Instance {
               'package:flutter/src/painting/edge_insets.dart',
               'EdgeInsetsGeometry',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'color': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'isAntiAlias': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'decoration': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -435,13 +380,10 @@ class $Container implements $Instance {
               'package:flutter/src/painting/decoration.dart',
               'Decoration',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'foregroundDecoration': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -449,13 +391,10 @@ class $Container implements $Instance {
               'package:flutter/src/painting/decoration.dart',
               'Decoration',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'constraints': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -463,13 +402,10 @@ class $Container implements $Instance {
               'package:flutter/src/rendering/box.dart',
               'BoxConstraints',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'margin': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -477,13 +413,10 @@ class $Container implements $Instance {
               'package:flutter/src/painting/edge_insets.dart',
               'EdgeInsetsGeometry',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'transform': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -491,13 +424,10 @@ class $Container implements $Instance {
               'package:vector_math/vector_math_64.dart',
               'Matrix4',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'transformAlignment': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -505,22 +435,16 @@ class $Container implements $Instance {
               'package:flutter/src/painting/alignment.dart',
               'AlignmentGeometry',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'clipBehavior': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'))),
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Container.new] constructor

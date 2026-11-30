@@ -69,12 +69,11 @@ class $Key implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
@@ -83,13 +82,8 @@ class $Key implements $Instance {
         isFactory: true,
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Key.new] constructor
@@ -145,37 +139,23 @@ class $LocalKey implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'Key'),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'Key'),
-          [],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -232,30 +212,23 @@ class $ValueKey<T> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
-      generics: {'T': BridgeGenericParam()},
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'LocalKey'),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'LocalKey'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'Key'),
-          [],
         ),
       ],
+      generics: {'T': BridgeGenericParam()},
     ),
     constructors: {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
@@ -264,21 +237,13 @@ class $ValueKey<T> implements $Instance {
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
-      'value': BridgeFieldDef(
-        BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
-        isStatic: false,
-      ),
+      'value': BridgeFieldDef(BridgeTypeAnnotation(BridgeTypeRef.ref('T'))),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ValueKey.new] constructor
@@ -357,40 +322,25 @@ class $UniqueKey implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'LocalKey'),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'LocalKey'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'Key'),
-          [],
         ),
       ],
     ),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [UniqueKey.new] constructor

@@ -67,7 +67,6 @@ class $MaterialColor implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -76,36 +75,34 @@ class $MaterialColor implements $Instance {
           ),
           [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
             ),
           ],
         ),
-        BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+        BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
       ],
     ),
     constructors: {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'primary',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
-
             BridgeParameter(
               'swatch',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                   ),
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                   ),
                 ]),
               ),
@@ -113,188 +110,163 @@ class $MaterialColor implements $Instance {
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'toARGB32': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'withValues': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
           namedParams: [
             BridgeParameter(
               'alpha',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'red',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'green',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'blue',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'colorSpace',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'withAlpha': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'a',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'withOpacity': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'opacity',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'withRed': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'r',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'withGreen': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'g',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'withBlue': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'b',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'computeLuminance': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       '[]': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
             nullable: true,
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'key',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
@@ -308,214 +280,154 @@ class $MaterialColor implements $Instance {
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'value': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'alpha': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'opacity': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'red': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'green': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'blue': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shade50': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shade100': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shade200': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shade300': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shade400': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shade500': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shade600': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shade700': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shade800': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shade900': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'a': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'r': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'g': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'b': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'colorSpace': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [MaterialColor.new] constructor
@@ -825,7 +737,6 @@ class $MaterialAccentColor implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -834,36 +745,34 @@ class $MaterialAccentColor implements $Instance {
           ),
           [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
             ),
           ],
         ),
-        BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+        BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
       ],
     ),
     constructors: {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'primary',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
-
             BridgeParameter(
               'swatch',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                   ),
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                   ),
                 ]),
               ),
@@ -871,188 +780,163 @@ class $MaterialAccentColor implements $Instance {
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'toARGB32': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'withValues': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
           namedParams: [
             BridgeParameter(
               'alpha',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'red',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'green',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'blue',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'colorSpace',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'withAlpha': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'a',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'withOpacity': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'opacity',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'withRed': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'r',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'withGreen': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'g',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'withBlue': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'b',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'computeLuminance': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       '[]': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
             nullable: true,
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'key',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
@@ -1066,154 +950,112 @@ class $MaterialAccentColor implements $Instance {
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'value': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'alpha': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'opacity': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'red': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'green': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'blue': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shade100': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shade200': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shade400': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'shade700': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'a': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'r': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'g': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'b': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'colorSpace': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ColorSpace')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [MaterialAccentColor.new] constructor
@@ -1824,138 +1666,78 @@ class $Colors implements $Instance {
     BridgeClassType($type, isAbstract: true),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'transparent': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'black': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'black87': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'black54': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'black45': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'black38': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'black26': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'black12': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'white': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'white70': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'white60': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'white54': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'white38': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'white30': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'white24': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'white12': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'white10': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
         isStatic: true,
       ),
-
       'red': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1963,12 +1745,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'redAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1976,12 +1756,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'pink': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1989,12 +1767,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'pinkAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2002,12 +1778,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'purple': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2015,12 +1789,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'purpleAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2028,12 +1800,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'deepPurple': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2041,12 +1811,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'deepPurpleAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2054,12 +1822,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'indigo': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2067,12 +1833,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'indigoAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2080,12 +1844,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'blue': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2093,12 +1855,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'blueAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2106,12 +1866,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'lightBlue': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2119,12 +1877,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'lightBlueAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2132,12 +1888,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'cyan': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2145,12 +1899,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'cyanAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2158,12 +1910,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'teal': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2171,12 +1921,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'tealAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2184,12 +1932,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'green': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2197,12 +1943,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'greenAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2210,12 +1954,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'lightGreen': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2223,12 +1965,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'lightGreenAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2236,12 +1976,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'lime': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2249,12 +1987,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'limeAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2262,12 +1998,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'yellow': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2275,12 +2009,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'yellowAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2288,12 +2020,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'amber': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2301,12 +2031,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'amberAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2314,12 +2042,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'orange': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2327,12 +2053,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'orangeAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2340,12 +2064,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'deepOrange': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2353,12 +2075,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'deepOrangeAccent': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2366,12 +2086,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialAccentColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'brown': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2379,12 +2097,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'grey': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2392,12 +2108,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'blueGrey': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2405,12 +2119,10 @@ class $Colors implements $Instance {
               'package:flutter/src/material/colors.dart',
               'MaterialColor',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'primaries': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
@@ -2420,14 +2132,12 @@ class $Colors implements $Instance {
                   'package:flutter/src/material/colors.dart',
                   'MaterialColor',
                 ),
-                [],
               ),
             ),
           ]),
         ),
         isStatic: true,
       ),
-
       'accents': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
@@ -2437,7 +2147,6 @@ class $Colors implements $Instance {
                   'package:flutter/src/material/colors.dart',
                   'MaterialAccentColor',
                 ),
-                [],
               ),
             ),
           ]),
@@ -2445,8 +2154,8 @@ class $Colors implements $Instance {
         isStatic: true,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Colors.transparent] getter

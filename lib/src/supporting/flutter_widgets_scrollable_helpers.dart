@@ -78,12 +78,10 @@ class $ScrollIncrementDetails implements $Instance {
                     'package:flutter/src/widgets/scrollable_helpers.dart',
                     'ScrollIncrementType',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'metrics',
               BridgeTypeAnnotation(
@@ -92,21 +90,14 @@ class $ScrollIncrementDetails implements $Instance {
                     'package:flutter/src/widgets/scroll_metrics.dart',
                     'ScrollMetrics',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'type': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -115,12 +106,9 @@ class $ScrollIncrementDetails implements $Instance {
               'package:flutter/src/widgets/scrollable_helpers.dart',
               'ScrollIncrementType',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'metrics': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -128,14 +116,12 @@ class $ScrollIncrementDetails implements $Instance {
               'package:flutter/src/widgets/scroll_metrics.dart',
               'ScrollMetrics',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ScrollIncrementDetails.new] constructor
@@ -215,32 +201,18 @@ class $ScrollIncrementType implements $Instance {
   /// Compile-time class declaration of [$ScrollIncrementType]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['line', 'page'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/widgets/scrollable_helpers.dart',
-                  'ScrollIncrementType',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'line': $ScrollIncrementType.wrap(ScrollIncrementType.line),
     'page': $ScrollIncrementType.wrap(ScrollIncrementType.page),

@@ -121,23 +121,16 @@ class $EdgeInsetsGeometry implements $Instance {
     BridgeClassType($type, isAbstract: true),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
-
       'all': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -145,7 +138,6 @@ class $EdgeInsetsGeometry implements $Instance {
         ),
         isFactory: true,
       ),
-
       'only': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -153,40 +145,35 @@ class $EdgeInsetsGeometry implements $Instance {
             BridgeParameter(
               'left',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
             ),
-
             BridgeParameter(
               'right',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
             ),
-
             BridgeParameter(
               'top',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
             ),
-
             BridgeParameter(
               'bottom',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
-
       'directional': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -194,40 +181,35 @@ class $EdgeInsetsGeometry implements $Instance {
             BridgeParameter(
               'start',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
             ),
-
             BridgeParameter(
               'end',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
             ),
-
             BridgeParameter(
               'top',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
             ),
-
             BridgeParameter(
               'bottom',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
-
       'symmetric': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -235,57 +217,50 @@ class $EdgeInsetsGeometry implements $Instance {
             BridgeParameter(
               'vertical',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
             ),
-
             BridgeParameter(
               'horizontal',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
-
       'fromLTRB': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'left',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'top',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'right',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'bottom',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -293,24 +268,21 @@ class $EdgeInsetsGeometry implements $Instance {
         ),
         isFactory: true,
       ),
-
       'fromViewPadding': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'padding',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ViewPadding'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ViewPadding')),
               ),
               false,
             ),
-
             BridgeParameter(
               'devicePixelRatio',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -318,40 +290,35 @@ class $EdgeInsetsGeometry implements $Instance {
         ),
         isFactory: true,
       ),
-
       'fromSTEB': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'start',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'top',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'end',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'bottom',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -360,14 +327,12 @@ class $EdgeInsetsGeometry implements $Instance {
         isFactory: true,
       ),
     },
-
     methods: {
       'along': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'axis',
@@ -377,7 +342,6 @@ class $EdgeInsetsGeometry implements $Instance {
                     'package:flutter/src/painting/basic_types.dart',
                     'Axis',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -385,326 +349,152 @@ class $EdgeInsetsGeometry implements $Instance {
           ],
         ),
       ),
-
       'inflateSize': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'size',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'deflateSize': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'size',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'subtract': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsetsGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/edge_insets.dart',
-                    'EdgeInsetsGeometry',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('other', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
-
       'add': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsetsGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/edge_insets.dart',
-                    'EdgeInsetsGeometry',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('other', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
-
       'clamp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsetsGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'min',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/edge_insets.dart',
-                    'EdgeInsetsGeometry',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'max',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/edge_insets.dart',
-                    'EdgeInsetsGeometry',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('min', BridgeTypeAnnotation($type), false),
+            BridgeParameter('max', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
-
       'unary-': BridgeMethodDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsetsGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
-          params: [],
-        ),
-
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
         isAbstract: true,
       ),
-
       '*': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsetsGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       '/': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsetsGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       '~/': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsetsGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       '%': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsetsGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsetsGeometry',
-              ),
-              [],
-            ),
-            nullable: true,
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type, nullable: true),
           params: [
             BridgeParameter(
               'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/edge_insets.dart',
-                    'EdgeInsetsGeometry',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/edge_insets.dart',
-                    'EdgeInsetsGeometry',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'resolve': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -713,22 +503,19 @@ class $EdgeInsetsGeometry implements $Instance {
                 'package:flutter/src/painting/edge_insets.dart',
                 'EdgeInsets',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'direction',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
                 nullable: true,
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
     },
@@ -736,89 +523,41 @@ class $EdgeInsetsGeometry implements $Instance {
       'isNonNegative': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'horizontal': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'vertical': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'collapsedSize': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'flipped': BridgeMethodDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsetsGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
-          params: [],
-        ),
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-    setters: {},
     fields: {
-      'zero': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/painting/edge_insets.dart',
-              'EdgeInsetsGeometry',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'infinity': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/painting/edge_insets.dart',
-              'EdgeInsetsGeometry',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
+      'zero': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'infinity': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [EdgeInsetsGeometry.all] constructor
@@ -1247,22 +986,18 @@ class $EdgeInsets implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/painting/edge_insets.dart',
           'EdgeInsetsGeometry',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/painting/edge_insets.dart',
             'EdgeInsetsGeometry',
           ),
-          [],
         ),
       ],
     ),
@@ -1270,61 +1005,52 @@ class $EdgeInsets implements $Instance {
       'fromLTRB': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'left',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'top',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'right',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'bottom',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-        isFactory: false,
       ),
-
       'all': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-        isFactory: false,
       ),
-
       'only': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -1332,44 +1058,38 @@ class $EdgeInsets implements $Instance {
             BridgeParameter(
               'left',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'top',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'right',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'bottom',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'symmetric': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -1377,68 +1097,58 @@ class $EdgeInsets implements $Instance {
             BridgeParameter(
               'vertical',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'horizontal',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'fromViewPadding': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'padding',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ViewPadding'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ViewPadding')),
               ),
               false,
             ),
-
             BridgeParameter(
               'devicePixelRatio',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-        isFactory: false,
       ),
-
       'fromWindowPadding': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'padding',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ViewPadding'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ViewPadding')),
               ),
               false,
             ),
-
             BridgeParameter(
               'devicePixelRatio',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -1447,80 +1157,71 @@ class $EdgeInsets implements $Instance {
         isFactory: true,
       ),
     },
-
     methods: {
       'inflateRect': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'deflateRect': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'inflateRRect': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'deflateRRect': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'subtract': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1529,10 +1230,8 @@ class $EdgeInsets implements $Instance {
                 'package:flutter/src/painting/edge_insets.dart',
                 'EdgeInsetsGeometry',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'other',
@@ -1542,7 +1241,6 @@ class $EdgeInsets implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1550,7 +1248,6 @@ class $EdgeInsets implements $Instance {
           ],
         ),
       ),
-
       'add': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1559,10 +1256,8 @@ class $EdgeInsets implements $Instance {
                 'package:flutter/src/painting/edge_insets.dart',
                 'EdgeInsetsGeometry',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'other',
@@ -1572,7 +1267,6 @@ class $EdgeInsets implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1580,7 +1274,6 @@ class $EdgeInsets implements $Instance {
           ],
         ),
       ),
-
       'clamp': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1589,10 +1282,8 @@ class $EdgeInsets implements $Instance {
                 'package:flutter/src/painting/edge_insets.dart',
                 'EdgeInsetsGeometry',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'min',
@@ -1602,12 +1293,10 @@ class $EdgeInsets implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'max',
               BridgeTypeAnnotation(
@@ -1616,7 +1305,6 @@ class $EdgeInsets implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1624,253 +1312,114 @@ class $EdgeInsets implements $Instance {
           ],
         ),
       ),
-
       '-': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsets',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/edge_insets.dart',
-                    'EdgeInsets',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('other', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
-
       '+': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsets',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/edge_insets.dart',
-                    'EdgeInsets',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('other', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
-
       'unary-': BridgeMethodDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsets',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
-          params: [],
-        ),
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
-
       '*': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsets',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       '/': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsets',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       '~/': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsets',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       '%': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsets',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsets',
-              ),
-              [],
-            ),
-            nullable: true,
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type, nullable: true),
           params: [
             BridgeParameter(
               'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/edge_insets.dart',
-                    'EdgeInsets',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/edge_insets.dart',
-                    'EdgeInsets',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'resolve': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsets',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'direction',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
                 nullable: true,
               ),
               false,
@@ -1878,56 +1427,43 @@ class $EdgeInsets implements $Instance {
           ],
         ),
       ),
-
       'copyWith': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsets',
-              ),
-              [],
-            ),
-          ),
+          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'left',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'top',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'right',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bottom',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
     },
@@ -1935,104 +1471,60 @@ class $EdgeInsets implements $Instance {
       'topLeft': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'topRight': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'bottomLeft': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'bottomRight': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'flipped': BridgeMethodDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/edge_insets.dart',
-                'EdgeInsets',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
-          params: [],
-        ),
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-    setters: {},
     fields: {
-      'zero': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/painting/edge_insets.dart',
-              'EdgeInsets',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'zero': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'left': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'top': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'right': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'bottom': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [EdgeInsets.fromLTRB] constructor

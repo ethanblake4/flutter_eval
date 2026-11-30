@@ -236,15 +236,8 @@ class $ClipOp implements $Instance {
   /// Compile-time class declaration of [$ClipOp]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['difference', 'intersect'],
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
   );
-
   static final _$values = {
     'difference': $ClipOp.wrap(ClipOp.difference),
     'intersect': $ClipOp.wrap(ClipOp.intersect),
@@ -295,13 +288,8 @@ class $Paragraph implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, isAbstract: true),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -354,7 +342,6 @@ class $ImageByteFormat implements $Instance {
   /// Compile-time class declaration of [$ImageByteFormat]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: [
       'rawRgba',
       'rawStraightRgba',
@@ -362,13 +349,7 @@ class $ImageByteFormat implements $Instance {
       'rawExtendedRgba128',
       'png',
     ],
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
   );
-
   static final _$values = {
     'rawRgba': $ImageByteFormat.wrap(ImageByteFormat.rawRgba),
     'rawStraightRgba': $ImageByteFormat.wrap(ImageByteFormat.rawStraightRgba),
@@ -429,15 +410,8 @@ class $PathFillType implements $Instance {
   /// Compile-time class declaration of [$PathFillType]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['nonZero', 'evenOdd'],
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
   );
-
   static final _$values = {
     'nonZero': $PathFillType.wrap(PathFillType.nonZero),
     'evenOdd': $PathFillType.wrap(PathFillType.evenOdd),
@@ -488,13 +462,8 @@ class $PathMetric implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -542,23 +511,17 @@ class $PathMetrics implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
           BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PathMetric'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PathMetric')),
           ),
         ]),
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -611,15 +574,8 @@ class $PathOperation implements $Instance {
   /// Compile-time class declaration of [$PathOperation]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['difference', 'intersect', 'union', 'xor', 'reverseDifference'],
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
   );
-
   static final _$values = {
     'difference': $PathOperation.wrap(PathOperation.difference),
     'intersect': $PathOperation.wrap(PathOperation.intersect),
@@ -678,15 +634,8 @@ class $PointMode implements $Instance {
   /// Compile-time class declaration of [$PointMode]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['points', 'lines', 'polygon'],
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
   );
-
   static final _$values = {
     'points': $PointMode.wrap(PointMode.points),
     'lines': $PointMode.wrap(PointMode.lines),
@@ -749,7 +698,6 @@ class $BoxHeightStyle implements $Instance {
   /// Compile-time class declaration of [$BoxHeightStyle]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: [
       'tight',
       'max',
@@ -758,24 +706,17 @@ class $BoxHeightStyle implements $Instance {
       'includeLineSpacingBottom',
       'strut',
     ],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BoxHeightStyle'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'tight': $BoxHeightStyle.wrap(BoxHeightStyle.tight),
     'max': $BoxHeightStyle.wrap(BoxHeightStyle.max),
@@ -860,26 +801,18 @@ class $BoxWidthStyle implements $Instance {
   /// Compile-time class declaration of [$BoxWidthStyle]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['tight', 'max'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BoxWidthStyle'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'tight': $BoxWidthStyle.wrap(BoxWidthStyle.tight),
     'max': $BoxWidthStyle.wrap(BoxWidthStyle.max),
@@ -943,13 +876,8 @@ class $RSTransform implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -997,13 +925,8 @@ class $Vertices implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1051,19 +974,11 @@ class $ColorFilter implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
-      $implements: [
-        BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ImageFilter'), []),
-      ],
+      $implements: [BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ImageFilter'))],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1111,13 +1026,8 @@ class $MaskFilter implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1165,13 +1075,8 @@ class $Shader implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1219,13 +1124,8 @@ class $FontFeature implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1273,13 +1173,8 @@ class $FontVariation implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1327,13 +1222,8 @@ class $ImageFilter implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, isAbstract: true),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1381,13 +1271,8 @@ class $OffsetBase implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, isAbstract: true),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1435,13 +1320,8 @@ class $ParagraphStyle implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1489,13 +1369,8 @@ class $RRect implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1543,13 +1418,8 @@ class $RSuperellipse implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1597,13 +1467,8 @@ class $Shadow implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1662,29 +1527,18 @@ class $TextDecorationStyle implements $Instance {
   /// Compile-time class declaration of [$TextDecorationStyle]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['solid', 'double', 'dotted', 'dashed', 'wavy'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec('dart:ui', 'TextDecorationStyle'),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'solid': $TextDecorationStyle.wrap(TextDecorationStyle.solid),
     'double': $TextDecorationStyle.wrap(TextDecorationStyle.double),
@@ -1751,13 +1605,8 @@ class $TextHeightBehavior implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1816,29 +1665,18 @@ class $TextLeadingDistribution implements $Instance {
   /// Compile-time class declaration of [$TextLeadingDistribution]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['proportional', 'even'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec('dart:ui', 'TextLeadingDistribution'),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'proportional': $TextLeadingDistribution.wrap(
       TextLeadingDistribution.proportional,
@@ -1906,13 +1744,8 @@ class $TextRange implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1960,13 +1793,8 @@ class $UiTextStyle implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -2014,13 +1842,8 @@ class $ViewConstraints implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -2068,13 +1891,8 @@ class $ViewPadding implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

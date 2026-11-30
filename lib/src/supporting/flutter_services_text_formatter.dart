@@ -70,32 +70,18 @@ class $MaxLengthEnforcement implements $Instance {
   /// Compile-time class declaration of [$MaxLengthEnforcement]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['none', 'enforced', 'truncateAfterCompositionEnds'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/services/text_formatter.dart',
-                  'MaxLengthEnforcement',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'none': $MaxLengthEnforcement.wrap(MaxLengthEnforcement.none),
     'enforced': $MaxLengthEnforcement.wrap(MaxLengthEnforcement.enforced),
@@ -170,13 +156,8 @@ class $TextInputFormatter implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, isAbstract: true),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

@@ -61,17 +61,15 @@ class $KeyEvent implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {
       '': BridgeConstructorDef(
@@ -86,12 +84,10 @@ class $KeyEvent implements $Instance {
                     'package:flutter/src/services/keyboard_key.g.dart',
                     'PhysicalKeyboardKey',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'logicalKey',
               BridgeTypeAnnotation(
@@ -100,61 +96,49 @@ class $KeyEvent implements $Instance {
                     'package:flutter/src/services/keyboard_key.g.dart',
                     'LogicalKeyboardKey',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'character',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'timeStamp',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
               ),
               false,
             ),
-
             BridgeParameter(
               'deviceType',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'KeyEventDeviceType'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'KeyEventDeviceType')),
               ),
               true,
               defaultValueSource: "ui.KeyEventDeviceType.keyboard",
             ),
-
             BridgeParameter(
               'synthesized',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -164,7 +148,6 @@ class $KeyEvent implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -173,8 +156,6 @@ class $KeyEvent implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'physicalKey': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -183,12 +164,9 @@ class $KeyEvent implements $Instance {
               'package:flutter/src/services/keyboard_key.g.dart',
               'PhysicalKeyboardKey',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'logicalKey': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -196,43 +174,33 @@ class $KeyEvent implements $Instance {
               'package:flutter/src/services/keyboard_key.g.dart',
               'LogicalKeyboardKey',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'character': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'timeStamp': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
         ),
-        isStatic: false,
       ),
-
       'deviceType': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'KeyEventDeviceType'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'KeyEventDeviceType')),
         ),
-        isStatic: false,
       ),
-
       'synthesized': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -326,29 +294,24 @@ class $KeyDownEvent implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/services/hardware_keyboard.dart',
           'KeyEvent',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/services/hardware_keyboard.dart',
             'KeyEvent',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -365,12 +328,10 @@ class $KeyDownEvent implements $Instance {
                     'package:flutter/src/services/keyboard_key.g.dart',
                     'PhysicalKeyboardKey',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'logicalKey',
               BridgeTypeAnnotation(
@@ -379,62 +340,47 @@ class $KeyDownEvent implements $Instance {
                     'package:flutter/src/services/keyboard_key.g.dart',
                     'LogicalKeyboardKey',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'character',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'timeStamp',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
               ),
               false,
             ),
-
             BridgeParameter(
               'synthesized',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'deviceType',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'KeyEventDeviceType'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'KeyEventDeviceType')),
               ),
               true,
               defaultValueSource: "ui.KeyEventDeviceType.keyboard",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [KeyDownEvent.new] constructor
@@ -514,29 +460,24 @@ class $KeyUpEvent implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/services/hardware_keyboard.dart',
           'KeyEvent',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/services/hardware_keyboard.dart',
             'KeyEvent',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -553,12 +494,10 @@ class $KeyUpEvent implements $Instance {
                     'package:flutter/src/services/keyboard_key.g.dart',
                     'PhysicalKeyboardKey',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'logicalKey',
               BridgeTypeAnnotation(
@@ -567,53 +506,39 @@ class $KeyUpEvent implements $Instance {
                     'package:flutter/src/services/keyboard_key.g.dart',
                     'LogicalKeyboardKey',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'timeStamp',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
               ),
               false,
             ),
-
             BridgeParameter(
               'synthesized',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'deviceType',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'KeyEventDeviceType'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'KeyEventDeviceType')),
               ),
               true,
               defaultValueSource: "ui.KeyEventDeviceType.keyboard",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [KeyUpEvent.new] constructor
@@ -691,29 +616,24 @@ class $KeyRepeatEvent implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/services/hardware_keyboard.dart',
           'KeyEvent',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/services/hardware_keyboard.dart',
             'KeyEvent',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -730,12 +650,10 @@ class $KeyRepeatEvent implements $Instance {
                     'package:flutter/src/services/keyboard_key.g.dart',
                     'PhysicalKeyboardKey',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'logicalKey',
               BridgeTypeAnnotation(
@@ -744,53 +662,39 @@ class $KeyRepeatEvent implements $Instance {
                     'package:flutter/src/services/keyboard_key.g.dart',
                     'LogicalKeyboardKey',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'character',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'timeStamp',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
               ),
               false,
             ),
-
             BridgeParameter(
               'deviceType',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'KeyEventDeviceType'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'KeyEventDeviceType')),
               ),
               true,
               defaultValueSource: "ui.KeyEventDeviceType.keyboard",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [KeyRepeatEvent.new] constructor

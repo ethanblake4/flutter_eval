@@ -85,32 +85,18 @@ class $FlexFit implements $Instance {
   /// Compile-time class declaration of [$FlexFit]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['tight', 'loose'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/rendering/flex.dart',
-                  'FlexFit',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'tight': $FlexFit.wrap(FlexFit.tight),
     'loose': $FlexFit.wrap(FlexFit.loose),
@@ -179,7 +165,6 @@ class $FlexParentData implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -193,7 +178,6 @@ class $FlexParentData implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
           ],
@@ -203,14 +187,12 @@ class $FlexParentData implements $Instance {
             'package:flutter/src/rendering/box.dart',
             'BoxParentData',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/object.dart',
             'ParentData',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -224,7 +206,6 @@ class $FlexParentData implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
           ],
@@ -232,13 +213,8 @@ class $FlexParentData implements $Instance {
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

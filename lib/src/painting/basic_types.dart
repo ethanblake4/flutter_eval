@@ -77,32 +77,18 @@ class $VerticalDirection implements $Instance {
   /// Compile-time class declaration of [$VerticalDirection]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['up', 'down'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/painting/basic_types.dart',
-                  'VerticalDirection',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'up': $VerticalDirection.wrap(VerticalDirection.up),
     'down': $VerticalDirection.wrap(VerticalDirection.down),
@@ -185,32 +171,18 @@ class $Axis implements $Instance {
   /// Compile-time class declaration of [$Axis]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['horizontal', 'vertical'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/painting/basic_types.dart',
-                  'Axis',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'horizontal': $Axis.wrap(Axis.horizontal),
     'vertical': $Axis.wrap(Axis.vertical),
@@ -293,32 +265,18 @@ class $AxisDirection implements $Instance {
   /// Compile-time class declaration of [$AxisDirection]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['up', 'right', 'down', 'left'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/painting/basic_types.dart',
-                  'AxisDirection',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'up': $AxisDirection.wrap(AxisDirection.up),
     'right': $AxisDirection.wrap(AxisDirection.right),
@@ -391,10 +349,8 @@ class $axisDirectionToAxisFn {
             'package:flutter/src/painting/basic_types.dart',
             'Axis',
           ),
-          [],
         ),
       ),
-      namedParams: [],
       params: [
         BridgeParameter(
           'axisDirection',
@@ -404,7 +360,6 @@ class $axisDirectionToAxisFn {
                 'package:flutter/src/painting/basic_types.dart',
                 'AxisDirection',
               ),
-              [],
             ),
           ),
           false,
@@ -412,7 +367,6 @@ class $axisDirectionToAxisFn {
       ],
     ),
   );
-
   static $Value? callRegisters(
     Runtime runtime,
     Object? r,
@@ -458,32 +412,18 @@ class $TextOverflow implements $Instance {
   /// Compile-time class declaration of [$TextOverflow]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['clip', 'fade', 'ellipsis', 'visible'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/painting/text_painter.dart',
-                  'TextOverflow',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'clip': $TextOverflow.wrap(TextOverflow.clip),
     'fade': $TextOverflow.wrap(TextOverflow.fade),

@@ -69,72 +69,48 @@ class $AnimationStatus implements $Instance {
   /// Compile-time class declaration of [$AnimationStatus]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['dismissed', 'forward', 'reverse', 'completed'],
-
-    methods: {},
     getters: {
       'isDismissed': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isCompleted': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isAnimating': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isForwardOrCompleted': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/animation/animation.dart',
-                  'AnimationStatus',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'dismissed': $AnimationStatus.wrap(AnimationStatus.dismissed),
     'forward': $AnimationStatus.wrap(AnimationStatus.forward),
@@ -228,17 +204,12 @@ class $Animation<T> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
-      generics: {'T': BridgeGenericParam()},
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/change_notifier.dart',
             'Listenable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -248,42 +219,16 @@ class $Animation<T> implements $Instance {
           [BridgeTypeAnnotation(BridgeTypeRef.ref('T'))],
         ),
       ],
+      isAbstract: true,
+      generics: {'T': BridgeGenericParam()},
     ),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
-
       'fromValueListenable': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [
-            BridgeParameter(
-              'transformer',
-              BridgeTypeAnnotation(
-                BridgeTypeRef.genericFunction(
-                  BridgeFunctionDef(
-                    returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
-                    params: [
-                      BridgeParameter(
-                        'null',
-                        BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
-                        false,
-                      ),
-                    ],
-                    namedParams: [],
-                  ),
-                ),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'listenable',
@@ -299,16 +244,35 @@ class $Animation<T> implements $Instance {
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'transformer',
+              BridgeTypeAnnotation(
+                BridgeTypeRef.genericFunction(
+                  BridgeFunctionDef(
+                    returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
+                    params: [
+                      BridgeParameter(
+                        '',
+                        BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
+                        false,
+                      ),
+                    ],
+                  ),
+                ),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
         isFactory: true,
       ),
     },
-
     methods: {
       'addListener': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'listener',
@@ -318,8 +282,6 @@ class $Animation<T> implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -327,14 +289,11 @@ class $Animation<T> implements $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'removeListener': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'listener',
@@ -344,8 +303,6 @@ class $Animation<T> implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -353,14 +310,11 @@ class $Animation<T> implements $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'addStatusListener': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'listener',
@@ -379,13 +333,11 @@ class $Animation<T> implements $Instance {
                               'package:flutter/src/animation/animation.dart',
                               'AnimationStatus',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -393,14 +345,11 @@ class $Animation<T> implements $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'removeStatusListener': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'listener',
@@ -419,13 +368,11 @@ class $Animation<T> implements $Instance {
                               'package:flutter/src/animation/animation.dart',
                               'AnimationStatus',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -433,13 +380,10 @@ class $Animation<T> implements $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'drive': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {'U': BridgeGenericParam()},
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(
               BridgeTypeSpec(
@@ -449,7 +393,7 @@ class $Animation<T> implements $Instance {
               [BridgeTypeAnnotation(BridgeTypeRef.ref('U'))],
             ),
           ),
-          namedParams: [],
+          generics: {'U': BridgeGenericParam()},
           params: [
             BridgeParameter(
               'child',
@@ -467,14 +411,11 @@ class $Animation<T> implements $Instance {
           ],
         ),
       ),
-
       'toStringDetails': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -482,13 +423,9 @@ class $Animation<T> implements $Instance {
       'value': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'status': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -497,60 +434,42 @@ class $Animation<T> implements $Instance {
                 'package:flutter/src/animation/animation.dart',
                 'AnimationStatus',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'isDismissed': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isCompleted': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isAnimating': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isForwardOrCompleted': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Animation.fromValueListenable] constructor
@@ -582,7 +501,8 @@ class $Animation<T> implements $Instance {
                     runtime.lookupType(CoreTypes.dynamic);
                 return runtime.cachedCallback(
                   (s is $Value ? s : null)! as EvalCallable,
-                  "T Function(T);export=false" + ";types=$_callbackType0",
+                  "T Function(T);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (dynamic arg0) {
                     return TypedInterop.exportExternal(
                           _callable.call(
@@ -730,8 +650,8 @@ class $Animation<T> implements $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "void Function(AnimationStatus);export=false" +
-              ";types=$_callbackType0",
+          "void Function(AnimationStatus);export=false"
+          ";types=$_callbackType0",
           (_callable) => (AnimationStatus status) {
             _callable.call(
               runtime,
@@ -772,8 +692,8 @@ class $Animation<T> implements $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "void Function(AnimationStatus);export=false" +
-              ";types=$_callbackType0",
+          "void Function(AnimationStatus);export=false"
+          ";types=$_callbackType0",
           (_callable) => (AnimationStatus status) {
             _callable.call(
               runtime,

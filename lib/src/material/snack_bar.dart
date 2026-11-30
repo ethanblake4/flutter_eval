@@ -81,43 +81,36 @@ class $SnackBar implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatefulWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatefulWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -134,13 +127,11 @@ class $SnackBar implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'content',
               BridgeTypeAnnotation(
@@ -149,30 +140,26 @@ class $SnackBar implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'backgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'elevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'margin',
               BridgeTypeAnnotation(
@@ -181,13 +168,11 @@ class $SnackBar implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'padding',
               BridgeTypeAnnotation(
@@ -196,22 +181,19 @@ class $SnackBar implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'width',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shape',
               BridgeTypeAnnotation(
@@ -220,13 +202,11 @@ class $SnackBar implements $Instance {
                     'package:flutter/src/painting/borders.dart',
                     'ShapeBorder',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hitTestBehavior',
               BridgeTypeAnnotation(
@@ -235,13 +215,11 @@ class $SnackBar implements $Instance {
                     'package:flutter/src/rendering/proxy_box.dart',
                     'HitTestBehavior',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'behavior',
               BridgeTypeAnnotation(
@@ -250,13 +228,11 @@ class $SnackBar implements $Instance {
                     'package:flutter/src/material/snack_bar_theme.dart',
                     'SnackBarBehavior',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'action',
               BridgeTypeAnnotation(
@@ -265,58 +241,51 @@ class $SnackBar implements $Instance {
                     'package:flutter/src/material/snack_bar.dart',
                     'SnackBarAction',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'actionOverflowThreshold',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'showCloseIcon',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'closeIconColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'duration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
               ),
               true,
               defaultValueSource: "_snackBarDisplayDuration",
             ),
-
             BridgeParameter(
               'persist',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'animation',
               BridgeTypeAnnotation(
@@ -327,7 +296,7 @@ class $SnackBar implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                     ),
                   ],
                 ),
@@ -335,7 +304,6 @@ class $SnackBar implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'onVisible',
               BridgeTypeAnnotation(
@@ -344,15 +312,12 @@ class $SnackBar implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dismissDirection',
               BridgeTypeAnnotation(
@@ -361,28 +326,23 @@ class $SnackBar implements $Instance {
                     'package:flutter/src/widgets/dismissible.dart',
                     'DismissDirection',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.hardEdge",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createAnimationController': BridgeMethodDef(
         BridgeFunctionDef(
@@ -392,7 +352,6 @@ class $SnackBar implements $Instance {
                 'package:flutter/src/animation/animation_controller.dart',
                 'AnimationController',
               ),
-              [],
             ),
           ),
           namedParams: [
@@ -404,63 +363,33 @@ class $SnackBar implements $Instance {
                     'package:flutter/src/scheduler/ticker.dart',
                     'TickerProvider',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'duration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'reverseDuration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-
         isStatic: true,
       ),
-
       'withAnimation': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/snack_bar.dart',
-                'SnackBar',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [
-            BridgeParameter(
-              'fallbackKey',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/foundation/key.dart',
-                    'Key',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'newAnimation',
@@ -472,7 +401,7 @@ class $SnackBar implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                     ),
                   ],
                 ),
@@ -480,9 +409,23 @@ class $SnackBar implements $Instance {
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'fallbackKey',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/foundation/key.dart',
+                    'Key',
+                  ),
+                ),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
       ),
-
       'createState': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -491,26 +434,12 @@ class $SnackBar implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'State',
               ),
-              [
-                BridgeTypeAnnotation(
-                  BridgeTypeRef(
-                    BridgeTypeSpec(
-                      'package:flutter/src/material/snack_bar.dart',
-                      'SnackBar',
-                    ),
-                    [],
-                  ),
-                ),
-              ],
+              [BridgeTypeAnnotation($type)],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'content': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -519,28 +448,21 @@ class $SnackBar implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'backgroundColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'elevation': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'margin': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -548,13 +470,10 @@ class $SnackBar implements $Instance {
               'package:flutter/src/painting/edge_insets.dart',
               'EdgeInsetsGeometry',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'padding': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -562,21 +481,16 @@ class $SnackBar implements $Instance {
               'package:flutter/src/painting/edge_insets.dart',
               'EdgeInsetsGeometry',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'width': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'shape': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -584,13 +498,10 @@ class $SnackBar implements $Instance {
               'package:flutter/src/painting/borders.dart',
               'ShapeBorder',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'hitTestBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -598,13 +509,10 @@ class $SnackBar implements $Instance {
               'package:flutter/src/rendering/proxy_box.dart',
               'HitTestBehavior',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'behavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -612,13 +520,10 @@ class $SnackBar implements $Instance {
               'package:flutter/src/material/snack_bar_theme.dart',
               'SnackBarBehavior',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'action': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -626,51 +531,38 @@ class $SnackBar implements $Instance {
               'package:flutter/src/material/snack_bar.dart',
               'SnackBarAction',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'actionOverflowThreshold': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'showCloseIcon': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'closeIconColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'duration': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
         ),
-        isStatic: false,
       ),
-
       'persist': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'animation': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -680,29 +572,23 @@ class $SnackBar implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onVisible': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'dismissDirection': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -710,22 +596,16 @@ class $SnackBar implements $Instance {
               'package:flutter/src/widgets/dismissible.dart',
               'DismissDirection',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'clipBehavior': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'))),
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [SnackBar.new] constructor

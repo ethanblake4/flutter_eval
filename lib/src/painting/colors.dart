@@ -71,34 +71,29 @@ class $ColorSwatch<T> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
+      $extends: BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
+      $implements: [BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))],
       generics: {'T': BridgeGenericParam()},
-
-      $extends: BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-
-      $implements: [BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), [])],
     ),
     constructors: {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'primary',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
-
             BridgeParameter(
               '_swatch',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
                   BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                   ),
                 ]),
               ),
@@ -106,18 +101,15 @@ class $ColorSwatch<T> implements $Instance {
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       '[]': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
             nullable: true,
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'key',
@@ -127,10 +119,8 @@ class $ColorSwatch<T> implements $Instance {
           ],
         ),
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {'T': BridgeGenericParam()},
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(
               BridgeTypeSpec(
@@ -141,7 +131,7 @@ class $ColorSwatch<T> implements $Instance {
             ),
             nullable: true,
           ),
-          namedParams: [],
+          generics: {'T': BridgeGenericParam()},
           params: [
             BridgeParameter(
               'a',
@@ -157,7 +147,6 @@ class $ColorSwatch<T> implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'b',
               BridgeTypeAnnotation(
@@ -172,17 +161,15 @@ class $ColorSwatch<T> implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
     },
@@ -194,15 +181,11 @@ class $ColorSwatch<T> implements $Instance {
               BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ColorSwatch.new] constructor

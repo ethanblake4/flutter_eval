@@ -55,13 +55,8 @@ class $WidgetsBindingObserver implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, isAbstract: true, isMixinClass: true),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -106,7 +101,6 @@ class $runAppFn {
     'runApp',
     BridgeFunctionDef(
       returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-      namedParams: [],
       params: [
         BridgeParameter(
           'app',
@@ -116,7 +110,6 @@ class $runAppFn {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
           false,
@@ -124,7 +117,6 @@ class $runAppFn {
       ],
     ),
   );
-
   static $Value? callRegisters(
     Runtime runtime,
     Object? r,

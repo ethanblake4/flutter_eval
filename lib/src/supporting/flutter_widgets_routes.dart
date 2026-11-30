@@ -80,13 +80,8 @@ class $LocalHistoryEntry implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -124,18 +119,18 @@ class $LocalHistoryRoute<T> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-      generics: {'T': BridgeGenericParam()},
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/widgets/navigator.dart', 'Route'),
           [BridgeTypeAnnotation(BridgeTypeRef.ref('T'))],
         ),
       ],
+      isAbstract: true,
+      generics: {'T': BridgeGenericParam()},
     ),
     constructors: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
   static void configureForRuntime(Runtime runtime) {}
   static void configureForCompile(BridgeDeclarationRegistry registry) =>
@@ -193,10 +188,6 @@ class $ModalRoute<T> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
-      generics: {'T': BridgeGenericParam()},
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -221,7 +212,6 @@ class $ModalRoute<T> implements $Instance {
             'package:flutter/src/widgets/routes.dart',
             'PredictiveBackRoute',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -231,15 +221,12 @@ class $ModalRoute<T> implements $Instance {
           [BridgeTypeAnnotation(BridgeTypeRef.ref('T'))],
         ),
       ],
+      isAbstract: true,
+      generics: {'T': BridgeGenericParam()},
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -295,13 +282,8 @@ class $PredictiveBackRoute implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, isAbstract: true),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

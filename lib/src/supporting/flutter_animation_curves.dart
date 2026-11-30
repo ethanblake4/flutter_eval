@@ -91,11 +91,9 @@ class $ThreePointCubic implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/animation/curves.dart', 'Curve'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -104,20 +102,15 @@ class $ThreePointCubic implements $Instance {
           ),
           [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
             ),
           ],
         ),
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

@@ -83,13 +83,8 @@ class $ImageConfiguration implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -140,13 +135,8 @@ class $ResizeImageKey implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -208,32 +198,18 @@ class $ResizeImagePolicy implements $Instance {
   /// Compile-time class declaration of [$ResizeImagePolicy]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['exact', 'fit'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/painting/image_provider.dart',
-                  'ResizeImagePolicy',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'exact': $ResizeImagePolicy.wrap(ResizeImagePolicy.exact),
     'fit': $ResizeImagePolicy.wrap(ResizeImagePolicy.fit),
@@ -316,32 +292,18 @@ class $WebHtmlElementStrategy implements $Instance {
   /// Compile-time class declaration of [$WebHtmlElementStrategy]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['never', 'fallback', 'prefer'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/painting/image_provider.dart',
-                  'WebHtmlElementStrategy',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'never': $WebHtmlElementStrategy.wrap(WebHtmlElementStrategy.never),
     'fallback': $WebHtmlElementStrategy.wrap(WebHtmlElementStrategy.fallback),

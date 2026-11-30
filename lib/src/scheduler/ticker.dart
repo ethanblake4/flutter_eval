@@ -68,7 +68,6 @@ class $TickerFuture implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
           BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
@@ -77,34 +76,18 @@ class $TickerFuture implements $Instance {
     ),
     constructors: {
       'complete': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       'then': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {'R': BridgeGenericParam()},
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('R')),
             ]),
           ),
-          namedParams: [
-            BridgeParameter(
-              'onError',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Function'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
+          generics: {'R': BridgeGenericParam()},
           params: [
             BridgeParameter(
               'onValue',
@@ -123,16 +106,24 @@ class $TickerFuture implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'onError',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
       ),
-
       'catchError': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -140,6 +131,15 @@ class $TickerFuture implements $Instance {
               BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
             ]),
           ),
+          params: [
+            BridgeParameter(
+              'onError',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'test',
@@ -147,21 +147,17 @@ class $TickerFuture implements $Instance {
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
-                        'null',
+                        '',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
@@ -169,18 +165,8 @@ class $TickerFuture implements $Instance {
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'onError',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Function'), []),
-              ),
-              false,
-            ),
-          ],
         ),
       ),
-
       'whenComplete': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -188,7 +174,6 @@ class $TickerFuture implements $Instance {
               BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'action',
@@ -198,8 +183,6 @@ class $TickerFuture implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.dynamic),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -208,7 +191,6 @@ class $TickerFuture implements $Instance {
           ],
         ),
       ),
-
       'asStream': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -216,11 +198,8 @@ class $TickerFuture implements $Instance {
               BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'timeout': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -228,6 +207,15 @@ class $TickerFuture implements $Instance {
               BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
             ]),
           ),
+          params: [
+            BridgeParameter(
+              'timeLimit',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'onTimeout',
@@ -239,8 +227,6 @@ class $TickerFuture implements $Instance {
                         BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
                       ]),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
@@ -248,22 +234,11 @@ class $TickerFuture implements $Instance {
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'timeLimit',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
-              ),
-              false,
-            ),
-          ],
         ),
       ),
-
       'whenCompleteOrCancel': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'callback',
@@ -273,8 +248,6 @@ class $TickerFuture implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -292,15 +265,11 @@ class $TickerFuture implements $Instance {
               BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [TickerFuture.complete] constructor
@@ -452,7 +421,8 @@ class $TickerFuture implements $Instance {
               );
               return runtime.cachedCallback(
                 (s is $Value ? s : null)! as EvalCallable,
-                "bool Function(Object);export=false" + ";types=$_callbackType0",
+                "bool Function(Object);export=false"
+                ";types=$_callbackType0",
                 (_callable) => (Object arg0) {
                   return _callable
                           .call(
@@ -630,16 +600,6 @@ class $Ticker implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [
-            BridgeParameter(
-              'debugLabel',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               '_onTick',
@@ -655,24 +615,30 @@ class $Ticker implements $Instance {
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'Duration'),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'debugLabel',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'start': BridgeMethodDef(
         BridgeFunctionDef(
@@ -682,14 +648,10 @@ class $Ticker implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'TickerFuture',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'describeForError': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -698,22 +660,19 @@ class $Ticker implements $Instance {
                 'package:flutter/src/foundation/diagnostics.dart',
                 'DiagnosticsNode',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'name',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'stop': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
@@ -721,43 +680,29 @@ class $Ticker implements $Instance {
             BridgeParameter(
               'canceled',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
           ],
-          params: [],
         ),
       ),
-
       'absorbTicker': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'originalTicker',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/scheduler/ticker.dart',
-                    'Ticker',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
               false,
             ),
           ],
         ),
       ),
-
       'dispose': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -765,30 +710,22 @@ class $Ticker implements $Instance {
       'muted': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isTicking': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isActive': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -796,12 +733,11 @@ class $Ticker implements $Instance {
       'muted': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
@@ -812,21 +748,18 @@ class $Ticker implements $Instance {
     fields: {
       'forceFrames': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'debugLabel': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Ticker.new] constructor
@@ -839,7 +772,8 @@ class $Ticker implements $Instance {
           );
           return runtime.cachedCallback(
             (r as $Value?)! as EvalCallable,
-            "void Function(Duration);export=false" + ";types=$_callbackType0",
+            "void Function(Duration);export=false"
+            ";types=$_callbackType0",
             (_callable) => (Duration elapsed) {
               _callable.call(
                 runtime,
@@ -1015,15 +949,9 @@ class $TickerProvider implements $Instance {
     BridgeClassType($type, isAbstract: true),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       'createTicker': BridgeMethodDef(
         BridgeFunctionDef(
@@ -1033,10 +961,8 @@ class $TickerProvider implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'Ticker',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'onTick',
@@ -1052,13 +978,11 @@ class $TickerProvider implements $Instance {
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'Duration'),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -1066,15 +990,11 @@ class $TickerProvider implements $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
     },
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -1116,7 +1036,8 @@ class $TickerProvider implements $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "void Function(Duration);export=false" + ";types=$_callbackType0",
+          "void Function(Duration);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Duration elapsed) {
             _callable.call(
               runtime,

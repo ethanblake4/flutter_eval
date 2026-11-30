@@ -60,55 +60,43 @@ class $ScrollPosition implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/rendering/viewport_offset.dart',
           'ViewportOffset',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/viewport_offset.dart',
             'ViewportOffset',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/change_notifier.dart',
             'ChangeNotifier',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/change_notifier.dart',
             'Listenable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/scroll_metrics.dart',
             'ScrollMetrics',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -171,32 +159,18 @@ class $ScrollPositionAlignmentPolicy implements $Instance {
   /// Compile-time class declaration of [$ScrollPositionAlignmentPolicy]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['explicit', 'keepVisibleAtEnd', 'keepVisibleAtStart'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/widgets/scroll_position.dart',
-                  'ScrollPositionAlignmentPolicy',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'explicit': $ScrollPositionAlignmentPolicy.wrap(
       ScrollPositionAlignmentPolicy.explicit,

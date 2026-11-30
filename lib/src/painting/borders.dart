@@ -73,32 +73,18 @@ class $BorderStyle implements $Instance {
   /// Compile-time class declaration of [$BorderStyle]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['none', 'solid'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/painting/borders.dart',
-                  'BorderStyle',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'none': $BorderStyle.wrap(BorderStyle.none),
     'solid': $BorderStyle.wrap(BorderStyle.solid),
@@ -177,260 +163,180 @@ class $ShapeBorder implements $Instance {
     BridgeClassType($type, isAbstract: true),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       '+': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/borders.dart',
-                'ShapeBorder',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/borders.dart',
-                    'ShapeBorder',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('other', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
-
       'scale': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/borders.dart',
-                'ShapeBorder',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/borders.dart',
-                'ShapeBorder',
-              ),
-              [],
-            ),
-            nullable: true,
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type, nullable: true),
           params: [
             BridgeParameter(
               'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/borders.dart',
-                    'ShapeBorder',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/borders.dart',
-                    'ShapeBorder',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'getOuterPath': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path')),
           ),
+          params: [
+            BridgeParameter(
+              'rect',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'textDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'rect',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
-              ),
-              false,
-            ),
-          ],
         ),
-
         isAbstract: true,
       ),
-
       'getInnerPath': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Path')),
           ),
+          params: [
+            BridgeParameter(
+              'rect',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'textDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'rect',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
-              ),
-              false,
-            ),
-          ],
         ),
-
         isAbstract: true,
       ),
-
       'paintInterior': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [
-            BridgeParameter(
-              'textDirection',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'canvas',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Canvas'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Canvas')),
               ),
               false,
             ),
-
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'paint',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
               ),
               false,
+            ),
+          ],
+          namedParams: [
+            BridgeParameter(
+              'textDirection',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
+                nullable: true,
+              ),
+              true,
             ),
           ],
         ),
       ),
-
       'paint': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
+          params: [
+            BridgeParameter(
+              'canvas',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Canvas')),
+              ),
+              false,
+            ),
+            BridgeParameter(
+              'rect',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'textDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'canvas',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Canvas'), []),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'rect',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
-              ),
-              false,
-            ),
-          ],
         ),
-
         isAbstract: true,
       ),
     },
@@ -443,30 +349,21 @@ class $ShapeBorder implements $Instance {
                 'package:flutter/src/painting/edge_insets.dart',
                 'EdgeInsetsGeometry',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'preferPaintInterior': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ShapeBorder.lerp] method
@@ -701,14 +598,12 @@ class $BorderSide implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -720,21 +615,19 @@ class $BorderSide implements $Instance {
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               true,
               defaultValueSource: "const Color(0xFF000000)",
             ),
-
             BridgeParameter(
               'width',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -743,105 +636,54 @@ class $BorderSide implements $Instance {
                     'package:flutter/src/painting/borders.dart',
                     'BorderStyle',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "BorderStyle.solid",
             ),
-
             BridgeParameter(
               'strokeAlign',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "strokeAlignInside",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'merge': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/borders.dart',
-                'BorderSide',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/borders.dart',
-                    'BorderSide',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/borders.dart',
-                    'BorderSide',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('a', BridgeTypeAnnotation($type), false),
+            BridgeParameter('b', BridgeTypeAnnotation($type), false),
           ],
         ),
-
         isStatic: true,
       ),
-
       'copyWith': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/borders.dart',
-                'BorderSide',
-              ),
-              [],
-            ),
-          ),
+          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'width',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -850,168 +692,82 @@ class $BorderSide implements $Instance {
                     'package:flutter/src/painting/borders.dart',
                     'BorderStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'strokeAlign',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'scale': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/borders.dart',
-                'BorderSide',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'toPaint': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Paint')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'canMerge': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
-            BridgeParameter(
-              'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/borders.dart',
-                    'BorderSide',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/borders.dart',
-                    'BorderSide',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('a', BridgeTypeAnnotation($type), false),
+            BridgeParameter('b', BridgeTypeAnnotation($type), false),
           ],
         ),
-
         isStatic: true,
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/borders.dart',
-                'BorderSide',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/borders.dart',
-                    'BorderSide',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/borders.dart',
-                    'BorderSide',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-
+            BridgeParameter('a', BridgeTypeAnnotation($type), false),
+            BridgeParameter('b', BridgeTypeAnnotation($type), false),
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -1021,7 +777,6 @@ class $BorderSide implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1034,49 +789,34 @@ class $BorderSide implements $Instance {
       'strokeInset': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'strokeOutset': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'strokeOffset': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'color': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'width': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'style': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1084,55 +824,36 @@ class $BorderSide implements $Instance {
               'package:flutter/src/painting/borders.dart',
               'BorderStyle',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
-      'none': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/painting/borders.dart',
-              'BorderSide',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'none': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'strokeAlign': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'strokeAlignInside': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
         isStatic: true,
       ),
-
       'strokeAlignCenter': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
         isStatic: true,
       ),
-
       'strokeAlignOutside': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
         isStatic: true,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [BorderSide.new] constructor

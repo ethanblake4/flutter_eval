@@ -57,32 +57,27 @@ class $InlineSpan implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/foundation/diagnostics.dart',
           'DiagnosticableTree',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {
       '': BridgeConstructorDef(
@@ -97,50 +92,42 @@ class $InlineSpan implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'toPlainText': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
           namedParams: [
             BridgeParameter(
               'includeSemanticsLabels',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'includePlaceholders',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
           ],
-          params: [],
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'style': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -149,15 +136,13 @@ class $InlineSpan implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

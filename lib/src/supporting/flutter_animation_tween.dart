@@ -57,17 +57,11 @@ class $Animatable<T> implements $Instance {
     BridgeClassType(
       $type,
       isAbstract: true,
-
       generics: {'T': BridgeGenericParam()},
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

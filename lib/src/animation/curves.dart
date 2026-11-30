@@ -95,30 +95,22 @@ class $ParametricCurve<T> implements $Instance {
     BridgeClassType(
       $type,
       isAbstract: true,
-
       generics: {'T': BridgeGenericParam()},
     ),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       'transform': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
-          namedParams: [],
           params: [
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -126,11 +118,8 @@ class $ParametricCurve<T> implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -205,8 +194,6 @@ class $Curve implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -215,35 +202,29 @@ class $Curve implements $Instance {
           ),
           [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
             ),
           ],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       'transform': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -253,25 +234,11 @@ class $Curve implements $Instance {
     },
     getters: {
       'flipped': BridgeMethodDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/animation/curves.dart',
-                'Curve',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
-          params: [],
-        ),
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -348,11 +315,9 @@ class $SawTooth implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/animation/curves.dart', 'Curve'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -361,7 +326,7 @@ class $SawTooth implements $Instance {
           ),
           [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
             ),
           ],
         ),
@@ -371,33 +336,29 @@ class $SawTooth implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'count',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'transform': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -414,25 +375,18 @@ class $SawTooth implements $Instance {
                 'package:flutter/src/animation/curves.dart',
                 'Curve',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'count': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [SawTooth.new] constructor
@@ -517,11 +471,9 @@ class $Interval implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/animation/curves.dart', 'Curve'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -530,7 +482,7 @@ class $Interval implements $Instance {
           ),
           [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
             ),
           ],
         ),
@@ -540,6 +492,22 @@ class $Interval implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
+          params: [
+            BridgeParameter(
+              'begin',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
+              ),
+              false,
+            ),
+            BridgeParameter(
+              'end',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'curve',
@@ -549,47 +517,26 @@ class $Interval implements $Instance {
                     'package:flutter/src/animation/curves.dart',
                     'Curve',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Curves.linear",
             ),
           ],
-          params: [
-            BridgeParameter(
-              'begin',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'end',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
-              ),
-              false,
-            ),
-          ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'transform': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -606,30 +553,22 @@ class $Interval implements $Instance {
                 'package:flutter/src/animation/curves.dart',
                 'Curve',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'begin': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'end': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'curve': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -637,14 +576,12 @@ class $Interval implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Curve',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Interval.new] constructor
@@ -743,11 +680,9 @@ class $Threshold implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/animation/curves.dart', 'Curve'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -756,7 +691,7 @@ class $Threshold implements $Instance {
           ),
           [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
             ),
           ],
         ),
@@ -766,33 +701,29 @@ class $Threshold implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'threshold',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'transform': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -809,25 +740,20 @@ class $Threshold implements $Instance {
                 'package:flutter/src/animation/curves.dart',
                 'Curve',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'threshold': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Threshold.new] constructor
@@ -912,11 +838,9 @@ class $Cubic implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/animation/curves.dart', 'Curve'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -925,7 +849,7 @@ class $Cubic implements $Instance {
           ),
           [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
             ),
           ],
         ),
@@ -935,57 +859,50 @@ class $Cubic implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'a',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'b',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'c',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'd',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'transform': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -1002,46 +919,35 @@ class $Cubic implements $Instance {
                 'package:flutter/src/animation/curves.dart',
                 'Curve',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'a': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'b': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'c': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'd': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Cubic.new] constructor
@@ -1145,11 +1051,9 @@ class $ElasticInCurve implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/animation/curves.dart', 'Curve'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -1158,7 +1062,7 @@ class $ElasticInCurve implements $Instance {
           ),
           [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
             ),
           ],
         ),
@@ -1168,34 +1072,30 @@ class $ElasticInCurve implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'period',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.4",
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'transform': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -1212,25 +1112,20 @@ class $ElasticInCurve implements $Instance {
                 'package:flutter/src/animation/curves.dart',
                 'Curve',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'period': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ElasticInCurve.new] constructor
@@ -1319,11 +1214,9 @@ class $ElasticOutCurve implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/animation/curves.dart', 'Curve'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -1332,7 +1225,7 @@ class $ElasticOutCurve implements $Instance {
           ),
           [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
             ),
           ],
         ),
@@ -1342,34 +1235,30 @@ class $ElasticOutCurve implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'period',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.4",
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'transform': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -1386,25 +1275,20 @@ class $ElasticOutCurve implements $Instance {
                 'package:flutter/src/animation/curves.dart',
                 'Curve',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'period': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ElasticOutCurve.new] constructor
@@ -1493,11 +1377,9 @@ class $ElasticInOutCurve implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/animation/curves.dart', 'Curve'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -1506,7 +1388,7 @@ class $ElasticInOutCurve implements $Instance {
           ),
           [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
             ),
           ],
         ),
@@ -1516,34 +1398,30 @@ class $ElasticInOutCurve implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'period',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.4",
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'transform': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -1560,25 +1438,20 @@ class $ElasticInOutCurve implements $Instance {
                 'package:flutter/src/animation/curves.dart',
                 'Curve',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'period': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ElasticInOutCurve.new] constructor
@@ -1920,18 +1793,9 @@ class $Curves implements $Instance {
     BridgeClassType($type, isAbstract: true),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'linear': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -1940,12 +1804,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Curve',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'decelerate': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1953,12 +1815,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Curve',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'fastLinearToSlowEaseIn': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1966,12 +1826,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'fastEaseInToSlowEaseOut': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1979,12 +1837,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'ThreePointCubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'ease': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1992,12 +1848,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeIn': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2005,12 +1859,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInToLinear': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2018,12 +1870,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInSine': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2031,12 +1881,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInQuad': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2044,12 +1892,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInCubic': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2057,12 +1903,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInQuart': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2070,12 +1914,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInQuint': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2083,12 +1925,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInExpo': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2096,12 +1936,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInCirc': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2109,12 +1947,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInBack': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2122,12 +1958,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeOut': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2135,12 +1969,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'linearToEaseOut': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2148,12 +1980,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeOutSine': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2161,12 +1991,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeOutQuad': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2174,12 +2002,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeOutCubic': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2187,12 +2013,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeOutQuart': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2200,12 +2024,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeOutQuint': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2213,12 +2035,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeOutExpo': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2226,12 +2046,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeOutCirc': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2239,12 +2057,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeOutBack': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2252,12 +2068,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInOut': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2265,12 +2079,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInOutSine': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2278,12 +2090,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInOutQuad': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2291,12 +2101,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInOutCubic': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2304,12 +2112,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInOutCubicEmphasized': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2317,12 +2123,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'ThreePointCubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInOutQuart': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2330,12 +2134,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInOutQuint': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2343,12 +2145,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInOutExpo': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2356,12 +2156,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInOutCirc': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2369,12 +2167,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'easeInOutBack': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2382,12 +2178,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'fastOutSlowIn': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2395,12 +2189,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'slowMiddle': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2408,12 +2200,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Cubic',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'bounceIn': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2421,12 +2211,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Curve',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'bounceOut': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2434,12 +2222,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Curve',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'bounceInOut': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2447,12 +2233,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Curve',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'elasticIn': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2460,12 +2244,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'ElasticInCurve',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'elasticOut': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2473,12 +2255,10 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'ElasticOutCurve',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
-
       'elasticInOut': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2486,14 +2266,13 @@ class $Curves implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'ElasticInOutCurve',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Curves.linear] getter

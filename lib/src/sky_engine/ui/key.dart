@@ -246,39 +246,27 @@ class $KeyEventDeviceType implements $Instance {
   /// Compile-time class declaration of [$KeyEventDeviceType]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['keyboard', 'directionalPad', 'gamepad', 'joystick', 'hdmi'],
-
-    methods: {},
     getters: {
       'label': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec('dart:ui', 'KeyEventDeviceType'),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'keyboard': $KeyEventDeviceType.wrap(KeyEventDeviceType.keyboard),
     'directionalPad': $KeyEventDeviceType.wrap(

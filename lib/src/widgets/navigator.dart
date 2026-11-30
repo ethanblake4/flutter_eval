@@ -281,43 +281,36 @@ class $Navigator implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatefulWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatefulWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -334,13 +327,11 @@ class $Navigator implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'pages',
               BridgeTypeAnnotation(
@@ -359,14 +350,13 @@ class $Navigator implements $Instance {
               true,
               defaultValueSource: "const <Page<dynamic>>[]",
             ),
-
             BridgeParameter(
               'onPopPage',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -386,30 +376,26 @@ class $Navigator implements $Instance {
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'result',
                         BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.dynamic)),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'initialRoute',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onGenerateInitialRoutes',
               BridgeTypeAnnotation(
@@ -441,31 +427,24 @@ class $Navigator implements $Instance {
                               'package:flutter/src/widgets/navigator.dart',
                               'NavigatorState',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'initialRoute',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'String'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               true,
               defaultValueSource: "Navigator.defaultGenerateInitialRoutes",
             ),
-
             BridgeParameter(
               'onGenerateRoute',
               BridgeTypeAnnotation(
@@ -494,20 +473,17 @@ class $Navigator implements $Instance {
                               'package:flutter/src/widgets/navigator.dart',
                               'RouteSettings',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onUnknownRoute',
               BridgeTypeAnnotation(
@@ -536,20 +512,17 @@ class $Navigator implements $Instance {
                               'package:flutter/src/widgets/navigator.dart',
                               'RouteSettings',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'transitionDelegate',
               BridgeTypeAnnotation(
@@ -564,25 +537,22 @@ class $Navigator implements $Instance {
               true,
               defaultValueSource: "const DefaultTransitionDelegate<dynamic>()",
             ),
-
             BridgeParameter(
               'reportsRouteUpdateToEngine',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.hardEdge",
             ),
-
             BridgeParameter(
               'observers',
               BridgeTypeAnnotation(
@@ -593,7 +563,6 @@ class $Navigator implements $Instance {
                         'package:flutter/src/widgets/navigator.dart',
                         'NavigatorObserver',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -601,25 +570,22 @@ class $Navigator implements $Instance {
               true,
               defaultValueSource: "const <NavigatorObserver>[]",
             ),
-
             BridgeParameter(
               'requestFocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'restorationScopeId',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'routeTraversalEdgeBehavior',
               BridgeTypeAnnotation(
@@ -628,13 +594,11 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/focus_traversal.dart',
                     'TraversalEdgeBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "kDefaultRouteTraversalEdgeBehavior",
             ),
-
             BridgeParameter(
               'routeDirectionalTraversalEdgeBehavior',
               BridgeTypeAnnotation(
@@ -643,14 +607,12 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/focus_traversal.dart',
                     'TraversalEdgeBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource:
                   "kDefaultRouteDirectionalTraversalEdgeBehavior",
             ),
-
             BridgeParameter(
               'onDidRemovePage',
               BridgeTypeAnnotation(
@@ -672,7 +634,6 @@ class $Navigator implements $Instance {
                               BridgeTypeAnnotation(
                                 BridgeTypeRef(
                                   BridgeTypeSpec('dart:core', 'Object'),
-                                  [],
                                 ),
                                 nullable: true,
                               ),
@@ -682,7 +643,6 @@ class $Navigator implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
@@ -690,39 +650,23 @@ class $Navigator implements $Instance {
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'pushNamed': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
-          namedParams: [
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
             ),
-          ],
+          },
           params: [
             BridgeParameter(
               'context',
@@ -732,49 +676,42 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'routeName',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'restorablePushNamed': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
-          namedParams: [
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'context',
@@ -784,64 +721,48 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'routeName',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'pushReplacementNamed': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-            'TO': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
-          namedParams: [
-            BridgeParameter(
-              'result',
-              BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
-              true,
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
             ),
-
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
+            'TO': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
             ),
-          ],
+          },
           params: [
             BridgeParameter(
               'context',
@@ -851,62 +772,51 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'routeName',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'result',
+              BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
+              true,
+            ),
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'restorablePushReplacementNamed': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
             'TO': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
-          namedParams: [
-            BridgeParameter(
-              'result',
-              BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
-              true,
-            ),
-
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'context',
@@ -916,64 +826,53 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'routeName',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'result',
+              BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
+              true,
+            ),
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'popAndPushNamed': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-            'TO': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
-          namedParams: [
-            BridgeParameter(
-              'result',
-              BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
-              true,
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
             ),
-
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
+            'TO': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
             ),
-          ],
+          },
           params: [
             BridgeParameter(
               'context',
@@ -983,116 +882,103 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'routeName',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'result',
+              BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
+              true,
+            ),
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'restorablePopAndPushNamed': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
             'TO': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
+          params: [
+            BridgeParameter(
+              'context',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/widgets/framework.dart',
+                    'BuildContext',
+                  ),
+                ),
+              ),
+              false,
+            ),
+            BridgeParameter(
+              'routeName',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
               true,
             ),
-
             BridgeParameter(
               'arguments',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'context',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/framework.dart',
-                    'BuildContext',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'routeName',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-              ),
-              false,
-            ),
-          ],
         ),
-
         isStatic: true,
       ),
-
       'pushNamedAndRemoveUntil': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
-          namedParams: [
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
             ),
-          ],
+          },
           params: [
             BridgeParameter(
               'context',
@@ -1102,27 +988,24 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'newRouteName',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
-
             BridgeParameter(
               'predicate',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -1143,42 +1026,36 @@ class $Navigator implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'restorablePushNamedAndRemoveUntil': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
-          namedParams: [
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'context',
@@ -1188,27 +1065,24 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'newRouteName',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
-
             BridgeParameter(
               'predicate',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -1229,35 +1103,38 @@ class $Navigator implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'push': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
-          namedParams: [],
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
           params: [
             BridgeParameter(
               'context',
@@ -1267,12 +1144,10 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'route',
               BridgeTypeAnnotation(
@@ -1288,34 +1163,19 @@ class $Navigator implements $Instance {
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'restorablePush': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
-          namedParams: [
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'context',
@@ -1325,12 +1185,10 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'routeBuilder',
               BridgeTypeAnnotation(
@@ -1354,66 +1212,55 @@ class $Navigator implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'arguments',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'pushReplacement': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-            'TO': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
-          namedParams: [
-            BridgeParameter(
-              'result',
-              BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
-              true,
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
             ),
-          ],
+            'TO': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
           params: [
             BridgeParameter(
               'context',
@@ -1423,12 +1270,10 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'newRoute',
               BridgeTypeAnnotation(
@@ -1443,48 +1288,31 @@ class $Navigator implements $Instance {
               false,
             ),
           ],
-        ),
-
-        isStatic: true,
-      ),
-
-      'restorablePushReplacement': BridgeMethodDef(
-        BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-            'TO': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
           namedParams: [
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
               true,
             ),
-
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
-            ),
           ],
+        ),
+        isStatic: true,
+      ),
+      'restorablePushReplacement': BridgeMethodDef(
+        BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+            'TO': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
           params: [
             BridgeParameter(
               'context',
@@ -1494,12 +1322,10 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'routeBuilder',
               BridgeTypeAnnotation(
@@ -1523,53 +1349,56 @@ class $Navigator implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'arguments',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'result',
+              BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
+              true,
+            ),
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'pushAndRemoveUntil': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
-          namedParams: [],
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
           params: [
             BridgeParameter(
               'context',
@@ -1579,12 +1408,10 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'newRoute',
               BridgeTypeAnnotation(
@@ -1598,14 +1425,13 @@ class $Navigator implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'predicate',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -1626,7 +1452,6 @@ class $Navigator implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -1634,34 +1459,19 @@ class $Navigator implements $Instance {
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'restorablePushAndRemoveUntil': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
-          namedParams: [
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'context',
@@ -1671,12 +1481,10 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'newRouteBuilder',
               BridgeTypeAnnotation(
@@ -1700,38 +1508,31 @@ class $Navigator implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'arguments',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'predicate',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -1752,30 +1553,48 @@ class $Navigator implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'replace': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
+          params: [
+            BridgeParameter(
+              'context',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/widgets/framework.dart',
+                    'BuildContext',
+                  ),
+                ),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'oldRoute',
@@ -1790,7 +1609,6 @@ class $Navigator implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'newRoute',
               BridgeTypeAnnotation(
@@ -1805,40 +1623,34 @@ class $Navigator implements $Instance {
               false,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'context',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/framework.dart',
-                    'BuildContext',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-          ],
         ),
-
         isStatic: true,
       ),
-
       'restorableReplace': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
+          params: [
+            BridgeParameter(
+              'context',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/widgets/framework.dart',
+                    'BuildContext',
+                  ),
+                ),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'oldRoute',
@@ -1853,7 +1665,6 @@ class $Navigator implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'newRouteBuilder',
               BridgeTypeAnnotation(
@@ -1877,40 +1688,45 @@ class $Navigator implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'arguments',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'arguments',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
           ],
+        ),
+        isStatic: true,
+      ),
+      'replaceRouteBelow': BridgeMethodDef(
+        BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
           params: [
             BridgeParameter(
               'context',
@@ -1920,29 +1736,11 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
-        ),
-
-        isStatic: true,
-      ),
-
-      'replaceRouteBelow': BridgeMethodDef(
-        BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           namedParams: [
             BridgeParameter(
               'anchorRoute',
@@ -1957,7 +1755,6 @@ class $Navigator implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'newRoute',
               BridgeTypeAnnotation(
@@ -1972,6 +1769,20 @@ class $Navigator implements $Instance {
               false,
             ),
           ],
+        ),
+        isStatic: true,
+      ),
+      'restorableReplaceRouteBelow': BridgeMethodDef(
+        BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
           params: [
             BridgeParameter(
               'context',
@@ -1981,31 +1792,11 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
-        ),
-
-        isStatic: true,
-      ),
-
-      'restorableReplaceRouteBelow': BridgeMethodDef(
-        BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
           namedParams: [
             BridgeParameter(
               'anchorRoute',
@@ -2020,7 +1811,6 @@ class $Navigator implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'newRouteBuilder',
               BridgeTypeAnnotation(
@@ -2044,66 +1834,41 @@ class $Navigator implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'arguments',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'arguments',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'context',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/framework.dart',
-                    'BuildContext',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-          ],
         ),
-
         isStatic: true,
       ),
-
       'canPop': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -2113,75 +1878,29 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'maybePop': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [
-            BridgeParameter(
-              'context',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/framework.dart',
-                    'BuildContext',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'result',
-              BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
-              true,
-            ),
-          ],
-        ),
-
-        isStatic: true,
-      ),
-
-      'pop': BridgeMethodDef(
-        BridgeFunctionDef(
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -2191,12 +1910,10 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
@@ -2204,14 +1921,42 @@ class $Navigator implements $Instance {
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
+      'pop': BridgeMethodDef(
+        BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
+          params: [
+            BridgeParameter(
+              'context',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/widgets/framework.dart',
+                    'BuildContext',
+                  ),
+                ),
+              ),
+              false,
+            ),
+            BridgeParameter(
+              'result',
+              BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
+              true,
+            ),
+          ],
+        ),
+        isStatic: true,
+      ),
       'popUntil': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -2221,19 +1966,17 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'predicate',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -2254,7 +1997,6 @@ class $Navigator implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -2262,23 +2004,17 @@ class $Navigator implements $Instance {
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'popUntilWithResult': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -2288,19 +2024,17 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'predicate',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -2321,13 +2055,11 @@ class $Navigator implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
@@ -2335,23 +2067,17 @@ class $Navigator implements $Instance {
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'removeRoute': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -2361,12 +2087,10 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'route',
               BridgeTypeAnnotation(
@@ -2380,7 +2104,6 @@ class $Navigator implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
@@ -2388,23 +2111,17 @@ class $Navigator implements $Instance {
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'removeRouteBelow': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -2414,12 +2131,10 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'anchorRoute',
               BridgeTypeAnnotation(
@@ -2433,7 +2148,6 @@ class $Navigator implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
@@ -2441,10 +2155,8 @@ class $Navigator implements $Instance {
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'of': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -2453,19 +2165,8 @@ class $Navigator implements $Instance {
                 'package:flutter/src/widgets/navigator.dart',
                 'NavigatorState',
               ),
-              [],
             ),
           ),
-          namedParams: [
-            BridgeParameter(
-              'rootNavigator',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
-              ),
-              true,
-              defaultValueSource: "false",
-            ),
-          ],
           params: [
             BridgeParameter(
               'context',
@@ -2475,17 +2176,24 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'rootNavigator',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
+              ),
+              true,
+              defaultValueSource: "false",
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'maybeOf': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -2494,20 +2202,9 @@ class $Navigator implements $Instance {
                 'package:flutter/src/widgets/navigator.dart',
                 'NavigatorState',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [
-            BridgeParameter(
-              'rootNavigator',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
-              ),
-              true,
-              defaultValueSource: "false",
-            ),
-          ],
           params: [
             BridgeParameter(
               'context',
@@ -2517,17 +2214,24 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'rootNavigator',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
+              ),
+              true,
+              defaultValueSource: "false",
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'defaultGenerateInitialRoutes': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -2543,7 +2247,6 @@ class $Navigator implements $Instance {
               ),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'navigator',
@@ -2553,25 +2256,21 @@ class $Navigator implements $Instance {
                     'package:flutter/src/widgets/navigator.dart',
                     'NavigatorState',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'initialRouteName',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'createState': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -2580,16 +2279,11 @@ class $Navigator implements $Instance {
                 'package:flutter/src/widgets/navigator.dart',
                 'NavigatorState',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'pages': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -2605,15 +2299,13 @@ class $Navigator implements $Instance {
             ),
           ]),
         ),
-        isStatic: false,
       ),
-
       'onPopPage': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               params: [
                 BridgeParameter(
@@ -2629,21 +2321,17 @@ class $Navigator implements $Instance {
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'result',
                   BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.dynamic)),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onDidRemovePage': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2660,10 +2348,7 @@ class $Navigator implements $Instance {
                       ),
                       [
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                           nullable: true,
                         ),
                       ],
@@ -2672,14 +2357,11 @@ class $Navigator implements $Instance {
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'transitionDelegate': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2690,17 +2372,13 @@ class $Navigator implements $Instance {
             [BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.dynamic))],
           ),
         ),
-        isStatic: false,
       ),
-
       'initialRoute': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onGenerateRoute': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2724,20 +2402,16 @@ class $Navigator implements $Instance {
                         'package:flutter/src/widgets/navigator.dart',
                         'RouteSettings',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onUnknownRoute': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2761,20 +2435,16 @@ class $Navigator implements $Instance {
                         'package:flutter/src/widgets/navigator.dart',
                         'RouteSettings',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'observers': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
@@ -2784,22 +2454,17 @@ class $Navigator implements $Instance {
                   'package:flutter/src/widgets/navigator.dart',
                   'NavigatorObserver',
                 ),
-                [],
               ),
             ),
           ]),
         ),
-        isStatic: false,
       ),
-
       'restorationScopeId': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'routeTraversalEdgeBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2807,12 +2472,9 @@ class $Navigator implements $Instance {
               'package:flutter/src/widgets/focus_traversal.dart',
               'TraversalEdgeBehavior',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'routeDirectionalTraversalEdgeBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2820,19 +2482,15 @@ class $Navigator implements $Instance {
               'package:flutter/src/widgets/focus_traversal.dart',
               'TraversalEdgeBehavior',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'defaultRouteName': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
         isStatic: true,
       ),
-
       'onGenerateInitialRoutes': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2859,50 +2517,38 @@ class $Navigator implements $Instance {
                         'package:flutter/src/widgets/navigator.dart',
                         'NavigatorState',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'initialRoute',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
         ),
-        isStatic: false,
       ),
-
       'reportsRouteUpdateToEngine': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'clipBehavior': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'))),
       ),
-
       'requestFocus': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Navigator.new] constructor
@@ -2946,8 +2592,8 @@ class $Navigator implements $Instance {
                 final _callbackType1 = runtime.lookupType(CoreTypes.dynamic);
                 return runtime.cachedCallback(
                   _arg2OrNull! as EvalCallable,
-                  "bool Function(Route<dynamic>, dynamic);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "bool Function(Route<dynamic>, dynamic);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) => (Route<dynamic> route, dynamic result) {
                     return _callable
                             .call(
@@ -2985,8 +2631,8 @@ class $Navigator implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg4OrNull! as EvalCallable,
-                  "List<Route<dynamic>> Function(NavigatorState, String);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "List<Route<dynamic>> Function(NavigatorState, String);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (NavigatorState navigator, String initialRoute) {
                         return _callable
@@ -3017,8 +2663,8 @@ class $Navigator implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg5OrNull! as EvalCallable,
-                  "Route<dynamic>? Function(RouteSettings);export=false" +
-                      ";types=$_callbackType0",
+                  "Route<dynamic>? Function(RouteSettings);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (RouteSettings settings) {
                     return _callable
                             .call(
@@ -3048,8 +2694,8 @@ class $Navigator implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg6OrNull! as EvalCallable,
-                  "Route<dynamic>? Function(RouteSettings);export=false" +
-                      ";types=$_callbackType0",
+                  "Route<dynamic>? Function(RouteSettings);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (RouteSettings settings) {
                     return _callable
                             .call(
@@ -3108,8 +2754,8 @@ class $Navigator implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg15OrNull! as EvalCallable,
-                  "void Function(Page<Object?>);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(Page<Object?>);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (Page<Object?> page) {
                     _callable.call(
                       runtime,
@@ -3283,8 +2929,8 @@ class $Navigator implements $Instance {
         );
         return runtime.cachedCallback(
           _arg2! as EvalCallable,
-          "bool Function(Route<dynamic>);export=false" +
-              ";types=$_callbackType0",
+          "bool Function(Route<dynamic>);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Route<dynamic> route) {
             return _callable
                     .call(
@@ -3334,8 +2980,8 @@ class $Navigator implements $Instance {
         );
         return runtime.cachedCallback(
           _arg2! as EvalCallable,
-          "bool Function(Route<dynamic>);export=false" +
-              ";types=$_callbackType0",
+          "bool Function(Route<dynamic>);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Route<dynamic> route) {
             return _callable
                     .call(
@@ -3397,8 +3043,8 @@ class $Navigator implements $Instance {
         );
         return runtime.cachedCallback(
           (s as $Value?)! as EvalCallable,
-          "Route<T> Function(BuildContext, Object?);export=false" +
-              ";types=$_callbackType0,$_callbackType1",
+          "Route<T> Function(BuildContext, Object?);export=false"
+          ";types=$_callbackType0,$_callbackType1",
           (_callable) =>
               (bindgenNative0.BuildContext context, Object? arguments) {
                 return _callable
@@ -3485,8 +3131,8 @@ class $Navigator implements $Instance {
         );
         return runtime.cachedCallback(
           (s as $Value?)! as EvalCallable,
-          "Route<T> Function(BuildContext, Object?);export=false" +
-              ";types=$_callbackType0,$_callbackType1",
+          "Route<T> Function(BuildContext, Object?);export=false"
+          ";types=$_callbackType0,$_callbackType1",
           (_callable) =>
               (bindgenNative0.BuildContext context, Object? arguments) {
                 return _callable
@@ -3537,8 +3183,8 @@ class $Navigator implements $Instance {
         );
         return runtime.cachedCallback(
           (c as $Value?)! as EvalCallable,
-          "bool Function(Route<dynamic>);export=false" +
-              ";types=$_callbackType0",
+          "bool Function(Route<dynamic>);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Route<dynamic> route) {
             return _callable
                     .call(
@@ -3592,8 +3238,8 @@ class $Navigator implements $Instance {
         );
         return runtime.cachedCallback(
           (s as $Value?)! as EvalCallable,
-          "Route<T> Function(BuildContext, Object?);export=false" +
-              ";types=$_callbackType0,$_callbackType1",
+          "Route<T> Function(BuildContext, Object?);export=false"
+          ";types=$_callbackType0,$_callbackType1",
           (_callable) =>
               (bindgenNative0.BuildContext context, Object? arguments) {
                 return _callable
@@ -3626,8 +3272,8 @@ class $Navigator implements $Instance {
         );
         return runtime.cachedCallback(
           _arg2! as EvalCallable,
-          "bool Function(Route<dynamic>);export=false" +
-              ";types=$_callbackType0",
+          "bool Function(Route<dynamic>);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Route<dynamic> route) {
             return _callable
                     .call(
@@ -3689,8 +3335,8 @@ class $Navigator implements $Instance {
         );
         return runtime.cachedCallback(
           _arg2! as EvalCallable,
-          "Route<T> Function(BuildContext, Object?);export=false" +
-              ";types=$_callbackType0,$_callbackType1",
+          "Route<T> Function(BuildContext, Object?);export=false"
+          ";types=$_callbackType0,$_callbackType1",
           (_callable) =>
               (bindgenNative0.BuildContext context, Object? arguments) {
                 return _callable
@@ -3764,8 +3410,8 @@ class $Navigator implements $Instance {
         );
         return runtime.cachedCallback(
           _arg2! as EvalCallable,
-          "Route<T> Function(BuildContext, Object?);export=false" +
-              ";types=$_callbackType0,$_callbackType1",
+          "Route<T> Function(BuildContext, Object?);export=false"
+          ";types=$_callbackType0,$_callbackType1",
           (_callable) =>
               (bindgenNative0.BuildContext context, Object? arguments) {
                 return _callable
@@ -3840,8 +3486,8 @@ class $Navigator implements $Instance {
         );
         return runtime.cachedCallback(
           (s as $Value?)! as EvalCallable,
-          "bool Function(Route<dynamic>);export=false" +
-              ";types=$_callbackType0",
+          "bool Function(Route<dynamic>);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Route<dynamic> route) {
             return _callable
                     .call(
@@ -3880,8 +3526,8 @@ class $Navigator implements $Instance {
         );
         return runtime.cachedCallback(
           (s as $Value?)! as EvalCallable,
-          "bool Function(Route<dynamic>);export=false" +
-              ";types=$_callbackType0",
+          "bool Function(Route<dynamic>);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Route<dynamic> route) {
             return _callable
                     .call(
@@ -4187,7 +3833,6 @@ class $NavigatorState implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/widgets/framework.dart', 'State'),
@@ -4198,7 +3843,6 @@ class $NavigatorState implements $Instance {
                   'package:flutter/src/widgets/navigator.dart',
                   'Navigator',
                 ),
-                [],
               ),
             ),
           ],
@@ -4208,7 +3852,6 @@ class $NavigatorState implements $Instance {
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -4222,7 +3865,6 @@ class $NavigatorState implements $Instance {
                   'package:flutter/src/widgets/navigator.dart',
                   'Navigator',
                 ),
-                [],
               ),
             ),
           ],
@@ -4232,7 +3874,6 @@ class $NavigatorState implements $Instance {
             'package:flutter/src/scheduler/ticker.dart',
             'TickerProvider',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -4246,7 +3887,6 @@ class $NavigatorState implements $Instance {
                   'package:flutter/src/widgets/navigator.dart',
                   'Navigator',
                 ),
-                [],
               ),
             ),
           ],
@@ -4255,15 +3895,9 @@ class $NavigatorState implements $Instance {
     ),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       'createTicker': BridgeMethodDef(
         BridgeFunctionDef(
@@ -4273,10 +3907,8 @@ class $NavigatorState implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'Ticker',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'onTick',
@@ -4292,13 +3924,11 @@ class $NavigatorState implements $Instance {
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'Duration'),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -4307,17 +3937,13 @@ class $NavigatorState implements $Instance {
           ],
         ),
       ),
-
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'toDiagnosticsNode': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -4326,19 +3952,17 @@ class $NavigatorState implements $Instance {
                 'package:flutter/src/foundation/diagnostics.dart',
                 'DiagnosticsNode',
               ),
-              [],
             ),
           ),
           namedParams: [
             BridgeParameter(
               'name',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -4347,333 +3971,276 @@ class $NavigatorState implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsTreeStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'pushNamed': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
+          params: [
+            BridgeParameter(
+              'routeName',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'arguments',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'routeName',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-              ),
-              false,
-            ),
-          ],
         ),
       ),
-
       'restorablePushNamed': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
+          params: [
+            BridgeParameter(
+              'routeName',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'arguments',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'routeName',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-              ),
-              false,
-            ),
-          ],
         ),
       ),
-
       'pushReplacementNamed': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-            'TO': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+            'TO': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
+          params: [
+            BridgeParameter(
+              'routeName',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
               true,
             ),
-
             BridgeParameter(
               'arguments',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'routeName',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-              ),
-              false,
-            ),
-          ],
         ),
       ),
-
       'restorablePushReplacementNamed': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
             'TO': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
+          params: [
+            BridgeParameter(
+              'routeName',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
               true,
             ),
-
             BridgeParameter(
               'arguments',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'routeName',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-              ),
-              false,
-            ),
-          ],
         ),
       ),
-
       'popAndPushNamed': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-            'TO': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+            'TO': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
+          params: [
+            BridgeParameter(
+              'routeName',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
               true,
             ),
-
             BridgeParameter(
               'arguments',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'routeName',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-              ),
-              false,
-            ),
-          ],
         ),
       ),
-
       'restorablePopAndPushNamed': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
             'TO': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
+          params: [
+            BridgeParameter(
+              'routeName',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
               true,
             ),
-
             BridgeParameter(
               'arguments',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'routeName',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-              ),
-              false,
-            ),
-          ],
         ),
       ),
-
       'pushNamedAndRemoveUntil': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
-          namedParams: [
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
             ),
-          ],
+          },
           params: [
             BridgeParameter(
               'newRouteName',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
-
             BridgeParameter(
               'predicate',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -4694,56 +4261,50 @@ class $NavigatorState implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
       ),
-
       'restorablePushNamedAndRemoveUntil': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
-          namedParams: [
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'newRouteName',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
-
             BridgeParameter(
               'predicate',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -4764,33 +4325,37 @@ class $NavigatorState implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
       ),
-
       'push': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
-          namedParams: [],
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
           params: [
             BridgeParameter(
               'route',
@@ -4808,31 +4373,17 @@ class $NavigatorState implements $Instance {
           ],
         ),
       ),
-
       'restorablePush': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
-          namedParams: [
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'routeBuilder',
@@ -4857,64 +4408,54 @@ class $NavigatorState implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'arguments',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
       ),
-
       'pushReplacement': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-            'TO': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
-          namedParams: [
-            BridgeParameter(
-              'result',
-              BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
-              true,
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
             ),
-          ],
+            'TO': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
           params: [
             BridgeParameter(
               'newRoute',
@@ -4930,46 +4471,30 @@ class $NavigatorState implements $Instance {
               false,
             ),
           ],
-        ),
-      ),
-
-      'restorablePushReplacement': BridgeMethodDef(
-        BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-            'TO': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
           namedParams: [
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
               true,
             ),
-
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
-            ),
           ],
+        ),
+      ),
+      'restorablePushReplacement': BridgeMethodDef(
+        BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+            'TO': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
           params: [
             BridgeParameter(
               'routeBuilder',
@@ -4994,51 +4519,55 @@ class $NavigatorState implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'arguments',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'result',
+              BridgeTypeAnnotation(BridgeTypeRef.ref('TO'), nullable: true),
+              true,
+            ),
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
       ),
-
       'pushAndRemoveUntil': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
-          namedParams: [],
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
           params: [
             BridgeParameter(
               'newRoute',
@@ -5053,14 +4582,13 @@ class $NavigatorState implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'predicate',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -5081,7 +4609,6 @@ class $NavigatorState implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -5090,31 +4617,17 @@ class $NavigatorState implements $Instance {
           ],
         ),
       ),
-
       'restorablePushAndRemoveUntil': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
-          namedParams: [
-            BridgeParameter(
-              'arguments',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'newRouteBuilder',
@@ -5139,38 +4652,31 @@ class $NavigatorState implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'arguments',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'predicate',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -5191,28 +4697,33 @@ class $NavigatorState implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'arguments',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
       ),
-
       'replace': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           namedParams: [
             BridgeParameter(
               'oldRoute',
@@ -5227,7 +4738,6 @@ class $NavigatorState implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'newRoute',
               BridgeTypeAnnotation(
@@ -5242,24 +4752,19 @@ class $NavigatorState implements $Instance {
               false,
             ),
           ],
-          params: [],
         ),
       ),
-
       'restorableReplace': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
           namedParams: [
             BridgeParameter(
               'oldRoute',
@@ -5274,7 +4779,6 @@ class $NavigatorState implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'newRouteBuilder',
               BridgeTypeAnnotation(
@@ -5298,56 +4802,44 @@ class $NavigatorState implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'arguments',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'arguments',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'replaceRouteBelow': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           namedParams: [
             BridgeParameter(
               'anchorRoute',
@@ -5362,7 +4854,6 @@ class $NavigatorState implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'newRoute',
               BridgeTypeAnnotation(
@@ -5377,24 +4868,19 @@ class $NavigatorState implements $Instance {
               false,
             ),
           ],
-          params: [],
         ),
       ),
-
       'restorableReplaceRouteBelow': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+          ),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-          ),
           namedParams: [
             BridgeParameter(
               'anchorRoute',
@@ -5409,7 +4895,6 @@ class $NavigatorState implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'newRouteBuilder',
               BridgeTypeAnnotation(
@@ -5433,96 +4918,57 @@ class $NavigatorState implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'arguments',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'arguments',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'canPop': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'maybePop': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
-              boundNullable: true,
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [
-            BridgeParameter(
-              'result',
-              BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
-              true,
-            ),
-          ],
-        ),
-      ),
-
-      'pop': BridgeMethodDef(
-        BridgeFunctionDef(
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'result',
@@ -5532,11 +4978,27 @@ class $NavigatorState implements $Instance {
           ],
         ),
       ),
-
+      'pop': BridgeMethodDef(
+        BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              boundNullable: true,
+            ),
+          },
+          params: [
+            BridgeParameter(
+              'result',
+              BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
+              true,
+            ),
+          ],
+        ),
+      ),
       'popUntil': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'predicate',
@@ -5544,7 +5006,7 @@ class $NavigatorState implements $Instance {
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -5565,7 +5027,6 @@ class $NavigatorState implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -5574,20 +5035,15 @@ class $NavigatorState implements $Instance {
           ],
         ),
       ),
-
       'popUntilWithResult': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'predicate',
@@ -5595,7 +5051,7 @@ class $NavigatorState implements $Instance {
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -5616,13 +5072,11 @@ class $NavigatorState implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
@@ -5631,20 +5085,15 @@ class $NavigatorState implements $Instance {
           ],
         ),
       ),
-
       'removeRoute': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'route',
@@ -5659,7 +5108,6 @@ class $NavigatorState implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
@@ -5668,20 +5116,15 @@ class $NavigatorState implements $Instance {
           ],
         ),
       ),
-
       'removeRouteBelow': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
           generics: {
             'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec('dart:core', 'Object'),
-                [],
-              ),
+              $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               boundNullable: true,
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'anchorRoute',
@@ -5696,7 +5139,6 @@ class $NavigatorState implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
@@ -5705,11 +5147,9 @@ class $NavigatorState implements $Instance {
           ],
         ),
       ),
-
       'finalizeRoute': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'route',
@@ -5727,20 +5167,14 @@ class $NavigatorState implements $Instance {
           ],
         ),
       ),
-
       'didStartUserGesture': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'didStopUserGesture': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -5753,14 +5187,10 @@ class $NavigatorState implements $Instance {
                 'package:flutter/src/widgets/navigator.dart',
                 'Navigator',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'context': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -5769,24 +5199,17 @@ class $NavigatorState implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'BuildContext',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'mounted': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'bucket': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -5795,25 +5218,18 @@ class $NavigatorState implements $Instance {
                 'package:flutter/src/services/restoration.dart',
                 'RestorationBucket',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'restorePending': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'overlay': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -5822,26 +5238,19 @@ class $NavigatorState implements $Instance {
                 'package:flutter/src/widgets/overlay.dart',
                 'OverlayState',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'userGestureInProgress': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'focusNode': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -5850,12 +5259,9 @@ class $NavigatorState implements $Instance {
               'package:flutter/src/widgets/focus_manager.dart',
               'FocusNode',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'userGestureInProgressNotifier': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -5865,16 +5271,15 @@ class $NavigatorState implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
             ],
           ),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [NavigatorState.new] constructor
@@ -6041,7 +5446,8 @@ class $NavigatorState implements $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "void Function(Duration);export=false" + ";types=$_callbackType0",
+          "void Function(Duration);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Duration elapsed) {
             _callable.call(
               runtime,
@@ -6333,8 +5739,8 @@ class $NavigatorState implements $Instance {
         );
         return runtime.cachedCallback(
           (s as $Value?)! as EvalCallable,
-          "bool Function(Route<dynamic>);export=false" +
-              ";types=$_callbackType0",
+          "bool Function(Route<dynamic>);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Route<dynamic> route) {
             return _callable
                     .call(
@@ -6404,8 +5810,8 @@ class $NavigatorState implements $Instance {
         );
         return runtime.cachedCallback(
           (s as $Value?)! as EvalCallable,
-          "bool Function(Route<dynamic>);export=false" +
-              ";types=$_callbackType0",
+          "bool Function(Route<dynamic>);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Route<dynamic> route) {
             return _callable
                     .call(
@@ -6492,8 +5898,8 @@ class $NavigatorState implements $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "Route<T> Function(BuildContext, Object?);export=false" +
-              ";types=$_callbackType0,$_callbackType1",
+          "Route<T> Function(BuildContext, Object?);export=false"
+          ";types=$_callbackType0,$_callbackType1",
           (_callable) =>
               (bindgenNative0.BuildContext context, Object? arguments) {
                 return _callable
@@ -6595,8 +6001,8 @@ class $NavigatorState implements $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "Route<T> Function(BuildContext, Object?);export=false" +
-              ";types=$_callbackType0,$_callbackType1",
+          "Route<T> Function(BuildContext, Object?);export=false"
+          ";types=$_callbackType0,$_callbackType1",
           (_callable) =>
               (bindgenNative0.BuildContext context, Object? arguments) {
                 return _callable
@@ -6658,8 +6064,8 @@ class $NavigatorState implements $Instance {
         );
         return runtime.cachedCallback(
           (s as $Value?)! as EvalCallable,
-          "bool Function(Route<dynamic>);export=false" +
-              ";types=$_callbackType0",
+          "bool Function(Route<dynamic>);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Route<dynamic> route) {
             return _callable
                     .call(
@@ -6727,8 +6133,8 @@ class $NavigatorState implements $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "Route<T> Function(BuildContext, Object?);export=false" +
-              ";types=$_callbackType0,$_callbackType1",
+          "Route<T> Function(BuildContext, Object?);export=false"
+          ";types=$_callbackType0,$_callbackType1",
           (_callable) =>
               (bindgenNative0.BuildContext context, Object? arguments) {
                 return _callable
@@ -6761,8 +6167,8 @@ class $NavigatorState implements $Instance {
         );
         return runtime.cachedCallback(
           (s as $Value?)! as EvalCallable,
-          "bool Function(Route<dynamic>);export=false" +
-              ";types=$_callbackType0",
+          "bool Function(Route<dynamic>);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Route<dynamic> route) {
             return _callable
                     .call(
@@ -6834,8 +6240,8 @@ class $NavigatorState implements $Instance {
         );
         return runtime.cachedCallback(
           (s as $Value?)! as EvalCallable,
-          "Route<T> Function(BuildContext, Object?);export=false" +
-              ";types=$_callbackType0,$_callbackType1",
+          "Route<T> Function(BuildContext, Object?);export=false"
+          ";types=$_callbackType0,$_callbackType1",
           (_callable) =>
               (bindgenNative0.BuildContext context, Object? arguments) {
                 return _callable
@@ -6916,8 +6322,8 @@ class $NavigatorState implements $Instance {
         );
         return runtime.cachedCallback(
           (s as $Value?)! as EvalCallable,
-          "Route<T> Function(BuildContext, Object?);export=false" +
-              ";types=$_callbackType0,$_callbackType1",
+          "Route<T> Function(BuildContext, Object?);export=false"
+          ";types=$_callbackType0,$_callbackType1",
           (_callable) =>
               (bindgenNative0.BuildContext context, Object? arguments) {
                 return _callable
@@ -7023,8 +6429,8 @@ class $NavigatorState implements $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "bool Function(Route<dynamic>);export=false" +
-              ";types=$_callbackType0",
+          "bool Function(Route<dynamic>);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Route<dynamic> route) {
             return _callable
                     .call(
@@ -7064,8 +6470,8 @@ class $NavigatorState implements $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "bool Function(Route<dynamic>);export=false" +
-              ";types=$_callbackType0",
+          "bool Function(Route<dynamic>);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Route<dynamic> route) {
             return _callable
                     .call(

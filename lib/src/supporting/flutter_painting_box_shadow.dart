@@ -56,19 +56,12 @@ class $BoxShadow implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
-      $extends: BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow'), []),
-
-      $implements: [BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow'), [])],
+      $extends: BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow')),
+      $implements: [BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow'))],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

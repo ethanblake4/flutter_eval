@@ -89,43 +89,36 @@ class $FloatingActionButton implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatelessWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatelessWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -142,13 +135,11 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -157,122 +148,108 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'tooltip',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'foregroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'backgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hoverColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'splashColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'heroTag',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
               defaultValueSource: "const _DefaultHeroTag()",
             ),
-
             BridgeParameter(
               'elevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hoverElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'highlightElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'disabledElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onPressed',
               BridgeTypeAnnotation(
@@ -281,15 +258,12 @@ class $FloatingActionButton implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'mouseCursor',
               BridgeTypeAnnotation(
@@ -298,22 +272,19 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/services/mouse_cursor.dart',
                     'MouseCursor',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'mini',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'shape',
               BridgeTypeAnnotation(
@@ -322,22 +293,19 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/painting/borders.dart',
                     'ShapeBorder',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.none",
             ),
-
             BridgeParameter(
               'focusNode',
               BridgeTypeAnnotation(
@@ -346,22 +314,19 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'FocusNode',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'autofocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'materialTapTargetSize',
               BridgeTypeAnnotation(
@@ -370,36 +335,30 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'MaterialTapTargetSize',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'isExtended',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'enableFeedback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'small': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -412,13 +371,11 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -427,122 +384,108 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'tooltip',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'foregroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'backgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hoverColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'splashColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'heroTag',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
               defaultValueSource: "const _DefaultHeroTag()",
             ),
-
             BridgeParameter(
               'elevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hoverElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'highlightElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'disabledElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onPressed',
               BridgeTypeAnnotation(
@@ -551,15 +494,12 @@ class $FloatingActionButton implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'mouseCursor',
               BridgeTypeAnnotation(
@@ -568,13 +508,11 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/services/mouse_cursor.dart',
                     'MouseCursor',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shape',
               BridgeTypeAnnotation(
@@ -583,22 +521,19 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/painting/borders.dart',
                     'ShapeBorder',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.none",
             ),
-
             BridgeParameter(
               'focusNode',
               BridgeTypeAnnotation(
@@ -607,22 +542,19 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'FocusNode',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'autofocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'materialTapTargetSize',
               BridgeTypeAnnotation(
@@ -631,27 +563,22 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'MaterialTapTargetSize',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'enableFeedback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'large': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -664,13 +591,11 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -679,122 +604,108 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'tooltip',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'foregroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'backgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hoverColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'splashColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'heroTag',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
               defaultValueSource: "const _DefaultHeroTag()",
             ),
-
             BridgeParameter(
               'elevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hoverElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'highlightElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'disabledElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onPressed',
               BridgeTypeAnnotation(
@@ -803,15 +714,12 @@ class $FloatingActionButton implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'mouseCursor',
               BridgeTypeAnnotation(
@@ -820,13 +728,11 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/services/mouse_cursor.dart',
                     'MouseCursor',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shape',
               BridgeTypeAnnotation(
@@ -835,22 +741,19 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/painting/borders.dart',
                     'ShapeBorder',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.none",
             ),
-
             BridgeParameter(
               'focusNode',
               BridgeTypeAnnotation(
@@ -859,22 +762,19 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'FocusNode',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'autofocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'materialTapTargetSize',
               BridgeTypeAnnotation(
@@ -883,27 +783,22 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'MaterialTapTargetSize',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'enableFeedback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'extended': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -916,122 +811,108 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'tooltip',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'foregroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'backgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hoverColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'heroTag',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
               defaultValueSource: "const _DefaultHeroTag()",
             ),
-
             BridgeParameter(
               'elevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hoverElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'splashColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'highlightElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'disabledElevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onPressed',
               BridgeTypeAnnotation(
@@ -1040,15 +921,12 @@ class $FloatingActionButton implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'mouseCursor',
               BridgeTypeAnnotation(
@@ -1057,13 +935,11 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/services/mouse_cursor.dart',
                     'MouseCursor',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shape',
               BridgeTypeAnnotation(
@@ -1072,22 +948,19 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/painting/borders.dart',
                     'ShapeBorder',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'isExtended',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'materialTapTargetSize',
               BridgeTypeAnnotation(
@@ -1096,22 +969,19 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'MaterialTapTargetSize',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.none",
             ),
-
             BridgeParameter(
               'focusNode',
               BridgeTypeAnnotation(
@@ -1120,31 +990,27 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'FocusNode',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'autofocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'extendedIconLabelSpacing',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'extendedPadding',
               BridgeTypeAnnotation(
@@ -1153,13 +1019,11 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'extendedTextStyle',
               BridgeTypeAnnotation(
@@ -1168,13 +1032,11 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'icon',
               BridgeTypeAnnotation(
@@ -1183,13 +1045,11 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'label',
               BridgeTypeAnnotation(
@@ -1198,27 +1058,22 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'enableFeedback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'build': BridgeMethodDef(
         BridgeFunctionDef(
@@ -1228,10 +1083,8 @@ class $FloatingActionButton implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -1241,7 +1094,6 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1249,11 +1101,9 @@ class $FloatingActionButton implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -1263,7 +1113,6 @@ class $FloatingActionButton implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1272,8 +1121,6 @@ class $FloatingActionButton implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'child': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -1282,83 +1129,62 @@ class $FloatingActionButton implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'tooltip': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'foregroundColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'backgroundColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'focusColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'hoverColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'splashColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'heroTag': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onPressed': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'mouseCursor': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1366,60 +1192,45 @@ class $FloatingActionButton implements $Instance {
               'package:flutter/src/services/mouse_cursor.dart',
               'MouseCursor',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'elevation': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'focusElevation': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'hoverElevation': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'highlightElevation': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'disabledElevation': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'mini': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'shape': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1427,27 +1238,18 @@ class $FloatingActionButton implements $Instance {
               'package:flutter/src/painting/borders.dart',
               'ShapeBorder',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'clipBehavior': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'))),
       ),
-
       'isExtended': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'focusNode': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1455,20 +1257,15 @@ class $FloatingActionButton implements $Instance {
               'package:flutter/src/widgets/focus_manager.dart',
               'FocusNode',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'autofocus': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'materialTapTargetSize': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1476,29 +1273,22 @@ class $FloatingActionButton implements $Instance {
               'package:flutter/src/material/theme_data.dart',
               'MaterialTapTargetSize',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'enableFeedback': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'extendedIconLabelSpacing': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'extendedPadding': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1506,13 +1296,10 @@ class $FloatingActionButton implements $Instance {
               'package:flutter/src/painting/edge_insets.dart',
               'EdgeInsetsGeometry',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'extendedTextStyle': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1520,15 +1307,13 @@ class $FloatingActionButton implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [FloatingActionButton.new] constructor

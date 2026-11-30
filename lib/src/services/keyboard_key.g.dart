@@ -59,35 +59,23 @@ class $KeyboardKey implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -2922,29 +2910,24 @@ class $LogicalKeyboardKey implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/services/keyboard_key.g.dart',
           'KeyboardKey',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/services/keyboard_key.g.dart',
             'KeyboardKey',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -2952,153 +2935,96 @@ class $LogicalKeyboardKey implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'keyId',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'findKeyByKeyId': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/services/keyboard_key.g.dart',
-                'LogicalKeyboardKey',
-              ),
-              [],
-            ),
-            nullable: true,
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type, nullable: true),
           params: [
             BridgeParameter(
               'keyId',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'isControlCharacter': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'label',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'collapseSynonyms': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Set'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/services/keyboard_key.g.dart',
-                    'LogicalKeyboardKey',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'input',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Set'), [
-                  BridgeTypeAnnotation(
-                    BridgeTypeRef(
-                      BridgeTypeSpec(
-                        'package:flutter/src/services/keyboard_key.g.dart',
-                        'LogicalKeyboardKey',
-                      ),
-                      [],
-                    ),
-                  ),
+                  BridgeTypeAnnotation($type),
                 ]),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'expandSynonyms': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Set'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/services/keyboard_key.g.dart',
-                    'LogicalKeyboardKey',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'input',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Set'), [
-                  BridgeTypeAnnotation(
-                    BridgeTypeRef(
-                      BridgeTypeSpec(
-                        'package:flutter/src/services/keyboard_key.g.dart',
-                        'LogicalKeyboardKey',
-                      ),
-                      [],
-                    ),
-                  ),
+                  BridgeTypeAnnotation($type),
                 ]),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -3108,7 +3034,6 @@ class $LogicalKeyboardKey implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -3121,5957 +3046,1104 @@ class $LogicalKeyboardKey implements $Instance {
       'keyLabel': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'debugName': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isAutogenerated': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'synonyms': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Set'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/services/keyboard_key.g.dart',
-                    'LogicalKeyboardKey',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'knownLogicalKeys': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/services/keyboard_key.g.dart',
-                    'LogicalKeyboardKey',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isStatic: true,
       ),
     },
-    setters: {},
     fields: {
       'keyId': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
       ),
-
       'valueMask': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
       'planeMask': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
       'unicodePlane': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
       'unprintablePlane': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
       'flutterPlane': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
       'startOfPlatformPlanes': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
       'androidPlane': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
       'fuchsiaPlane': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
       'iosPlane': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
       'macosPlane': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
       'gtkPlane': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
       'windowsPlane': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
       'webPlane': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
       'glfwPlane': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
-      'space': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'space': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'exclamation': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'quote': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numberSign': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'dollar': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'percent': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'ampersand': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'quote': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numberSign': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'dollar': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'percent': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'ampersand': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'quoteSingle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'parenthesisLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'parenthesisRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'asterisk': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'add': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'comma': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'minus': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'period': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'slash': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit0': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit4': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit5': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit6': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit7': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit8': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit9': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'colon': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'semicolon': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'less': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'equal': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'greater': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'question': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'at': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'asterisk': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'add': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'comma': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'minus': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'period': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'slash': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit0': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit1': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit2': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit3': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit4': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit5': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit6': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit7': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit8': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit9': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'colon': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'semicolon': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'less': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'equal': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'greater': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'question': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'at': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'bracketLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'backslash': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'backslash': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'bracketRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'caret': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'underscore': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'backquote': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyA': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyB': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyC': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyD': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyE': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyF': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyG': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyH': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyI': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyJ': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyK': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyL': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyM': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyN': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyO': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyP': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyQ': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyR': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyS': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyT': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyU': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyV': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyW': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyX': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyY': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyZ': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'braceLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'bar': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'braceRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'tilde': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'caret': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'underscore': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'backquote': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyA': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyB': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyC': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyD': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyE': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyF': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyG': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyH': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyI': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyJ': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyK': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyL': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyM': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyN': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyO': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyP': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyQ': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyR': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyS': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyT': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyU': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyV': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyW': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyX': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyY': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyZ': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'braceLeft': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'bar': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'braceRight': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'tilde': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'unidentified': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'backspace': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'tab': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'enter': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'escape': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'delete': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'accel': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'altGraph': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'capsLock': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'fn': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'fnLock': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'hyper': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numLock': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'scrollLock': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'superKey': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'symbol': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'symbolLock': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'backspace': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'tab': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'enter': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'escape': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'delete': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'accel': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'altGraph': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'capsLock': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'fn': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'fnLock': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'hyper': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numLock': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'scrollLock': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'superKey': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'symbol': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'symbolLock': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'shiftLevel5': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'arrowDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'arrowLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'arrowRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'arrowUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'end': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'home': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'pageDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'pageUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'clear': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'copy': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'crSel': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'cut': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'eraseEof': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'exSel': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'insert': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'paste': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'redo': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'undo': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'accept': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'again': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'attn': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'cancel': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'arrowDown': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'arrowLeft': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'arrowRight': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'arrowUp': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'end': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'home': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'pageDown': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'pageUp': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'clear': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'copy': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'crSel': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'cut': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'eraseEof': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'exSel': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'insert': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'paste': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'redo': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'undo': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'accept': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'again': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'attn': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'cancel': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'contextMenu': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'execute': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'find': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'help': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'pause': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'play': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'props': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'select': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'zoomIn': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'zoomOut': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'execute': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'find': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'help': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'pause': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'play': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'props': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'select': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'zoomIn': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'zoomOut': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'brightnessDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'brightnessUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'camera': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'eject': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'logOff': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'power': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'powerOff': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'camera': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'eject': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'logOff': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'power': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'powerOff': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'printScreen': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'hibernate': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'standby': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'wakeUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'hibernate': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'standby': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'wakeUp': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'allCandidates': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'alphanumeric': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'codeInput': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'compose': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'convert': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'finalMode': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'groupFirst': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'groupLast': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'groupNext': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'codeInput': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'compose': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'convert': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'finalMode': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'groupFirst': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'groupLast': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'groupNext': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'groupPrevious': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'modeChange': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'modeChange': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'nextCandidate': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'nonConvert': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'nonConvert': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'previousCandidate': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'process': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'process': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'singleCandidate': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'hangulMode': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'hanjaMode': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'junjaMode': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'eisu': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'hankaku': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'hiragana': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'hangulMode': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'hanjaMode': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'junjaMode': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'eisu': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'hankaku': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'hiragana': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'hiraganaKatakana': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'kanaMode': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'kanjiMode': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'katakana': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'romaji': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'zenkaku': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'kanaMode': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'kanjiMode': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'katakana': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'romaji': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'zenkaku': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'zenkakuHankaku': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'f1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f4': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f5': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f6': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f7': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f8': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f9': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f10': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f11': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f12': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f13': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f14': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f15': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f16': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f17': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f18': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f19': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f20': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f21': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f22': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f23': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f24': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'soft1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'soft2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'soft3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'soft4': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'soft5': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'soft6': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'soft7': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'soft8': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'close': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'f1': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f2': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f3': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f4': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f5': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f6': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f7': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f8': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f9': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f10': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f11': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f12': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f13': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f14': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f15': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f16': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f17': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f18': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f19': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f20': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f21': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f22': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f23': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f24': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'soft1': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'soft2': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'soft3': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'soft4': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'soft5': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'soft6': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'soft7': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'soft8': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'close': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'mailForward': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'mailReply': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'mailSend': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'mailReply': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'mailSend': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'mediaPlayPause': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'mediaStop': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'mediaStop': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'mediaTrackNext': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'mediaTrackPrevious': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'newKey': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'open': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'print': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'save': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'spellCheck': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'newKey': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'open': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'print': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'save': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'spellCheck': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'audioVolumeDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'audioVolumeUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'audioVolumeMute': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchApplication2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchCalendar': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'launchMail': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'launchMail': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'launchMediaPlayer': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchMusicPlayer': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchApplication1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchScreenSaver': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchSpreadsheet': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchWebBrowser': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchWebCam': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchWordProcessor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchContacts': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchPhone': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchAssistant': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchControlPanel': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'browserBack': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'browserFavorites': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'browserForward': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'browserHome': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'browserRefresh': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'browserSearch': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'browserStop': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'audioBalanceLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'audioBalanceRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'audioBassBoostDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'audioBassBoostUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'audioFaderFront': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'audioFaderRear': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'audioSurroundModeNext': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'avrInput': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'avrPower': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'avrInput': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'avrPower': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'channelDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'channelUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'colorF0Red': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'channelUp': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'colorF0Red': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'colorF1Green': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'colorF2Yellow': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'colorF3Blue': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'colorF4Grey': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'colorF5Brown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'closedCaptionToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'dimmer': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'dimmer': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'displaySwap': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'exit': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'exit': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'favoriteClear0': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'favoriteClear1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'favoriteClear2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'favoriteClear3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'favoriteRecall0': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'favoriteRecall1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'favoriteRecall2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'favoriteRecall3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'favoriteStore0': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'favoriteStore1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'favoriteStore2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'favoriteStore3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'guide': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'guide': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'guideNextDay': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'guidePreviousDay': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'info': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'info': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'instantReplay': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'link': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'link': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'listProgram': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'liveContent': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'lock': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'mediaApps': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'lock': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'mediaApps': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'mediaFastForward': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'mediaLast': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'mediaPause': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'mediaPlay': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'mediaLast': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'mediaPause': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'mediaPlay': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'mediaRecord': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'mediaRewind': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'mediaSkip': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'mediaSkip': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'nextFavoriteChannel': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'nextUserProfile': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'onDemand': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'pInPDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'pInPMove': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'pInPToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'pInPUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'onDemand': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'pInPDown': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'pInPMove': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'pInPToggle': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'pInPUp': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'playSpeedDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'playSpeedReset': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'playSpeedUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'randomToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'rcLowBattery': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'recordSpeedNext': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'rfBypass': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'rfBypass': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'scanChannelsToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'screenModeNext': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'settings': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'settings': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'splitScreenToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'stbInput': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'stbPower': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'subtitle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'teletext': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'tv': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'tvInput': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'tvPower': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'stbInput': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'stbPower': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'subtitle': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'teletext': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'tv': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'tvInput': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'tvPower': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'videoModeNext': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'wink': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'zoomToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'dvr': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'wink': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'zoomToggle': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'dvr': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'mediaAudioTrack': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'mediaSkipBackward': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'mediaSkipForward': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'mediaStepBackward': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'mediaStepForward': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'mediaTopMenu': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'navigateIn': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'navigateIn': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'navigateNext': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'navigateOut': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'navigatePrevious': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'pairing': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'mediaClose': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'pairing': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'mediaClose': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'audioBassBoostToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'audioTrebleDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'audioTrebleUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'microphoneToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'microphoneVolumeDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'microphoneVolumeUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'microphoneVolumeMute': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'speechCorrectionList': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'speechInputToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'appSwitch': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'call': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'appSwitch': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'call': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'cameraFocus': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'endCall': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'goBack': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'goHome': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'endCall': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'goBack': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'goHome': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'headsetHook': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'lastNumberRedial': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'notification': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'mannerMode': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'voiceDial': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'tv3DMode': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'mannerMode': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'voiceDial': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'tv3DMode': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'tvAntennaCable': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvAudioDescription': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvAudioDescriptionMixDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvAudioDescriptionMixUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvContentsMenu': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvDataService': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvInputComponent1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvInputComponent2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvInputComposite1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvInputComposite2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvInputHDMI1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvInputHDMI2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvInputHDMI3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvInputHDMI4': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvInputVGA1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvMediaContext': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'tvNetwork': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'tvNetwork': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'tvNumberEntry': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvRadioService': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvSatellite': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvSatelliteBS': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvSatelliteCS': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvSatelliteToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvTerrestrialAnalog': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'tvTerrestrialDigital': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'tvTimer': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'key11': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'key12': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'suspend': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'resume': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'sleep': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'abort': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'lang1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'lang2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'lang3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'lang4': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'lang5': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'tvTimer': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'key11': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'key12': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'suspend': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'resume': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'sleep': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'abort': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'lang1': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'lang2': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'lang3': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'lang4': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'lang5': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'intlBackslash': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'intlRo': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'intlYen': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'intlRo': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'intlYen': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'controlLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'controlRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'shiftLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'shiftRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'altLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'altRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'metaLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'metaRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'control': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'shift': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'alt': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'meta': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'shiftLeft': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'shiftRight': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'altLeft': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'altRight': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'metaLeft': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'metaRight': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'control': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'shift': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'alt': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'meta': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'numpadEnter': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadParenLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadParenRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadMultiply': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'numpadAdd': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'numpadAdd': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'numpadComma': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadSubtract': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadDecimal': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadDivide': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'numpad0': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad4': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad5': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad6': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad7': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad8': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad9': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'numpad0': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad1': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad2': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad3': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad4': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad5': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad6': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad7': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad8': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad9': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'numpadEqual': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton4': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton5': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton6': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton7': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton8': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton9': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton10': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton11': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton12': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton13': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton14': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton15': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton16': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonA': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonB': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonC': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonLeft1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonLeft2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonMode': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonRight1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonRight2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonSelect': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonStart': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonThumbLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonThumbRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonX': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonY': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonZ': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'LogicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [LogicalKeyboardKey.new] constructor
@@ -14576,29 +9648,24 @@ class $PhysicalKeyboardKey implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/services/keyboard_key.g.dart',
           'KeyboardKey',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/services/keyboard_key.g.dart',
             'KeyboardKey',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -14606,53 +9673,37 @@ class $PhysicalKeyboardKey implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'usbHidUsage',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'findKeyByCode': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/services/keyboard_key.g.dart',
-                'PhysicalKeyboardKey',
-              ),
-              [],
-            ),
-            nullable: true,
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type, nullable: true),
           params: [
             BridgeParameter(
               'usageCode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -14662,7 +9713,6 @@ class $PhysicalKeyboardKey implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -14675,3544 +9725,616 @@ class $PhysicalKeyboardKey implements $Instance {
       'debugName': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'knownPhysicalKeys': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/services/keyboard_key.g.dart',
-                    'PhysicalKeyboardKey',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isStatic: true,
       ),
     },
-    setters: {},
     fields: {
       'usbHidUsage': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
       ),
-
-      'hyper': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'superKey': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'fn': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'fnLock': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'suspend': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'resume': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'turbo': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'hyper': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'superKey': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'fn': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'fnLock': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'suspend': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'resume': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'turbo': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'privacyScreenToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'microphoneMuteToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'sleep': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'wakeUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'sleep': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'wakeUp': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'displayToggleIntExt': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton4': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton5': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton6': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton7': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton8': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton9': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton10': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton11': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton12': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton13': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton14': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton15': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButton16': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonA': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonB': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonC': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonLeft1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonLeft2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonMode': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonRight1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonRight2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonSelect': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonStart': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonThumbLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonThumbRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonX': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonY': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'gameButtonZ': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'usbReserved': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'usbErrorRollOver': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'usbPostFail': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'usbErrorUndefined': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'keyA': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyB': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyC': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyD': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyE': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyF': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyG': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyH': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyI': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyJ': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyK': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyL': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyM': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyN': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyO': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyP': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyQ': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyR': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyS': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyT': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyU': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyV': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyW': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyX': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyY': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'keyZ': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit4': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit5': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit6': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit7': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit8': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit9': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'digit0': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'enter': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'escape': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'backspace': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'tab': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'space': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'minus': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'equal': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'keyA': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyB': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyC': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyD': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyE': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyF': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyG': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyH': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyI': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyJ': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyK': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyL': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyM': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyN': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyO': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyP': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyQ': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyR': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyS': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyT': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyU': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyV': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyW': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyX': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyY': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'keyZ': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit1': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit2': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit3': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit4': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit5': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit6': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit7': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit8': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit9': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'digit0': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'enter': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'escape': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'backspace': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'tab': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'space': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'minus': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'equal': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'bracketLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'bracketRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'backslash': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'semicolon': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'quote': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'backquote': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'comma': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'period': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'slash': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'capsLock': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f4': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f5': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f6': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f7': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f8': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f9': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f10': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f11': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f12': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'backslash': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'semicolon': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'quote': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'backquote': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'comma': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'period': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'slash': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'capsLock': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f1': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f2': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f3': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f4': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f5': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f6': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f7': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f8': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f9': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f10': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f11': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f12': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'printScreen': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'scrollLock': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'pause': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'insert': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'home': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'pageUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'delete': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'end': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'pageDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'arrowRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'arrowLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'arrowDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'arrowUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numLock': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'scrollLock': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'pause': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'insert': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'home': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'pageUp': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'delete': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'end': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'pageDown': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'arrowRight': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'arrowLeft': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'arrowDown': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'arrowUp': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numLock': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'numpadDivide': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadMultiply': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadSubtract': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'numpadAdd': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'numpadAdd': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'numpadEnter': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'numpad1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad4': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad5': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad6': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad7': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad8': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad9': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'numpad0': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'numpad1': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad2': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad3': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad4': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad5': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad6': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad7': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad8': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad9': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'numpad0': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'numpadDecimal': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'intlBackslash': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'contextMenu': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'power': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'power': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'numpadEqual': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'f13': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f14': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f15': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f16': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f17': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f18': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f19': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f20': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f21': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f22': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f23': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'f24': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'open': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'help': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'select': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'again': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'undo': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'cut': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'copy': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'paste': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'find': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'f13': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f14': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f15': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f16': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f17': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f18': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f19': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f20': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f21': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f22': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f23': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'f24': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'open': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'help': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'select': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'again': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'undo': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'cut': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'copy': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'paste': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'find': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'audioVolumeMute': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'audioVolumeUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'audioVolumeDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadComma': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'intlRo': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'kanaMode': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'intlYen': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'convert': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'nonConvert': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'lang1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'lang2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'lang3': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'lang4': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'lang5': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'abort': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'props': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'intlRo': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'kanaMode': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'intlYen': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'convert': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'nonConvert': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'lang1': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'lang2': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'lang3': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'lang4': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'lang5': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'abort': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'props': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'numpadParenLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadParenRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadBackspace': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadMemoryStore': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadMemoryRecall': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadMemoryClear': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadMemoryAdd': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadMemorySubtract': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadSignChange': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadClear': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'numpadClearEntry': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'controlLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'shiftLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'altLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'metaLeft': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'shiftLeft': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'altLeft': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'metaLeft': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'controlRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'shiftRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'altRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'metaRight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'info': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'shiftRight': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'altRight': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'metaRight': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'info': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'closedCaptionToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'brightnessUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'brightnessDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'brightnessToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'brightnessMinimum': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'brightnessMaximum': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'brightnessAuto': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'kbdIllumUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'kbdIllumUp': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'kbdIllumDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'mediaLast': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'mediaLast': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'launchPhone': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'programGuide': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'exit': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'channelUp': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'exit': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'channelUp': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'channelDown': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'mediaPlay': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'mediaPause': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'mediaPlay': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'mediaPause': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'mediaRecord': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'mediaFastForward': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'mediaRewind': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'mediaTrackNext': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'mediaTrackPrevious': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'mediaStop': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'eject': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'mediaStop': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'eject': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'mediaPlayPause': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'speechInputToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'bassBoost': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'bassBoost': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'mediaSelect': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchWordProcessor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchSpreadsheet': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'launchMail': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'launchMail': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'launchContacts': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchCalendar': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'launchApp2': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'launchApp1': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'launchApp2': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'launchApp1': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'launchInternetBrowser': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'logOff': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'lockScreen': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'logOff': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'lockScreen': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'launchControlPanel': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'selectTask': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'selectTask': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'launchDocuments': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'spellCheck': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'spellCheck': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'launchKeyboardLayout': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchScreenSaver': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchAudioBrowser': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'launchAssistant': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'newKey': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'close': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'save': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'print': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'newKey': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'close': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'save': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'print': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'browserSearch': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'browserHome': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'browserBack': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'browserForward': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'browserStop': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'browserRefresh': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'browserFavorites': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'zoomIn': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'zoomOut': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'zoomToggle': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'redo': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
-      'mailReply': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'zoomIn': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'zoomOut': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'zoomToggle': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'redo': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'mailReply': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'mailForward': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'mailSend': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'mailSend': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'keyboardLayoutSelect': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
       'showAllWindows': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/services/keyboard_key.g.dart',
-              'PhysicalKeyboardKey',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [PhysicalKeyboardKey.new] constructor

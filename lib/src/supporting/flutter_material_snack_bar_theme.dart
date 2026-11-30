@@ -70,32 +70,18 @@ class $SnackBarBehavior implements $Instance {
   /// Compile-time class declaration of [$SnackBarBehavior]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['fixed', 'floating'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/material/snack_bar_theme.dart',
-                  'SnackBarBehavior',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'fixed': $SnackBarBehavior.wrap(SnackBarBehavior.fixed),
     'floating': $SnackBarBehavior.wrap(SnackBarBehavior.floating),
@@ -167,25 +153,18 @@ class $SnackBarThemeData implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

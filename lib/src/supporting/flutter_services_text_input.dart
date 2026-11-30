@@ -94,32 +94,18 @@ class $SmartDashesType implements $Instance {
   /// Compile-time class declaration of [$SmartDashesType]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['disabled', 'enabled'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/services/text_input.dart',
-                  'SmartDashesType',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'disabled': $SmartDashesType.wrap(SmartDashesType.disabled),
     'enabled': $SmartDashesType.wrap(SmartDashesType.enabled),
@@ -202,32 +188,18 @@ class $SmartQuotesType implements $Instance {
   /// Compile-time class declaration of [$SmartQuotesType]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['disabled', 'enabled'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/services/text_input.dart',
-                  'SmartQuotesType',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'disabled': $SmartQuotesType.wrap(SmartQuotesType.disabled),
     'enabled': $SmartQuotesType.wrap(SmartQuotesType.enabled),
@@ -310,32 +282,18 @@ class $TextCapitalization implements $Instance {
   /// Compile-time class declaration of [$TextCapitalization]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['words', 'sentences', 'characters', 'none'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/services/text_input.dart',
-                  'TextCapitalization',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'words': $TextCapitalization.wrap(TextCapitalization.words),
     'sentences': $TextCapitalization.wrap(TextCapitalization.sentences),
@@ -409,13 +367,8 @@ class $TextEditingValue implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -477,7 +430,6 @@ class $TextInputAction implements $Instance {
   /// Compile-time class declaration of [$TextInputAction]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: [
       'none',
       'unspecified',
@@ -493,30 +445,17 @@ class $TextInputAction implements $Instance {
       'emergencyCall',
       'newline',
     ],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/services/text_input.dart',
-                  'TextInputAction',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'none': $TextInputAction.wrap(TextInputAction.none),
     'unspecified': $TextInputAction.wrap(TextInputAction.unspecified),
@@ -586,8 +525,8 @@ class $TextInputClient implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, isAbstract: true),
     constructors: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
   static void configureForRuntime(Runtime runtime) {}
   static void configureForCompile(BridgeDeclarationRegistry registry) =>
@@ -640,13 +579,8 @@ class $TextInputType implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -684,8 +618,8 @@ class $TextSelectionDelegate implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, isAbstract: true),
     constructors: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
   static void configureForRuntime(Runtime runtime) {}
   static void configureForCompile(BridgeDeclarationRegistry registry) =>

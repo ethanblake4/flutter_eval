@@ -57,13 +57,8 @@ class $HitTestTarget implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, isAbstract: true),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -114,7 +109,6 @@ class $HitTestEntry<T extends HitTestTarget> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       generics: {
         'T': BridgeGenericParam(
           $extends: BridgeTypeRef(
@@ -122,19 +116,13 @@ class $HitTestEntry<T extends HitTestTarget> implements $Instance {
               'package:flutter/src/gestures/hit_test.dart',
               'HitTestTarget',
             ),
-            [],
           ),
         ),
       },
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

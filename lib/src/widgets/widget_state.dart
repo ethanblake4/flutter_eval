@@ -90,7 +90,6 @@ class $WidgetState implements $Instance {
   /// Compile-time class declaration of [$WidgetState]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: [
       'hovered',
       'focused',
@@ -101,28 +100,18 @@ class $WidgetState implements $Instance {
       'disabled',
       'error',
     ],
-
     methods: {
       'isSatisfiedBy': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'states',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Set'), [
-                  BridgeTypeAnnotation(
-                    BridgeTypeRef(
-                      BridgeTypeSpec(
-                        'package:flutter/src/widgets/widget_state.dart',
-                        'WidgetState',
-                      ),
-                      [],
-                    ),
-                  ),
+                  BridgeTypeAnnotation($type),
                 ]),
               ),
               false,
@@ -131,26 +120,15 @@ class $WidgetState implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/widgets/widget_state.dart',
-                  'WidgetState',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
-
       'any': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -158,14 +136,12 @@ class $WidgetState implements $Instance {
               'package:flutter/src/widgets/widget_state.dart',
               'WidgetStatesConstraint',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'hovered': $WidgetState.wrap(WidgetState.hovered),
     'focused': $WidgetState.wrap(WidgetState.focused),
@@ -299,23 +275,15 @@ class $WidgetStateProperty<T> implements $Instance {
     BridgeClassType(
       $type,
       isAbstract: true,
-
       generics: {'T': BridgeGenericParam()},
     ),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
-
       'fromMap': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'map',
@@ -327,7 +295,6 @@ class $WidgetStateProperty<T> implements $Instance {
                         'package:flutter/src/widgets/widget_state.dart',
                         'WidgetStatesConstraint',
                       ),
-                      [],
                     ),
                   ),
                   BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
@@ -340,20 +307,17 @@ class $WidgetStateProperty<T> implements $Instance {
         isFactory: true,
       ),
     },
-
     methods: {
       'resolveAs': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {'T': BridgeGenericParam()},
           returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
-          namedParams: [],
+          generics: {'T': BridgeGenericParam()},
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
               false,
             ),
-
             BridgeParameter(
               'states',
               BridgeTypeAnnotation(
@@ -364,7 +328,6 @@ class $WidgetStateProperty<T> implements $Instance {
                         'package:flutter/src/widgets/widget_state.dart',
                         'WidgetState',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -373,13 +336,10 @@ class $WidgetStateProperty<T> implements $Instance {
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'resolveWith': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {'T': BridgeGenericParam()},
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(
               BridgeTypeSpec(
@@ -389,7 +349,7 @@ class $WidgetStateProperty<T> implements $Instance {
               [BridgeTypeAnnotation(BridgeTypeRef.ref('T'))],
             ),
           ),
-          namedParams: [],
+          generics: {'T': BridgeGenericParam()},
           params: [
             BridgeParameter(
               'callback',
@@ -408,7 +368,6 @@ class $WidgetStateProperty<T> implements $Instance {
                                   'package:flutter/src/widgets/widget_state.dart',
                                   'WidgetState',
                                 ),
-                                [],
                               ),
                             ),
                           ]),
@@ -416,7 +375,6 @@ class $WidgetStateProperty<T> implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -424,13 +382,10 @@ class $WidgetStateProperty<T> implements $Instance {
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'all': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {'T': BridgeGenericParam()},
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(
               BridgeTypeSpec(
@@ -440,7 +395,7 @@ class $WidgetStateProperty<T> implements $Instance {
               [BridgeTypeAnnotation(BridgeTypeRef.ref('T'))],
             ),
           ),
-          namedParams: [],
+          generics: {'T': BridgeGenericParam()},
           params: [
             BridgeParameter(
               'value',
@@ -449,13 +404,10 @@ class $WidgetStateProperty<T> implements $Instance {
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {'T': BridgeGenericParam()},
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(
               BridgeTypeSpec(
@@ -466,7 +418,7 @@ class $WidgetStateProperty<T> implements $Instance {
             ),
             nullable: true,
           ),
-          namedParams: [],
+          generics: {'T': BridgeGenericParam()},
           params: [
             BridgeParameter(
               'a',
@@ -482,7 +434,6 @@ class $WidgetStateProperty<T> implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'b',
               BridgeTypeAnnotation(
@@ -497,15 +448,13 @@ class $WidgetStateProperty<T> implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'lerpFunction',
               BridgeTypeAnnotation(
@@ -517,35 +466,29 @@ class $WidgetStateProperty<T> implements $Instance {
                     ),
                     params: [
                       BridgeParameter(
-                        'null',
+                        '',
                         BridgeTypeAnnotation(
                           BridgeTypeRef.ref('T'),
                           nullable: true,
                         ),
                         false,
                       ),
-
                       BridgeParameter(
-                        'null',
+                        '',
                         BridgeTypeAnnotation(
                           BridgeTypeRef.ref('T'),
                           nullable: true,
                         ),
                         false,
                       ),
-
                       BridgeParameter(
-                        'null',
+                        '',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'double'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -553,14 +496,11 @@ class $WidgetStateProperty<T> implements $Instance {
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'resolve': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
-          namedParams: [],
           params: [
             BridgeParameter(
               'states',
@@ -572,7 +512,6 @@ class $WidgetStateProperty<T> implements $Instance {
                         'package:flutter/src/widgets/widget_state.dart',
                         'WidgetState',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -581,15 +520,11 @@ class $WidgetStateProperty<T> implements $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
     },
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [WidgetStateProperty.fromMap] constructor
@@ -631,8 +566,8 @@ class $WidgetStateProperty<T> implements $Instance {
             ]);
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "T Function(Set<WidgetState>);export=false" +
-              ";types=$_callbackType0",
+          "T Function(Set<WidgetState>);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Set<WidgetState> states) {
             return TypedInterop.exportExternal(
                   _callable.call(
@@ -689,8 +624,8 @@ class $WidgetStateProperty<T> implements $Instance {
         );
         return runtime.cachedCallback(
           _arg3! as EvalCallable,
-          "T? Function(T?, T?, double);export=false" +
-              ";types=$_callbackType0,$_callbackType1,$_callbackType2",
+          "T? Function(T?, T?, double);export=false"
+          ";types=$_callbackType0,$_callbackType1,$_callbackType2",
           (_callable) => (dynamic arg0, dynamic arg1, double arg2) {
             return TypedInterop.exportExternal(
                   _callable.call(
@@ -798,7 +733,6 @@ class $WidgetStatesController implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -814,7 +748,6 @@ class $WidgetStatesController implements $Instance {
                       'package:flutter/src/widgets/widget_state.dart',
                       'WidgetState',
                     ),
-                    [],
                   ),
                 ),
               ]),
@@ -826,14 +759,12 @@ class $WidgetStatesController implements $Instance {
             'package:flutter/src/foundation/change_notifier.dart',
             'ChangeNotifier',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/change_notifier.dart',
             'Listenable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -849,7 +780,6 @@ class $WidgetStatesController implements $Instance {
                       'package:flutter/src/widgets/widget_state.dart',
                       'WidgetState',
                     ),
-                    [],
                   ),
                 ),
               ]),
@@ -862,7 +792,6 @@ class $WidgetStatesController implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
@@ -874,7 +803,6 @@ class $WidgetStatesController implements $Instance {
                         'package:flutter/src/widgets/widget_state.dart',
                         'WidgetState',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -884,15 +812,12 @@ class $WidgetStatesController implements $Instance {
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'addListener': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'listener',
@@ -902,8 +827,6 @@ class $WidgetStatesController implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -912,11 +835,9 @@ class $WidgetStatesController implements $Instance {
           ],
         ),
       ),
-
       'removeListener': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'listener',
@@ -926,8 +847,6 @@ class $WidgetStatesController implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -936,19 +855,14 @@ class $WidgetStatesController implements $Instance {
           ],
         ),
       ),
-
       'dispose': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'update': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'state',
@@ -958,16 +872,14 @@ class $WidgetStatesController implements $Instance {
                     'package:flutter/src/widgets/widget_state.dart',
                     'WidgetState',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'add',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
@@ -986,15 +898,11 @@ class $WidgetStatesController implements $Instance {
                     'package:flutter/src/widgets/widget_state.dart',
                     'WidgetState',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
     },
@@ -1002,7 +910,6 @@ class $WidgetStatesController implements $Instance {
       'value': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'newValue',
@@ -1014,7 +921,6 @@ class $WidgetStatesController implements $Instance {
                         'package:flutter/src/widgets/widget_state.dart',
                         'WidgetState',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -1025,9 +931,8 @@ class $WidgetStatesController implements $Instance {
         ),
       ),
     },
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [WidgetStatesController.new] constructor

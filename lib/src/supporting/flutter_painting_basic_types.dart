@@ -70,32 +70,18 @@ class $RenderComparison implements $Instance {
   /// Compile-time class declaration of [$RenderComparison]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['identical', 'metadata', 'paint', 'layout'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/painting/basic_types.dart',
-                  'RenderComparison',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'identical': $RenderComparison.wrap(RenderComparison.identical),
     'metadata': $RenderComparison.wrap(RenderComparison.metadata),

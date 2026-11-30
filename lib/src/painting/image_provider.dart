@@ -90,24 +90,17 @@ class $ImageProvider<T extends Object> implements $Instance {
     BridgeClassType(
       $type,
       isAbstract: true,
-
       generics: {
         'T': BridgeGenericParam(
-          $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+          $extends: BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
         ),
       },
     ),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       'resolve': BridgeMethodDef(
         BridgeFunctionDef(
@@ -117,10 +110,8 @@ class $ImageProvider<T extends Object> implements $Instance {
                 'package:flutter/src/painting/image_stream.dart',
                 'ImageStream',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'configuration',
@@ -130,7 +121,6 @@ class $ImageProvider<T extends Object> implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -138,7 +128,6 @@ class $ImageProvider<T extends Object> implements $Instance {
           ],
         ),
       ),
-
       'obtainCacheStatus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -149,7 +138,6 @@ class $ImageProvider<T extends Object> implements $Instance {
                     'package:flutter/src/painting/image_cache.dart',
                     'ImageCacheStatus',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -164,12 +152,10 @@ class $ImageProvider<T extends Object> implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'handleError',
               BridgeTypeAnnotation(
@@ -182,27 +168,21 @@ class $ImageProvider<T extends Object> implements $Instance {
                       BridgeParameter(
                         'exception',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'stackTrace',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'StackTrace'),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
@@ -210,16 +190,14 @@ class $ImageProvider<T extends Object> implements $Instance {
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'evict': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
             ]),
           ),
@@ -232,13 +210,11 @@ class $ImageProvider<T extends Object> implements $Instance {
                     'package:flutter/src/painting/image_cache.dart',
                     'ImageCache',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'configuration',
               BridgeTypeAnnotation(
@@ -247,17 +223,14 @@ class $ImageProvider<T extends Object> implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "ImageConfiguration.empty",
             ),
           ],
-          params: [],
         ),
       ),
-
       'obtainKey': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -265,7 +238,6 @@ class $ImageProvider<T extends Object> implements $Instance {
               BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'configuration',
@@ -275,22 +247,17 @@ class $ImageProvider<T extends Object> implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
     },
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -368,8 +335,8 @@ class $ImageProvider<T extends Object> implements $Instance {
               );
               return runtime.cachedCallback(
                 (s is $Value ? s : null)! as EvalCallable,
-                "void Function(Object, StackTrace?);export=false" +
-                    ";types=$_callbackType0,$_callbackType1",
+                "void Function(Object, StackTrace?);export=false"
+                ";types=$_callbackType0,$_callbackType1",
                 (_callable) => (Object exception, StackTrace? stackTrace) {
                   _callable.call(
                     runtime,
@@ -491,57 +458,53 @@ class $NetworkImage implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/painting/image_provider.dart',
             'ImageProvider',
           ),
-          [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/painting/image_provider.dart',
-                  'NetworkImage',
-                ),
-                [],
-              ),
-            ),
-          ],
+          [BridgeTypeAnnotation($type)],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
+          params: [
+            BridgeParameter(
+              'url',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'scale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
             ),
-
             BridgeParameter(
               'headers',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'webHtmlElementStrategy',
               BridgeTypeAnnotation(
@@ -550,26 +513,15 @@ class $NetworkImage implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'WebHtmlElementStrategy',
                   ),
-                  [],
                 ),
               ),
               true,
-            ),
-          ],
-          params: [
-            BridgeParameter(
-              'url',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-              ),
-              false,
             ),
           ],
         ),
         isFactory: true,
       ),
     },
-
     methods: {
       'resolve': BridgeMethodDef(
         BridgeFunctionDef(
@@ -579,10 +531,8 @@ class $NetworkImage implements $Instance {
                 'package:flutter/src/painting/image_stream.dart',
                 'ImageStream',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'configuration',
@@ -592,7 +542,6 @@ class $NetworkImage implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -600,7 +549,6 @@ class $NetworkImage implements $Instance {
           ],
         ),
       ),
-
       'obtainCacheStatus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -611,7 +559,6 @@ class $NetworkImage implements $Instance {
                     'package:flutter/src/painting/image_cache.dart',
                     'ImageCacheStatus',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -626,12 +573,10 @@ class $NetworkImage implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'handleError',
               BridgeTypeAnnotation(
@@ -644,27 +589,21 @@ class $NetworkImage implements $Instance {
                       BridgeParameter(
                         'exception',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'stackTrace',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'StackTrace'),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
@@ -672,16 +611,14 @@ class $NetworkImage implements $Instance {
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'evict': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
             ]),
           ),
@@ -694,13 +631,11 @@ class $NetworkImage implements $Instance {
                     'package:flutter/src/painting/image_cache.dart',
                     'ImageCache',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'configuration',
               BridgeTypeAnnotation(
@@ -709,33 +644,21 @@ class $NetworkImage implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "ImageConfiguration.empty",
             ),
           ],
-          params: [],
         ),
       ),
-
       'obtainKey': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/image_provider.dart',
-                    'NetworkImage',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'configuration',
@@ -745,14 +668,12 @@ class $NetworkImage implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
     },
@@ -760,47 +681,35 @@ class $NetworkImage implements $Instance {
       'url': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'scale': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'headers': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
             ]),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'webHtmlElementStrategy': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -809,20 +718,14 @@ class $NetworkImage implements $Instance {
                 'package:flutter/src/painting/image_provider.dart',
                 'WebHtmlElementStrategy',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [NetworkImage.new] constructor
@@ -929,8 +832,8 @@ class $NetworkImage implements $Instance {
               );
               return runtime.cachedCallback(
                 (s is $Value ? s : null)! as EvalCallable,
-                "void Function(Object, StackTrace?);export=false" +
-                    ";types=$_callbackType0,$_callbackType1",
+                "void Function(Object, StackTrace?);export=false"
+                ";types=$_callbackType0,$_callbackType1",
                 (_callable) => (Object exception, StackTrace? stackTrace) {
                   _callable.call(
                     runtime,
@@ -1052,24 +955,13 @@ class $MemoryImage implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/painting/image_provider.dart',
             'ImageProvider',
           ),
-          [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/painting/image_provider.dart',
-                  'MemoryImage',
-                ),
-                [],
-              ),
-            ),
-          ],
+          [BridgeTypeAnnotation($type)],
         ),
       ],
     ),
@@ -1077,33 +969,28 @@ class $MemoryImage implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
+          params: [
+            BridgeParameter(
+              'bytes',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'scale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
           ],
-          params: [
-            BridgeParameter(
-              'bytes',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:typed_data', 'Uint8List'),
-                  [],
-                ),
-              ),
-              false,
-            ),
-          ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'resolve': BridgeMethodDef(
         BridgeFunctionDef(
@@ -1113,10 +1000,8 @@ class $MemoryImage implements $Instance {
                 'package:flutter/src/painting/image_stream.dart',
                 'ImageStream',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'configuration',
@@ -1126,7 +1011,6 @@ class $MemoryImage implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1134,7 +1018,6 @@ class $MemoryImage implements $Instance {
           ],
         ),
       ),
-
       'obtainCacheStatus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1145,7 +1028,6 @@ class $MemoryImage implements $Instance {
                     'package:flutter/src/painting/image_cache.dart',
                     'ImageCacheStatus',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -1160,12 +1042,10 @@ class $MemoryImage implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'handleError',
               BridgeTypeAnnotation(
@@ -1178,27 +1058,21 @@ class $MemoryImage implements $Instance {
                       BridgeParameter(
                         'exception',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'stackTrace',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'StackTrace'),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
@@ -1206,16 +1080,14 @@ class $MemoryImage implements $Instance {
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'evict': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
             ]),
           ),
@@ -1228,13 +1100,11 @@ class $MemoryImage implements $Instance {
                     'package:flutter/src/painting/image_cache.dart',
                     'ImageCache',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'configuration',
               BridgeTypeAnnotation(
@@ -1243,33 +1113,21 @@ class $MemoryImage implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "ImageConfiguration.empty",
             ),
           ],
-          params: [],
         ),
       ),
-
       'obtainKey': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/image_provider.dart',
-                    'MemoryImage',
-                  ),
-                  [],
-                ),
-              ),
+              BridgeTypeAnnotation($type),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'configuration',
@@ -1279,7 +1137,6 @@ class $MemoryImage implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1288,25 +1145,20 @@ class $MemoryImage implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'bytes': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'Uint8List'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
         ),
-        isStatic: false,
       ),
-
       'scale': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [MemoryImage.new] constructor
@@ -1395,8 +1247,8 @@ class $MemoryImage implements $Instance {
               );
               return runtime.cachedCallback(
                 (s is $Value ? s : null)! as EvalCallable,
-                "void Function(Object, StackTrace?);export=false" +
-                    ";types=$_callbackType0,$_callbackType1",
+                "void Function(Object, StackTrace?);export=false"
+                ";types=$_callbackType0,$_callbackType1",
                 (_callable) => (Object exception, StackTrace? stackTrace) {
                   _callable.call(
                     runtime,
@@ -1524,7 +1376,6 @@ class $ResizeImage implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -1538,7 +1389,6 @@ class $ResizeImage implements $Instance {
                   'package:flutter/src/painting/image_provider.dart',
                   'ResizeImageKey',
                 ),
-                [],
               ),
             ),
           ],
@@ -1549,49 +1399,6 @@ class $ResizeImage implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [
-            BridgeParameter(
-              'width',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'height',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'policy',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/image_provider.dart',
-                    'ResizeImagePolicy',
-                  ),
-                  [],
-                ),
-              ),
-              true,
-              defaultValueSource: "ResizeImagePolicy.exact",
-            ),
-
-            BridgeParameter(
-              'allowUpscaling',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
-              ),
-              true,
-              defaultValueSource: "false",
-            ),
-          ],
           params: [
             BridgeParameter(
               'imageProvider',
@@ -1603,7 +1410,7 @@ class $ResizeImage implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                     ),
                   ],
                 ),
@@ -1611,11 +1418,48 @@ class $ResizeImage implements $Instance {
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'width',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'height',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'policy',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/painting/image_provider.dart',
+                    'ResizeImagePolicy',
+                  ),
+                ),
+              ),
+              true,
+              defaultValueSource: "ResizeImagePolicy.exact",
+            ),
+            BridgeParameter(
+              'allowUpscaling',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
+              ),
+              true,
+              defaultValueSource: "false",
+            ),
+          ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'resolve': BridgeMethodDef(
         BridgeFunctionDef(
@@ -1625,10 +1469,8 @@ class $ResizeImage implements $Instance {
                 'package:flutter/src/painting/image_stream.dart',
                 'ImageStream',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'configuration',
@@ -1638,7 +1480,6 @@ class $ResizeImage implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1646,7 +1487,6 @@ class $ResizeImage implements $Instance {
           ],
         ),
       ),
-
       'obtainCacheStatus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1657,7 +1497,6 @@ class $ResizeImage implements $Instance {
                     'package:flutter/src/painting/image_cache.dart',
                     'ImageCacheStatus',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -1672,12 +1511,10 @@ class $ResizeImage implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'handleError',
               BridgeTypeAnnotation(
@@ -1690,27 +1527,21 @@ class $ResizeImage implements $Instance {
                       BridgeParameter(
                         'exception',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'stackTrace',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'StackTrace'),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
@@ -1718,16 +1549,14 @@ class $ResizeImage implements $Instance {
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'evict': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
             ]),
           ),
@@ -1740,13 +1569,11 @@ class $ResizeImage implements $Instance {
                     'package:flutter/src/painting/image_cache.dart',
                     'ImageCache',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'configuration',
               BridgeTypeAnnotation(
@@ -1755,17 +1582,14 @@ class $ResizeImage implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "ImageConfiguration.empty",
             ),
           ],
-          params: [],
         ),
       ),
-
       'obtainKey': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1776,12 +1600,10 @@ class $ResizeImage implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ResizeImageKey',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'configuration',
@@ -1791,7 +1613,6 @@ class $ResizeImage implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'ImageConfiguration',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1799,7 +1620,6 @@ class $ResizeImage implements $Instance {
           ],
         ),
       ),
-
       'resizeIfNeeded': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1810,31 +1630,28 @@ class $ResizeImage implements $Instance {
               ),
               [
                 BridgeTypeAnnotation(
-                  BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                  BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 ),
               ],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'cacheWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'cacheHeight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'provider',
               BridgeTypeAnnotation(
@@ -1845,7 +1662,7 @@ class $ResizeImage implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                     ),
                   ],
                 ),
@@ -1854,12 +1671,9 @@ class $ResizeImage implements $Instance {
             ),
           ],
         ),
-
         isStatic: true,
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'imageProvider': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -1870,30 +1684,24 @@ class $ResizeImage implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               ),
             ],
           ),
         ),
-        isStatic: false,
       ),
-
       'width': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'height': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'policy': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1901,21 +1709,17 @@ class $ResizeImage implements $Instance {
               'package:flutter/src/painting/image_provider.dart',
               'ResizeImagePolicy',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'allowUpscaling': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ResizeImage.new] constructor
@@ -2039,8 +1843,8 @@ class $ResizeImage implements $Instance {
               );
               return runtime.cachedCallback(
                 (s is $Value ? s : null)! as EvalCallable,
-                "void Function(Object, StackTrace?);export=false" +
-                    ";types=$_callbackType0,$_callbackType1",
+                "void Function(Object, StackTrace?);export=false"
+                ";types=$_callbackType0,$_callbackType1",
                 (_callable) => (Object exception, StackTrace? stackTrace) {
                   _callable.call(
                     runtime,

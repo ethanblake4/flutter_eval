@@ -100,7 +100,6 @@ import 'package:dart_eval/src/eval/runtime/runtime.dart';
 import 'package:dart_eval/src/eval/runtime/typed/typed_interop.dart';
 import './framework_wrappers.dart';
 import '../supporting/flutter_widgets_basic.dart';
-import 'dart:ui';
 import '../painting/border_radius.dart';
 import '../sky_engine/ui/painting.dart';
 import '../supporting/flutter_rendering_object.dart';
@@ -147,50 +146,42 @@ class $Align implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'SingleChildRenderObjectWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'SingleChildRenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'RenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -207,13 +198,11 @@ class $Align implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'alignment',
               BridgeTypeAnnotation(
@@ -222,31 +211,27 @@ class $Align implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentGeometry',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Alignment.center",
             ),
-
             BridgeParameter(
               'widthFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'heightFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -255,19 +240,15 @@ class $Align implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
@@ -277,10 +258,8 @@ class $Align implements $Instance {
                 'package:flutter/src/rendering/shifted_box.dart',
                 'RenderPositionedBox',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -290,7 +269,6 @@ class $Align implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -298,11 +276,9 @@ class $Align implements $Instance {
           ],
         ),
       ),
-
       'updateRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -312,12 +288,10 @@ class $Align implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'renderObject',
               BridgeTypeAnnotation(
@@ -326,7 +300,6 @@ class $Align implements $Instance {
                     'package:flutter/src/rendering/shifted_box.dart',
                     'RenderPositionedBox',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -334,11 +307,9 @@ class $Align implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -348,7 +319,6 @@ class $Align implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -357,8 +327,6 @@ class $Align implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'alignment': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -367,30 +335,24 @@ class $Align implements $Instance {
               'package:flutter/src/painting/alignment.dart',
               'AlignmentGeometry',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'widthFactor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'heightFactor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Align.new] constructor
@@ -530,50 +492,42 @@ class $AspectRatio implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'SingleChildRenderObjectWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'SingleChildRenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'RenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -590,21 +544,18 @@ class $AspectRatio implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'aspectRatio',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -613,19 +564,15 @@ class $AspectRatio implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
@@ -635,10 +582,8 @@ class $AspectRatio implements $Instance {
                 'package:flutter/src/rendering/proxy_box.dart',
                 'RenderAspectRatio',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -648,7 +593,6 @@ class $AspectRatio implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -656,11 +600,9 @@ class $AspectRatio implements $Instance {
           ],
         ),
       ),
-
       'updateRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -670,12 +612,10 @@ class $AspectRatio implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'renderObject',
               BridgeTypeAnnotation(
@@ -684,7 +624,6 @@ class $AspectRatio implements $Instance {
                     'package:flutter/src/rendering/proxy_box.dart',
                     'RenderAspectRatio',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -692,11 +631,9 @@ class $AspectRatio implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -706,7 +643,6 @@ class $AspectRatio implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -715,18 +651,15 @@ class $AspectRatio implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'aspectRatio': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [AspectRatio.new] constructor
@@ -852,50 +785,42 @@ class $Baseline implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'SingleChildRenderObjectWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'SingleChildRenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'RenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -912,29 +837,25 @@ class $Baseline implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'baseline',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
-
             BridgeParameter(
               'baselineType',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline')),
               ),
               false,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -943,19 +864,15 @@ class $Baseline implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
@@ -965,10 +882,8 @@ class $Baseline implements $Instance {
                 'package:flutter/src/rendering/shifted_box.dart',
                 'RenderBaseline',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -978,7 +893,6 @@ class $Baseline implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -986,11 +900,9 @@ class $Baseline implements $Instance {
           ],
         ),
       ),
-
       'updateRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -1000,12 +912,10 @@ class $Baseline implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'renderObject',
               BridgeTypeAnnotation(
@@ -1014,7 +924,6 @@ class $Baseline implements $Instance {
                     'package:flutter/src/rendering/shifted_box.dart',
                     'RenderBaseline',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1023,25 +932,20 @@ class $Baseline implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'baseline': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'baselineType': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Baseline.new] constructor
@@ -1156,43 +1060,36 @@ class $Builder implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatelessWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatelessWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -1209,13 +1106,11 @@ class $Builder implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'builder',
               BridgeTypeAnnotation(
@@ -1227,7 +1122,6 @@ class $Builder implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -1239,25 +1133,20 @@ class $Builder implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'build': BridgeMethodDef(
         BridgeFunctionDef(
@@ -1267,10 +1156,8 @@ class $Builder implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -1280,7 +1167,6 @@ class $Builder implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1289,8 +1175,6 @@ class $Builder implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'builder': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -1302,7 +1186,6 @@ class $Builder implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               params: [
@@ -1314,21 +1197,18 @@ class $Builder implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'BuildContext',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Builder.new] constructor
@@ -1345,8 +1225,8 @@ class $Builder implements $Instance {
           );
           return runtime.cachedCallback(
             (s as $Value?)! as EvalCallable,
-            "Widget Function(BuildContext);export=false" +
-                ";types=$_callbackType0",
+            "Widget Function(BuildContext);export=false"
+            ";types=$_callbackType0",
             (_callable) => (bindgenNative1.BuildContext context) {
               return _callable
                       .call(
@@ -1446,51 +1326,42 @@ class $Center implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec('package:flutter/src/widgets/basic.dart', 'Align'),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/widgets/basic.dart', 'Align'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'SingleChildRenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'RenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -1507,31 +1378,27 @@ class $Center implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'widthFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'heightFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -1540,25 +1407,17 @@ class $Center implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Center.new] constructor
@@ -1630,51 +1489,42 @@ class $Column implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec('package:flutter/src/widgets/basic.dart', 'Flex'),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/widgets/basic.dart', 'Flex'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'MultiChildRenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'RenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -1691,13 +1541,11 @@ class $Column implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'mainAxisAlignment',
               BridgeTypeAnnotation(
@@ -1706,13 +1554,11 @@ class $Column implements $Instance {
                     'package:flutter/src/rendering/flex.dart',
                     'MainAxisAlignment',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "MainAxisAlignment.start",
             ),
-
             BridgeParameter(
               'mainAxisSize',
               BridgeTypeAnnotation(
@@ -1721,13 +1567,11 @@ class $Column implements $Instance {
                     'package:flutter/src/rendering/flex.dart',
                     'MainAxisSize',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "MainAxisSize.max",
             ),
-
             BridgeParameter(
               'crossAxisAlignment',
               BridgeTypeAnnotation(
@@ -1736,22 +1580,19 @@ class $Column implements $Instance {
                     'package:flutter/src/rendering/flex.dart',
                     'CrossAxisAlignment',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "CrossAxisAlignment.center",
             ),
-
             BridgeParameter(
               'textDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'verticalDirection',
               BridgeTypeAnnotation(
@@ -1760,31 +1601,27 @@ class $Column implements $Instance {
                     'package:flutter/src/painting/basic_types.dart',
                     'VerticalDirection',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "VerticalDirection.down",
             ),
-
             BridgeParameter(
               'textBaseline',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'spacing',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'children',
               BridgeTypeAnnotation(
@@ -1795,7 +1632,6 @@ class $Column implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'Widget',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -1804,18 +1640,11 @@ class $Column implements $Instance {
               defaultValueSource: "const <Widget>[]",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Column.new] constructor
@@ -1909,50 +1738,42 @@ class $ClipRRect implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'SingleChildRenderObjectWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'SingleChildRenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'RenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -1969,13 +1790,11 @@ class $ClipRRect implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'borderRadius',
               BridgeTypeAnnotation(
@@ -1984,13 +1803,11 @@ class $ClipRRect implements $Instance {
                     'package:flutter/src/painting/border_radius.dart',
                     'BorderRadiusGeometry',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "BorderRadius.zero",
             ),
-
             BridgeParameter(
               'clipper',
               BridgeTypeAnnotation(
@@ -2001,7 +1818,7 @@ class $ClipRRect implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect')),
                     ),
                   ],
                 ),
@@ -2009,16 +1826,14 @@ class $ClipRRect implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.antiAlias",
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -2027,19 +1842,15 @@ class $ClipRRect implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
@@ -2049,10 +1860,8 @@ class $ClipRRect implements $Instance {
                 'package:flutter/src/rendering/proxy_box.dart',
                 'RenderClipRRect',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -2062,7 +1871,6 @@ class $ClipRRect implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -2070,11 +1878,9 @@ class $ClipRRect implements $Instance {
           ],
         ),
       ),
-
       'updateRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -2084,12 +1890,10 @@ class $ClipRRect implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'renderObject',
               BridgeTypeAnnotation(
@@ -2098,7 +1902,6 @@ class $ClipRRect implements $Instance {
                     'package:flutter/src/rendering/proxy_box.dart',
                     'RenderClipRRect',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -2106,11 +1909,9 @@ class $ClipRRect implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -2120,7 +1921,6 @@ class $ClipRRect implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -2129,8 +1929,6 @@ class $ClipRRect implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'borderRadius': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -2139,12 +1937,9 @@ class $ClipRRect implements $Instance {
               'package:flutter/src/painting/border_radius.dart',
               'BorderRadiusGeometry',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'clipper': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2154,24 +1949,19 @@ class $ClipRRect implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect')),
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'clipBehavior': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'))),
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ClipRRect.new] constructor
@@ -2313,50 +2103,42 @@ class $ColoredBox implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'SingleChildRenderObjectWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'SingleChildRenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'RenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -2368,20 +2150,18 @@ class $ColoredBox implements $Instance {
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'isAntiAlias',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -2390,13 +2170,11 @@ class $ColoredBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'key',
               BridgeTypeAnnotation(
@@ -2405,19 +2183,15 @@ class $ColoredBox implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
@@ -2427,10 +2201,8 @@ class $ColoredBox implements $Instance {
                 'package:flutter/src/rendering/object.dart',
                 'RenderObject',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -2440,7 +2212,6 @@ class $ColoredBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -2448,11 +2219,9 @@ class $ColoredBox implements $Instance {
           ],
         ),
       ),
-
       'updateRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -2462,12 +2231,10 @@ class $ColoredBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'renderObject',
               BridgeTypeAnnotation(
@@ -2476,7 +2243,6 @@ class $ColoredBox implements $Instance {
                     'package:flutter/src/rendering/object.dart',
                     'RenderObject',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -2484,11 +2250,9 @@ class $ColoredBox implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -2498,7 +2262,6 @@ class $ColoredBox implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -2507,25 +2270,18 @@ class $ColoredBox implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'color': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'isAntiAlias': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ColoredBox.new] constructor
@@ -2672,42 +2428,36 @@ class $Directionality implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'InheritedWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'ProxyWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -2724,21 +2474,18 @@ class $Directionality implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
               ),
               false,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -2747,25 +2494,20 @@ class $Directionality implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'of': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -2775,24 +2517,20 @@ class $Directionality implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'maybeOf': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
             nullable: true,
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -2802,45 +2540,27 @@ class $Directionality implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'updateShouldNotify': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
-            BridgeParameter(
-              'oldWidget',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/basic.dart',
-                    'Directionality',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('oldWidget', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -2850,7 +2570,6 @@ class $Directionality implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -2859,18 +2578,15 @@ class $Directionality implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'textDirection': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Directionality.new] constructor
@@ -2988,11 +2704,9 @@ class $Expanded implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/widgets/basic.dart', 'Flexible'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -3006,7 +2720,6 @@ class $Expanded implements $Instance {
                   'package:flutter/src/rendering/flex.dart',
                   'FlexParentData',
                 ),
-                [],
               ),
             ),
           ],
@@ -3016,28 +2729,24 @@ class $Expanded implements $Instance {
             'package:flutter/src/widgets/framework.dart',
             'ProxyWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -3054,22 +2763,19 @@ class $Expanded implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'flex',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               true,
               defaultValueSource: "1",
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -3078,29 +2784,22 @@ class $Expanded implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'toDiagnosticsNode': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -3109,19 +2808,17 @@ class $Expanded implements $Instance {
                 'package:flutter/src/foundation/diagnostics.dart',
                 'DiagnosticsNode',
               ),
-              [],
             ),
           ),
           namedParams: [
             BridgeParameter(
               'name',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -3130,32 +2827,28 @@ class $Expanded implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsTreeStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'toStringShallow': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
           namedParams: [
             BridgeParameter(
               'joiner',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "', '",
             ),
-
             BridgeParameter(
               'minLevel',
               BridgeTypeAnnotation(
@@ -3164,41 +2857,36 @@ class $Expanded implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticLevel',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DiagnosticLevel.debug",
             ),
           ],
-          params: [],
         ),
       ),
-
       'toStringDeep': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
           namedParams: [
             BridgeParameter(
               'prefixLineOne',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'prefixOtherLines',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'minLevel',
               BridgeTypeAnnotation(
@@ -3207,32 +2895,27 @@ class $Expanded implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticLevel',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DiagnosticLevel.debug",
             ),
-
             BridgeParameter(
               'wrapWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               true,
               defaultValueSource: "65",
             ),
           ],
-          params: [],
         ),
       ),
-
       'debugIsValidRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'renderObject',
@@ -3242,7 +2925,6 @@ class $Expanded implements $Instance {
                     'package:flutter/src/rendering/object.dart',
                     'RenderObject',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -3255,34 +2937,23 @@ class $Expanded implements $Instance {
       'debugTypicalAncestorWidgetClass': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'debugTypicalAncestorWidgetDescription': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'flex': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
       ),
-
       'fit': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -3290,12 +2961,9 @@ class $Expanded implements $Instance {
               'package:flutter/src/rendering/flex.dart',
               'FlexFit',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'child': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -3303,25 +2971,20 @@ class $Expanded implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'key': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
             BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'Key'),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Expanded.new] constructor
@@ -3524,50 +3187,42 @@ class $FittedBox implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'SingleChildRenderObjectWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'SingleChildRenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'RenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -3584,13 +3239,11 @@ class $FittedBox implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fit',
               BridgeTypeAnnotation(
@@ -3599,13 +3252,11 @@ class $FittedBox implements $Instance {
                     'package:flutter/src/painting/box_fit.dart',
                     'BoxFit',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "BoxFit.contain",
             ),
-
             BridgeParameter(
               'alignment',
               BridgeTypeAnnotation(
@@ -3614,22 +3265,19 @@ class $FittedBox implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentGeometry',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Alignment.center",
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.none",
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -3638,19 +3286,15 @@ class $FittedBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
@@ -3660,10 +3304,8 @@ class $FittedBox implements $Instance {
                 'package:flutter/src/rendering/proxy_box.dart',
                 'RenderFittedBox',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -3673,7 +3315,6 @@ class $FittedBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -3681,11 +3322,9 @@ class $FittedBox implements $Instance {
           ],
         ),
       ),
-
       'updateRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -3695,12 +3334,10 @@ class $FittedBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'renderObject',
               BridgeTypeAnnotation(
@@ -3709,7 +3346,6 @@ class $FittedBox implements $Instance {
                     'package:flutter/src/rendering/proxy_box.dart',
                     'RenderFittedBox',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -3717,11 +3353,9 @@ class $FittedBox implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -3731,7 +3365,6 @@ class $FittedBox implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -3740,8 +3373,6 @@ class $FittedBox implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'fit': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -3750,12 +3381,9 @@ class $FittedBox implements $Instance {
               'package:flutter/src/painting/box_fit.dart',
               'BoxFit',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'alignment': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -3763,21 +3391,15 @@ class $FittedBox implements $Instance {
               'package:flutter/src/painting/alignment.dart',
               'AlignmentGeometry',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'clipBehavior': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'))),
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [FittedBox.new] constructor
@@ -3919,50 +3541,42 @@ class $FractionallySizedBox implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'SingleChildRenderObjectWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'SingleChildRenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'RenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -3979,13 +3593,11 @@ class $FractionallySizedBox implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'alignment',
               BridgeTypeAnnotation(
@@ -3994,31 +3606,27 @@ class $FractionallySizedBox implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentGeometry',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Alignment.center",
             ),
-
             BridgeParameter(
               'widthFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'heightFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -4027,19 +3635,15 @@ class $FractionallySizedBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
@@ -4049,10 +3653,8 @@ class $FractionallySizedBox implements $Instance {
                 'package:flutter/src/rendering/shifted_box.dart',
                 'RenderFractionallySizedOverflowBox',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -4062,7 +3664,6 @@ class $FractionallySizedBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -4070,11 +3671,9 @@ class $FractionallySizedBox implements $Instance {
           ],
         ),
       ),
-
       'updateRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -4084,12 +3683,10 @@ class $FractionallySizedBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'renderObject',
               BridgeTypeAnnotation(
@@ -4098,7 +3695,6 @@ class $FractionallySizedBox implements $Instance {
                     'package:flutter/src/rendering/shifted_box.dart',
                     'RenderFractionallySizedOverflowBox',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -4106,11 +3702,9 @@ class $FractionallySizedBox implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -4120,7 +3714,6 @@ class $FractionallySizedBox implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -4129,25 +3722,19 @@ class $FractionallySizedBox implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'widthFactor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'heightFactor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'alignment': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4155,14 +3742,12 @@ class $FractionallySizedBox implements $Instance {
               'package:flutter/src/painting/alignment.dart',
               'AlignmentGeometry',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [FractionallySizedBox.new] constructor
@@ -4302,50 +3887,42 @@ class $Padding implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'SingleChildRenderObjectWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'SingleChildRenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'RenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -4362,13 +3939,11 @@ class $Padding implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'padding',
               BridgeTypeAnnotation(
@@ -4377,12 +3952,10 @@ class $Padding implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -4391,19 +3964,15 @@ class $Padding implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
@@ -4413,10 +3982,8 @@ class $Padding implements $Instance {
                 'package:flutter/src/rendering/shifted_box.dart',
                 'RenderPadding',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -4426,7 +3993,6 @@ class $Padding implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -4434,11 +4000,9 @@ class $Padding implements $Instance {
           ],
         ),
       ),
-
       'updateRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -4448,12 +4012,10 @@ class $Padding implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'renderObject',
               BridgeTypeAnnotation(
@@ -4462,7 +4024,6 @@ class $Padding implements $Instance {
                     'package:flutter/src/rendering/shifted_box.dart',
                     'RenderPadding',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -4470,11 +4031,9 @@ class $Padding implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -4484,7 +4043,6 @@ class $Padding implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -4493,8 +4051,6 @@ class $Padding implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'padding': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -4503,14 +4059,12 @@ class $Padding implements $Instance {
               'package:flutter/src/painting/edge_insets.dart',
               'EdgeInsetsGeometry',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Padding.new] constructor
@@ -4660,7 +4214,6 @@ class $Positioned implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -4674,7 +4227,6 @@ class $Positioned implements $Instance {
                   'package:flutter/src/rendering/stack.dart',
                   'StackParentData',
                 ),
-                [],
               ),
             ),
           ],
@@ -4684,28 +4236,24 @@ class $Positioned implements $Instance {
             'package:flutter/src/widgets/framework.dart',
             'ProxyWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -4722,67 +4270,59 @@ class $Positioned implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'left',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'top',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'right',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bottom',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'width',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'height',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -4791,17 +4331,13 @@ class $Positioned implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'fromRect': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -4814,21 +4350,18 @@ class $Positioned implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -4837,17 +4370,13 @@ class $Positioned implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'fromRelativeRect': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -4860,13 +4389,11 @@ class $Positioned implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
@@ -4875,12 +4402,10 @@ class $Positioned implements $Instance {
                     'package:flutter/src/rendering/stack.dart',
                     'RelativeRect',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -4889,17 +4414,13 @@ class $Positioned implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'fill': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -4912,53 +4433,47 @@ class $Positioned implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'left',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'top',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'right',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'bottom',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -4967,17 +4482,13 @@ class $Positioned implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'directional': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -4990,75 +4501,66 @@ class $Positioned implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
               ),
               false,
             ),
-
             BridgeParameter(
               'start',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'top',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'end',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bottom',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'width',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'height',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -5067,29 +4569,23 @@ class $Positioned implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
     },
-
     methods: {
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'toDiagnosticsNode': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -5098,19 +4594,17 @@ class $Positioned implements $Instance {
                 'package:flutter/src/foundation/diagnostics.dart',
                 'DiagnosticsNode',
               ),
-              [],
             ),
           ),
           namedParams: [
             BridgeParameter(
               'name',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -5119,32 +4613,28 @@ class $Positioned implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsTreeStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'toStringShallow': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
           namedParams: [
             BridgeParameter(
               'joiner',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "', '",
             ),
-
             BridgeParameter(
               'minLevel',
               BridgeTypeAnnotation(
@@ -5153,41 +4643,36 @@ class $Positioned implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticLevel',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DiagnosticLevel.debug",
             ),
           ],
-          params: [],
         ),
       ),
-
       'toStringDeep': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
           namedParams: [
             BridgeParameter(
               'prefixLineOne',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'prefixOtherLines',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'minLevel',
               BridgeTypeAnnotation(
@@ -5196,32 +4681,27 @@ class $Positioned implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticLevel',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DiagnosticLevel.debug",
             ),
-
             BridgeParameter(
               'wrapWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               true,
               defaultValueSource: "65",
             ),
           ],
-          params: [],
         ),
       ),
-
       'debugIsValidRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'renderObject',
@@ -5231,7 +4711,6 @@ class $Positioned implements $Instance {
                     'package:flutter/src/rendering/object.dart',
                     'RenderObject',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -5244,24 +4723,18 @@ class $Positioned implements $Instance {
       'debugTypicalAncestorWidgetClass': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'debugTypicalAncestorWidgetDescription': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'child': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -5270,73 +4743,56 @@ class $Positioned implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'key': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
             BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'Key'),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'left': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'top': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'right': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'bottom': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'width': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'height': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Positioned.new] constructor
@@ -5641,51 +5097,42 @@ class $Row implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec('package:flutter/src/widgets/basic.dart', 'Flex'),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/widgets/basic.dart', 'Flex'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'MultiChildRenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'RenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -5702,13 +5149,11 @@ class $Row implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'mainAxisAlignment',
               BridgeTypeAnnotation(
@@ -5717,13 +5162,11 @@ class $Row implements $Instance {
                     'package:flutter/src/rendering/flex.dart',
                     'MainAxisAlignment',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "MainAxisAlignment.start",
             ),
-
             BridgeParameter(
               'mainAxisSize',
               BridgeTypeAnnotation(
@@ -5732,13 +5175,11 @@ class $Row implements $Instance {
                     'package:flutter/src/rendering/flex.dart',
                     'MainAxisSize',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "MainAxisSize.max",
             ),
-
             BridgeParameter(
               'crossAxisAlignment',
               BridgeTypeAnnotation(
@@ -5747,22 +5188,19 @@ class $Row implements $Instance {
                     'package:flutter/src/rendering/flex.dart',
                     'CrossAxisAlignment',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "CrossAxisAlignment.center",
             ),
-
             BridgeParameter(
               'textDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'verticalDirection',
               BridgeTypeAnnotation(
@@ -5771,31 +5209,27 @@ class $Row implements $Instance {
                     'package:flutter/src/painting/basic_types.dart',
                     'VerticalDirection',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "VerticalDirection.down",
             ),
-
             BridgeParameter(
               'textBaseline',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'spacing',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'children',
               BridgeTypeAnnotation(
@@ -5806,7 +5240,6 @@ class $Row implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'Widget',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -5815,18 +5248,11 @@ class $Row implements $Instance {
               defaultValueSource: "const <Widget>[]",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Row.new] constructor
@@ -5920,50 +5346,42 @@ class $Stack implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'MultiChildRenderObjectWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'MultiChildRenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'RenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -5980,13 +5398,11 @@ class $Stack implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'alignment',
               BridgeTypeAnnotation(
@@ -5995,22 +5411,19 @@ class $Stack implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentGeometry',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "AlignmentDirectional.topStart",
             ),
-
             BridgeParameter(
               'textDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fit',
               BridgeTypeAnnotation(
@@ -6019,22 +5432,19 @@ class $Stack implements $Instance {
                     'package:flutter/src/rendering/stack.dart',
                     'StackFit',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "StackFit.loose",
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.hardEdge",
             ),
-
             BridgeParameter(
               'children',
               BridgeTypeAnnotation(
@@ -6045,7 +5455,6 @@ class $Stack implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'Widget',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -6054,12 +5463,9 @@ class $Stack implements $Instance {
               defaultValueSource: "const <Widget>[]",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
@@ -6069,10 +5475,8 @@ class $Stack implements $Instance {
                 'package:flutter/src/rendering/stack.dart',
                 'RenderStack',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -6082,7 +5486,6 @@ class $Stack implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -6090,11 +5493,9 @@ class $Stack implements $Instance {
           ],
         ),
       ),
-
       'updateRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -6104,12 +5505,10 @@ class $Stack implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'renderObject',
               BridgeTypeAnnotation(
@@ -6118,7 +5517,6 @@ class $Stack implements $Instance {
                     'package:flutter/src/rendering/stack.dart',
                     'RenderStack',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -6126,11 +5524,9 @@ class $Stack implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -6140,7 +5536,6 @@ class $Stack implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -6149,8 +5544,6 @@ class $Stack implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'alignment': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -6159,20 +5552,15 @@ class $Stack implements $Instance {
               'package:flutter/src/painting/alignment.dart',
               'AlignmentGeometry',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'textDirection': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'fit': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -6180,21 +5568,15 @@ class $Stack implements $Instance {
               'package:flutter/src/rendering/stack.dart',
               'StackFit',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'clipBehavior': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'))),
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Stack.new] constructor
@@ -6371,50 +5753,42 @@ class $SizedBox implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'SingleChildRenderObjectWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'SingleChildRenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'RenderObjectWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -6431,31 +5805,27 @@ class $SizedBox implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'width',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'height',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -6464,18 +5834,14 @@ class $SizedBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'expand': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -6488,13 +5854,11 @@ class $SizedBox implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -6503,18 +5867,14 @@ class $SizedBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'shrink': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -6527,13 +5887,11 @@ class $SizedBox implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -6542,18 +5900,14 @@ class $SizedBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'fromSize': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -6566,13 +5920,11 @@ class $SizedBox implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -6581,27 +5933,22 @@ class $SizedBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'size',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'square': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -6614,13 +5961,11 @@ class $SizedBox implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -6629,28 +5974,23 @@ class $SizedBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dimension',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
@@ -6660,10 +6000,8 @@ class $SizedBox implements $Instance {
                 'package:flutter/src/rendering/proxy_box.dart',
                 'RenderConstrainedBox',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -6673,7 +6011,6 @@ class $SizedBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -6681,11 +6018,9 @@ class $SizedBox implements $Instance {
           ],
         ),
       ),
-
       'updateRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -6695,12 +6030,10 @@ class $SizedBox implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'renderObject',
               BridgeTypeAnnotation(
@@ -6709,7 +6042,6 @@ class $SizedBox implements $Instance {
                     'package:flutter/src/rendering/proxy_box.dart',
                     'RenderConstrainedBox',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -6717,21 +6049,16 @@ class $SizedBox implements $Instance {
           ],
         ),
       ),
-
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -6741,7 +6068,6 @@ class $SizedBox implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -6750,27 +6076,22 @@ class $SizedBox implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'width': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'height': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [SizedBox.new] constructor

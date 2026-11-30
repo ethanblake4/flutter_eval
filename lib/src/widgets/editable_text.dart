@@ -88,7 +88,6 @@ class $TextEditingController implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -102,7 +101,6 @@ class $TextEditingController implements $Instance {
                   'package:flutter/src/services/text_input.dart',
                   'TextEditingValue',
                 ),
-                [],
               ),
             ),
           ],
@@ -112,14 +110,12 @@ class $TextEditingController implements $Instance {
             'package:flutter/src/foundation/change_notifier.dart',
             'ChangeNotifier',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/change_notifier.dart',
             'Listenable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -133,7 +129,6 @@ class $TextEditingController implements $Instance {
                   'package:flutter/src/services/text_input.dart',
                   'TextEditingValue',
                 ),
-                [],
               ),
             ),
           ],
@@ -148,21 +143,17 @@ class $TextEditingController implements $Instance {
             BridgeParameter(
               'text',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'fromValue': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
@@ -172,7 +163,6 @@ class $TextEditingController implements $Instance {
                     'package:flutter/src/services/text_input.dart',
                     'TextEditingValue',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -180,15 +170,12 @@ class $TextEditingController implements $Instance {
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'addListener': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'listener',
@@ -198,8 +185,6 @@ class $TextEditingController implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -208,11 +193,9 @@ class $TextEditingController implements $Instance {
           ],
         ),
       ),
-
       'removeListener': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'listener',
@@ -222,8 +205,6 @@ class $TextEditingController implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -232,15 +213,11 @@ class $TextEditingController implements $Instance {
           ],
         ),
       ),
-
       'dispose': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'buildTextSpan': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -249,7 +226,6 @@ class $TextEditingController implements $Instance {
                 'package:flutter/src/painting/text_span.dart',
                 'TextSpan',
               ),
-              [],
             ),
           ),
           namedParams: [
@@ -261,12 +237,10 @@ class $TextEditingController implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -275,38 +249,29 @@ class $TextEditingController implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'withComposing',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
           ],
-          params: [],
         ),
       ),
-
       'clear': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'clearComposing': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -319,26 +284,18 @@ class $TextEditingController implements $Instance {
                 'package:flutter/src/services/text_input.dart',
                 'TextEditingValue',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'text': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'selection': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -347,11 +304,8 @@ class $TextEditingController implements $Instance {
                 'package:flutter/src/services/text_editing.dart',
                 'TextSelection',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -359,7 +313,6 @@ class $TextEditingController implements $Instance {
       'value': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'newValue',
@@ -369,7 +322,6 @@ class $TextEditingController implements $Instance {
                     'package:flutter/src/services/text_input.dart',
                     'TextEditingValue',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -377,27 +329,23 @@ class $TextEditingController implements $Instance {
           ],
         ),
       ),
-
       'text': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'newText',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'selection': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'newSelection',
@@ -407,7 +355,6 @@ class $TextEditingController implements $Instance {
                     'package:flutter/src/services/text_editing.dart',
                     'TextSelection',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -416,9 +363,8 @@ class $TextEditingController implements $Instance {
         ),
       ),
     },
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [TextEditingController.new] constructor

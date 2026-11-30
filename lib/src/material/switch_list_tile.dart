@@ -81,43 +81,36 @@ class $SwitchListTile implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatelessWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatelessWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -134,21 +127,18 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
-
             BridgeParameter(
               'onChanged',
               BridgeTypeAnnotation(
@@ -161,67 +151,57 @@ class $SwitchListTile implements $Instance {
                       BridgeParameter(
                         'value',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'activeColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'activeThumbColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'activeTrackColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'inactiveThumbColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'inactiveTrackColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'activeThumbImage',
               BridgeTypeAnnotation(
@@ -232,7 +212,7 @@ class $SwitchListTile implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                     ),
                   ],
                 ),
@@ -240,7 +220,6 @@ class $SwitchListTile implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'onActiveThumbImageError',
               BridgeTypeAnnotation(
@@ -253,34 +232,27 @@ class $SwitchListTile implements $Instance {
                       BridgeParameter(
                         'exception',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'stackTrace',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'StackTrace'),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'inactiveThumbImage',
               BridgeTypeAnnotation(
@@ -291,7 +263,7 @@ class $SwitchListTile implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                     ),
                   ],
                 ),
@@ -299,7 +271,6 @@ class $SwitchListTile implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'onInactiveThumbImageError',
               BridgeTypeAnnotation(
@@ -312,34 +283,27 @@ class $SwitchListTile implements $Instance {
                       BridgeParameter(
                         'exception',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'stackTrace',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'StackTrace'),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'thumbColor',
               BridgeTypeAnnotation(
@@ -350,7 +314,7 @@ class $SwitchListTile implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -359,7 +323,6 @@ class $SwitchListTile implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'trackColor',
               BridgeTypeAnnotation(
@@ -370,7 +333,7 @@ class $SwitchListTile implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -379,7 +342,6 @@ class $SwitchListTile implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'trackOutlineColor',
               BridgeTypeAnnotation(
@@ -390,7 +352,7 @@ class $SwitchListTile implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -399,7 +361,6 @@ class $SwitchListTile implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'thumbIcon',
               BridgeTypeAnnotation(
@@ -415,7 +376,6 @@ class $SwitchListTile implements $Instance {
                           'package:flutter/src/widgets/icon.dart',
                           'Icon',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -425,7 +385,6 @@ class $SwitchListTile implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'materialTapTargetSize',
               BridgeTypeAnnotation(
@@ -434,13 +393,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'MaterialTapTargetSize',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dragStartBehavior',
               BridgeTypeAnnotation(
@@ -449,13 +406,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/gestures/recognizer.dart',
                     'DragStartBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DragStartBehavior.start",
             ),
-
             BridgeParameter(
               'mouseCursor',
               BridgeTypeAnnotation(
@@ -464,13 +419,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/services/mouse_cursor.dart',
                     'MouseCursor',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'overlayColor',
               BridgeTypeAnnotation(
@@ -481,7 +434,7 @@ class $SwitchListTile implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -490,16 +443,14 @@ class $SwitchListTile implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'splashRadius',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusNode',
               BridgeTypeAnnotation(
@@ -508,13 +459,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'FocusNode',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'statesController',
               BridgeTypeAnnotation(
@@ -523,13 +472,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/widgets/widget_state.dart',
                     'WidgetStatesController',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onFocusChange',
               BridgeTypeAnnotation(
@@ -542,40 +489,33 @@ class $SwitchListTile implements $Instance {
                       BridgeParameter(
                         'value',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'autofocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'tileColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'title',
               BridgeTypeAnnotation(
@@ -584,13 +524,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'subtitle',
               BridgeTypeAnnotation(
@@ -599,31 +537,27 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'isThreeLine',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dense',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'contentPadding',
               BridgeTypeAnnotation(
@@ -632,13 +566,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'secondary',
               BridgeTypeAnnotation(
@@ -647,22 +579,19 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'selected',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'controlAffinity',
               BridgeTypeAnnotation(
@@ -671,13 +600,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/material/list_tile.dart',
                     'ListTileControlAffinity',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shape',
               BridgeTypeAnnotation(
@@ -686,22 +613,19 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/painting/borders.dart',
                     'ShapeBorder',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'selectedTileColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'visualDensity',
               BridgeTypeAnnotation(
@@ -710,81 +634,70 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'VisualDensity',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'enableFeedback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'horizontalTitleGap',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'minVerticalPadding',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'minLeadingWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'minTileHeight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hoverColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'internalAddSemanticForOnTap',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'adaptive': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -797,21 +710,18 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
-
             BridgeParameter(
               'onChanged',
               BridgeTypeAnnotation(
@@ -824,67 +734,57 @@ class $SwitchListTile implements $Instance {
                       BridgeParameter(
                         'value',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'activeColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'activeThumbColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'activeTrackColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'inactiveThumbColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'inactiveTrackColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'activeThumbImage',
               BridgeTypeAnnotation(
@@ -895,7 +795,7 @@ class $SwitchListTile implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                     ),
                   ],
                 ),
@@ -903,7 +803,6 @@ class $SwitchListTile implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'onActiveThumbImageError',
               BridgeTypeAnnotation(
@@ -916,34 +815,27 @@ class $SwitchListTile implements $Instance {
                       BridgeParameter(
                         'exception',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'stackTrace',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'StackTrace'),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'inactiveThumbImage',
               BridgeTypeAnnotation(
@@ -954,7 +846,7 @@ class $SwitchListTile implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                     ),
                   ],
                 ),
@@ -962,7 +854,6 @@ class $SwitchListTile implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'onInactiveThumbImageError',
               BridgeTypeAnnotation(
@@ -975,34 +866,27 @@ class $SwitchListTile implements $Instance {
                       BridgeParameter(
                         'exception',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'stackTrace',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'StackTrace'),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'thumbColor',
               BridgeTypeAnnotation(
@@ -1013,7 +897,7 @@ class $SwitchListTile implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -1022,7 +906,6 @@ class $SwitchListTile implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'trackColor',
               BridgeTypeAnnotation(
@@ -1033,7 +916,7 @@ class $SwitchListTile implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -1042,7 +925,6 @@ class $SwitchListTile implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'trackOutlineColor',
               BridgeTypeAnnotation(
@@ -1053,7 +935,7 @@ class $SwitchListTile implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -1062,7 +944,6 @@ class $SwitchListTile implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'thumbIcon',
               BridgeTypeAnnotation(
@@ -1078,7 +959,6 @@ class $SwitchListTile implements $Instance {
                           'package:flutter/src/widgets/icon.dart',
                           'Icon',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -1088,7 +968,6 @@ class $SwitchListTile implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'materialTapTargetSize',
               BridgeTypeAnnotation(
@@ -1097,13 +976,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'MaterialTapTargetSize',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dragStartBehavior',
               BridgeTypeAnnotation(
@@ -1112,13 +989,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/gestures/recognizer.dart',
                     'DragStartBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DragStartBehavior.start",
             ),
-
             BridgeParameter(
               'mouseCursor',
               BridgeTypeAnnotation(
@@ -1127,13 +1002,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/services/mouse_cursor.dart',
                     'MouseCursor',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'overlayColor',
               BridgeTypeAnnotation(
@@ -1144,7 +1017,7 @@ class $SwitchListTile implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -1153,16 +1026,14 @@ class $SwitchListTile implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'splashRadius',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusNode',
               BridgeTypeAnnotation(
@@ -1171,13 +1042,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'FocusNode',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'statesController',
               BridgeTypeAnnotation(
@@ -1186,13 +1055,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/widgets/widget_state.dart',
                     'WidgetStatesController',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onFocusChange',
               BridgeTypeAnnotation(
@@ -1205,49 +1072,41 @@ class $SwitchListTile implements $Instance {
                       BridgeParameter(
                         'value',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'autofocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'applyCupertinoTheme',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'tileColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'title',
               BridgeTypeAnnotation(
@@ -1256,13 +1115,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'subtitle',
               BridgeTypeAnnotation(
@@ -1271,31 +1128,27 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'isThreeLine',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dense',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'contentPadding',
               BridgeTypeAnnotation(
@@ -1304,13 +1157,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'secondary',
               BridgeTypeAnnotation(
@@ -1319,22 +1170,19 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'selected',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'controlAffinity',
               BridgeTypeAnnotation(
@@ -1343,13 +1191,11 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/material/list_tile.dart',
                     'ListTileControlAffinity',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shape',
               BridgeTypeAnnotation(
@@ -1358,22 +1204,19 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/painting/borders.dart',
                     'ShapeBorder',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'selectedTileColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'visualDensity',
               BridgeTypeAnnotation(
@@ -1382,82 +1225,71 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'VisualDensity',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'enableFeedback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'horizontalTitleGap',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'minVerticalPadding',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'minLeadingWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'minTileHeight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hoverColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'internalAddSemanticForOnTap',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'build': BridgeMethodDef(
         BridgeFunctionDef(
@@ -1467,10 +1299,8 @@ class $SwitchListTile implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -1480,7 +1310,6 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1489,16 +1318,12 @@ class $SwitchListTile implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'value': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'onChanged': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1508,59 +1333,46 @@ class $SwitchListTile implements $Instance {
                 BridgeParameter(
                   'value',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'activeColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'activeThumbColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'activeTrackColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'inactiveThumbColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'inactiveTrackColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'activeThumbImage': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1570,15 +1382,13 @@ class $SwitchListTile implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onActiveThumbImageError': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1588,31 +1398,24 @@ class $SwitchListTile implements $Instance {
                 BridgeParameter(
                   'exception',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'stackTrace',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(
-                      BridgeTypeSpec('dart:core', 'StackTrace'),
-                      [],
-                    ),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'StackTrace')),
                     nullable: true,
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'inactiveThumbImage': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1622,15 +1425,13 @@ class $SwitchListTile implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onInactiveThumbImageError': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1640,31 +1441,24 @@ class $SwitchListTile implements $Instance {
                 BridgeParameter(
                   'exception',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'stackTrace',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(
-                      BridgeTypeSpec('dart:core', 'StackTrace'),
-                      [],
-                    ),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'StackTrace')),
                     nullable: true,
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'thumbColor': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1674,16 +1468,14 @@ class $SwitchListTile implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'trackColor': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1693,16 +1485,14 @@ class $SwitchListTile implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'trackOutlineColor': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1712,16 +1502,14 @@ class $SwitchListTile implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'thumbIcon': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1736,7 +1524,6 @@ class $SwitchListTile implements $Instance {
                     'package:flutter/src/widgets/icon.dart',
                     'Icon',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -1744,9 +1531,7 @@ class $SwitchListTile implements $Instance {
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'materialTapTargetSize': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1754,13 +1539,10 @@ class $SwitchListTile implements $Instance {
               'package:flutter/src/material/theme_data.dart',
               'MaterialTapTargetSize',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'dragStartBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1768,12 +1550,9 @@ class $SwitchListTile implements $Instance {
               'package:flutter/src/gestures/recognizer.dart',
               'DragStartBehavior',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'mouseCursor': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1781,13 +1560,10 @@ class $SwitchListTile implements $Instance {
               'package:flutter/src/services/mouse_cursor.dart',
               'MouseCursor',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'overlayColor': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1797,24 +1573,20 @@ class $SwitchListTile implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'splashRadius': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'focusNode': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1822,13 +1594,10 @@ class $SwitchListTile implements $Instance {
               'package:flutter/src/widgets/focus_manager.dart',
               'FocusNode',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'statesController': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1836,13 +1605,10 @@ class $SwitchListTile implements $Instance {
               'package:flutter/src/widgets/widget_state.dart',
               'WidgetStatesController',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onFocusChange': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1852,34 +1618,27 @@ class $SwitchListTile implements $Instance {
                 BridgeParameter(
                   'value',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'autofocus': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'tileColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'title': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1887,13 +1646,10 @@ class $SwitchListTile implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'subtitle': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1901,13 +1657,10 @@ class $SwitchListTile implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'secondary': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1915,29 +1668,22 @@ class $SwitchListTile implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'isThreeLine': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'dense': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'contentPadding': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1945,20 +1691,15 @@ class $SwitchListTile implements $Instance {
               'package:flutter/src/painting/edge_insets.dart',
               'EdgeInsetsGeometry',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'selected': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'controlAffinity': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1966,13 +1707,10 @@ class $SwitchListTile implements $Instance {
               'package:flutter/src/material/list_tile.dart',
               'ListTileControlAffinity',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'shape': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1980,21 +1718,16 @@ class $SwitchListTile implements $Instance {
               'package:flutter/src/painting/borders.dart',
               'ShapeBorder',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'selectedTileColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'visualDensity': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2002,78 +1735,60 @@ class $SwitchListTile implements $Instance {
               'package:flutter/src/material/theme_data.dart',
               'VisualDensity',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'enableFeedback': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'horizontalTitleGap': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'minVerticalPadding': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'minLeadingWidth': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'minTileHeight': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'hoverColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'applyCupertinoTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'internalAddSemanticForOnTap': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [SwitchListTile.new] constructor
@@ -2133,7 +1848,8 @@ class $SwitchListTile implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg2! as EvalCallable,
-                  "void Function(bool);export=false" + ";types=$_callbackType0",
+                  "void Function(bool);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bool value) {
                     _callable.call(runtime, null, $bool(value), null, 1);
                   },
@@ -2158,8 +1874,8 @@ class $SwitchListTile implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg9OrNull! as EvalCallable,
-                  "void Function(Object, StackTrace?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "void Function(Object, StackTrace?);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) => (Object exception, StackTrace? stackTrace) {
                     _callable.call(
                       runtime,
@@ -2195,8 +1911,8 @@ class $SwitchListTile implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg11OrNull! as EvalCallable,
-                  "void Function(Object, StackTrace?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "void Function(Object, StackTrace?);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) => (Object exception, StackTrace? stackTrace) {
                     _callable.call(
                       runtime,
@@ -2239,7 +1955,8 @@ class $SwitchListTile implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg23OrNull! as EvalCallable,
-                  "void Function(bool);export=false" + ";types=$_callbackType0",
+                  "void Function(bool);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bool value) {
                     _callable.call(runtime, null, $bool(value), null, 1);
                   },
@@ -2331,7 +2048,8 @@ class $SwitchListTile implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg2! as EvalCallable,
-                  "void Function(bool);export=false" + ";types=$_callbackType0",
+                  "void Function(bool);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bool value) {
                     _callable.call(runtime, null, $bool(value), null, 1);
                   },
@@ -2356,8 +2074,8 @@ class $SwitchListTile implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg9OrNull! as EvalCallable,
-                  "void Function(Object, StackTrace?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "void Function(Object, StackTrace?);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) => (Object exception, StackTrace? stackTrace) {
                     _callable.call(
                       runtime,
@@ -2393,8 +2111,8 @@ class $SwitchListTile implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg11OrNull! as EvalCallable,
-                  "void Function(Object, StackTrace?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "void Function(Object, StackTrace?);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) => (Object exception, StackTrace? stackTrace) {
                     _callable.call(
                       runtime,
@@ -2437,7 +2155,8 @@ class $SwitchListTile implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg23OrNull! as EvalCallable,
-                  "void Function(bool);export=false" + ";types=$_callbackType0",
+                  "void Function(bool);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bool value) {
                     _callable.call(runtime, null, $bool(value), null, 1);
                   },

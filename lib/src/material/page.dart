@@ -81,9 +81,6 @@ class $MaterialPageRoute<T> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
-      generics: {'T': BridgeGenericParam()},
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/widgets/pages.dart', 'PageRoute'),
@@ -119,7 +116,6 @@ class $MaterialPageRoute<T> implements $Instance {
             'package:flutter/src/widgets/routes.dart',
             'PredictiveBackRoute',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -136,6 +132,7 @@ class $MaterialPageRoute<T> implements $Instance {
           [BridgeTypeAnnotation(BridgeTypeRef.ref('T'))],
         ),
       ],
+      generics: {'T': BridgeGenericParam()},
     ),
     constructors: {
       '': BridgeConstructorDef(
@@ -153,7 +150,6 @@ class $MaterialPageRoute<T> implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -165,19 +161,16 @@ class $MaterialPageRoute<T> implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'settings',
               BridgeTypeAnnotation(
@@ -186,58 +179,51 @@ class $MaterialPageRoute<T> implements $Instance {
                     'package:flutter/src/widgets/navigator.dart',
                     'RouteSettings',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'requestFocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'maintainState',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'fullscreenDialog',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'allowSnapshotting',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'barrierDismissible',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'traversalEdgeBehavior',
               BridgeTypeAnnotation(
@@ -246,13 +232,11 @@ class $MaterialPageRoute<T> implements $Instance {
                     'package:flutter/src/widgets/focus_traversal.dart',
                     'TraversalEdgeBehavior',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'directionalTraversalEdgeBehavior',
               BridgeTypeAnnotation(
@@ -261,26 +245,21 @@ class $MaterialPageRoute<T> implements $Instance {
                     'package:flutter/src/widgets/focus_traversal.dart',
                     'TraversalEdgeBehavior',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'didPop': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'result',
@@ -290,13 +269,11 @@ class $MaterialPageRoute<T> implements $Instance {
           ],
         ),
       ),
-
       'canTransitionTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'nextRoute',
@@ -314,13 +291,11 @@ class $MaterialPageRoute<T> implements $Instance {
           ],
         ),
       ),
-
       'canTransitionFrom': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'previousRoute',
@@ -338,7 +313,6 @@ class $MaterialPageRoute<T> implements $Instance {
           ],
         ),
       ),
-
       'buildPage': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -347,10 +321,8 @@ class $MaterialPageRoute<T> implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -360,12 +332,10 @@ class $MaterialPageRoute<T> implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'animation',
               BridgeTypeAnnotation(
@@ -376,14 +346,13 @@ class $MaterialPageRoute<T> implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                     ),
                   ],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'secondaryAnimation',
               BridgeTypeAnnotation(
@@ -394,7 +363,7 @@ class $MaterialPageRoute<T> implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                     ),
                   ],
                 ),
@@ -403,10 +372,8 @@ class $MaterialPageRoute<T> implements $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'buildTransitions': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -415,10 +382,8 @@ class $MaterialPageRoute<T> implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -428,12 +393,10 @@ class $MaterialPageRoute<T> implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'animation',
               BridgeTypeAnnotation(
@@ -444,14 +407,13 @@ class $MaterialPageRoute<T> implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                     ),
                   ],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'secondaryAnimation',
               BridgeTypeAnnotation(
@@ -462,14 +424,13 @@ class $MaterialPageRoute<T> implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                     ),
                   ],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -478,7 +439,6 @@ class $MaterialPageRoute<T> implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -486,11 +446,9 @@ class $MaterialPageRoute<T> implements $Instance {
           ],
         ),
       ),
-
       'addLocalHistoryEntry': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'entry',
@@ -500,7 +458,6 @@ class $MaterialPageRoute<T> implements $Instance {
                     'package:flutter/src/widgets/routes.dart',
                     'LocalHistoryEntry',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -508,11 +465,9 @@ class $MaterialPageRoute<T> implements $Instance {
           ],
         ),
       ),
-
       'removeLocalHistoryEntry': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'entry',
@@ -522,7 +477,6 @@ class $MaterialPageRoute<T> implements $Instance {
                     'package:flutter/src/widgets/routes.dart',
                     'LocalHistoryEntry',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -530,7 +484,6 @@ class $MaterialPageRoute<T> implements $Instance {
           ],
         ),
       ),
-
       'willPop': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -541,16 +494,12 @@ class $MaterialPageRoute<T> implements $Instance {
                     'package:flutter/src/widgets/navigator.dart',
                     'RoutePopDisposition',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'handleStartBackGesture': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
@@ -558,16 +507,14 @@ class $MaterialPageRoute<T> implements $Instance {
             BridgeParameter(
               'progress',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
           ],
-          params: [],
         ),
       ),
-
       'handleUpdateBackGestureProgress': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
@@ -575,60 +522,48 @@ class $MaterialPageRoute<T> implements $Instance {
             BridgeParameter(
               'progress',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
-          params: [],
         ),
       ),
-
       'handleCommitBackGesture': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'handleCancelBackGesture': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'onPopInvoked': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'didPop',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'onPopInvokedWithResult': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'didPop',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
-
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
@@ -637,7 +572,6 @@ class $MaterialPageRoute<T> implements $Instance {
           ],
         ),
       ),
-
       'createOverlayEntries': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -648,16 +582,12 @@ class $MaterialPageRoute<T> implements $Instance {
                     'package:flutter/src/widgets/overlay.dart',
                     'OverlayEntry',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'createAnimationController': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -666,14 +596,10 @@ class $MaterialPageRoute<T> implements $Instance {
                 'package:flutter/src/animation/animation_controller.dart',
                 'AnimationController',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'createAnimation': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -684,16 +610,13 @@ class $MaterialPageRoute<T> implements $Instance {
               ),
               [
                 BridgeTypeAnnotation(
-                  BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                  BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 ),
               ],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'createSimulation': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -702,7 +625,6 @@ class $MaterialPageRoute<T> implements $Instance {
                 'package:flutter/src/physics/simulation.dart',
                 'Simulation',
               ),
-              [],
             ),
             nullable: true,
           ),
@@ -710,19 +632,16 @@ class $MaterialPageRoute<T> implements $Instance {
             BridgeParameter(
               'forward',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
           ],
-          params: [],
         ),
       ),
-
       'addScopedWillPopCallback': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'callback',
@@ -732,15 +651,10 @@ class $MaterialPageRoute<T> implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                       ]),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -749,11 +663,9 @@ class $MaterialPageRoute<T> implements $Instance {
           ],
         ),
       ),
-
       'removeScopedWillPopCallback': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'callback',
@@ -763,15 +675,10 @@ class $MaterialPageRoute<T> implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(BridgeTypeSpec('dart:async', 'Future'), [
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                       ]),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -780,11 +687,9 @@ class $MaterialPageRoute<T> implements $Instance {
           ],
         ),
       ),
-
       'registerPopEntry': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'popEntry',
@@ -796,7 +701,7 @@ class $MaterialPageRoute<T> implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                       nullable: true,
                     ),
                   ],
@@ -807,11 +712,9 @@ class $MaterialPageRoute<T> implements $Instance {
           ],
         ),
       ),
-
       'unregisterPopEntry': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'popEntry',
@@ -823,7 +726,7 @@ class $MaterialPageRoute<T> implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                       nullable: true,
                     ),
                   ],
@@ -834,7 +737,6 @@ class $MaterialPageRoute<T> implements $Instance {
           ],
         ),
       ),
-
       'buildModalBarrier': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -843,11 +745,8 @@ class $MaterialPageRoute<T> implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -855,59 +754,41 @@ class $MaterialPageRoute<T> implements $Instance {
       'fullscreenDialog': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'allowSnapshotting': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'opaque': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'barrierDismissible': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'popGestureEnabled': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'delegatedTransition': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -919,7 +800,6 @@ class $MaterialPageRoute<T> implements $Instance {
                       'package:flutter/src/widgets/framework.dart',
                       'Widget',
                     ),
-                    [],
                   ),
                   nullable: true,
                 ),
@@ -932,12 +812,10 @@ class $MaterialPageRoute<T> implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'BuildContext',
                         ),
-                        [],
                       ),
                     ),
                     false,
                   ),
-
                   BridgeParameter(
                     'animation',
                     BridgeTypeAnnotation(
@@ -950,7 +828,6 @@ class $MaterialPageRoute<T> implements $Instance {
                           BridgeTypeAnnotation(
                             BridgeTypeRef(
                               BridgeTypeSpec('dart:core', 'double'),
-                              [],
                             ),
                           ),
                         ],
@@ -958,7 +835,6 @@ class $MaterialPageRoute<T> implements $Instance {
                     ),
                     false,
                   ),
-
                   BridgeParameter(
                     'secondaryAnimation',
                     BridgeTypeAnnotation(
@@ -971,7 +847,6 @@ class $MaterialPageRoute<T> implements $Instance {
                           BridgeTypeAnnotation(
                             BridgeTypeRef(
                               BridgeTypeSpec('dart:core', 'double'),
-                              [],
                             ),
                           ),
                         ],
@@ -979,15 +854,13 @@ class $MaterialPageRoute<T> implements $Instance {
                     ),
                     false,
                   ),
-
                   BridgeParameter(
                     'allowSnapshotting',
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     false,
                   ),
-
                   BridgeParameter(
                     'child',
                     BridgeTypeAnnotation(
@@ -996,55 +869,41 @@ class $MaterialPageRoute<T> implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
                     false,
                   ),
                 ],
-                namedParams: [],
               ),
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'semanticsDismissible': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'barrierColor': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'barrierLabel': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'barrierCurve': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1053,34 +912,24 @@ class $MaterialPageRoute<T> implements $Instance {
                 'package:flutter/src/animation/curves.dart',
                 'Curve',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'popGestureInProgress': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'offstage': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'subtreeContext': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1089,15 +938,11 @@ class $MaterialPageRoute<T> implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'BuildContext',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'animation': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1108,17 +953,14 @@ class $MaterialPageRoute<T> implements $Instance {
               ),
               [
                 BridgeTypeAnnotation(
-                  BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                  BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 ),
               ],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'secondaryAnimation': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1129,17 +971,14 @@ class $MaterialPageRoute<T> implements $Instance {
               ),
               [
                 BridgeTypeAnnotation(
-                  BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                  BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 ),
               ],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'popDisposition': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1148,34 +987,24 @@ class $MaterialPageRoute<T> implements $Instance {
                 'package:flutter/src/widgets/navigator.dart',
                 'RoutePopDisposition',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'canPop': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'impliesAppBarDismissal': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'completed': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1183,41 +1012,29 @@ class $MaterialPageRoute<T> implements $Instance {
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'transitionDuration': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'reverseTransitionDuration': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'debugLabel': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'overlayEntries': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1228,26 +1045,19 @@ class $MaterialPageRoute<T> implements $Instance {
                     'package:flutter/src/widgets/overlay.dart',
                     'OverlayEntry',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'requestFocus': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'navigator': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1256,15 +1066,11 @@ class $MaterialPageRoute<T> implements $Instance {
                 'package:flutter/src/widgets/navigator.dart',
                 'NavigatorState',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'settings': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1273,14 +1079,10 @@ class $MaterialPageRoute<T> implements $Instance {
                 'package:flutter/src/widgets/navigator.dart',
                 'RouteSettings',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'restorationScopeId': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1291,35 +1093,26 @@ class $MaterialPageRoute<T> implements $Instance {
               ),
               [
                 BridgeTypeAnnotation(
-                  BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                  BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   nullable: true,
                 ),
               ],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'willHandlePopInternally': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'currentResult': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'popped': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1327,40 +1120,28 @@ class $MaterialPageRoute<T> implements $Instance {
               BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isCurrent': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'isFirst': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isActive': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -1368,12 +1149,11 @@ class $MaterialPageRoute<T> implements $Instance {
       'offstage': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
@@ -1384,12 +1164,10 @@ class $MaterialPageRoute<T> implements $Instance {
     fields: {
       'filter': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ImageFilter'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'ImageFilter')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'traversalEdgeBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1397,13 +1175,10 @@ class $MaterialPageRoute<T> implements $Instance {
               'package:flutter/src/widgets/focus_traversal.dart',
               'TraversalEdgeBehavior',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'directionalTraversalEdgeBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1411,13 +1186,10 @@ class $MaterialPageRoute<T> implements $Instance {
               'package:flutter/src/widgets/focus_traversal.dart',
               'TraversalEdgeBehavior',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'receivedTransition': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1428,7 +1200,6 @@ class $MaterialPageRoute<T> implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -1441,12 +1212,10 @@ class $MaterialPageRoute<T> implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'BuildContext',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'animation',
                   BridgeTypeAnnotation(
@@ -1457,17 +1226,13 @@ class $MaterialPageRoute<T> implements $Instance {
                       ),
                       [
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'double'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                         ),
                       ],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'secondaryAnimation',
                   BridgeTypeAnnotation(
@@ -1478,25 +1243,20 @@ class $MaterialPageRoute<T> implements $Instance {
                       ),
                       [
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'double'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                         ),
                       ],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'allowSnapshotting',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'child',
                   BridgeTypeAnnotation(
@@ -1505,35 +1265,27 @@ class $MaterialPageRoute<T> implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'Widget',
                       ),
-                      [],
                     ),
                     nullable: true,
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'maintainState': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'willDisposeAnimationController': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'builder': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1544,7 +1296,6 @@ class $MaterialPageRoute<T> implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               params: [
@@ -1556,21 +1307,18 @@ class $MaterialPageRoute<T> implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'BuildContext',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [MaterialPageRoute.new] constructor
@@ -1594,8 +1342,8 @@ class $MaterialPageRoute<T> implements $Instance {
           );
           return runtime.cachedCallback(
             (r as $Value?)! as EvalCallable,
-            "Widget Function(BuildContext);export=false" +
-                ";types=$_callbackType0",
+            "Widget Function(BuildContext);export=false"
+            ";types=$_callbackType0",
             (_callable) => (bindgenNative0.BuildContext context) {
               return _callable
                       .call(
@@ -2332,7 +2080,7 @@ class $MaterialPageRoute<T> implements $Instance {
         $value.willDisposeAnimationController = value.$reified;
         return;
       case 'receivedTransition':
-        $value.receivedTransition = value == null || value is $null
+        $value.receivedTransition = value is $null
             ? null
             : (() {
                 final _callbackType0 = runtime.lookupType(
@@ -2367,9 +2115,9 @@ class $MaterialPageRoute<T> implements $Instance {
                   nullable: true,
                 );
                 return runtime.cachedCallback(
-                  value! as EvalCallable,
-                  "Widget? Function(BuildContext, Animation<double>, Animation<double>, bool, Widget?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2,$_callbackType3,$_callbackType4",
+                  value as EvalCallable,
+                  "Widget? Function(BuildContext, Animation<double>, Animation<double>, bool, Widget?);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2,$_callbackType3,$_callbackType4",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,

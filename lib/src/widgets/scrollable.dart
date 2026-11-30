@@ -112,43 +112,36 @@ class $Scrollable implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatefulWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatefulWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -165,13 +158,11 @@ class $Scrollable implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'axisDirection',
               BridgeTypeAnnotation(
@@ -180,13 +171,11 @@ class $Scrollable implements $Instance {
                     'package:flutter/src/painting/basic_types.dart',
                     'AxisDirection',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "AxisDirection.down",
             ),
-
             BridgeParameter(
               'controller',
               BridgeTypeAnnotation(
@@ -195,13 +184,11 @@ class $Scrollable implements $Instance {
                     'package:flutter/src/widgets/scroll_controller.dart',
                     'ScrollController',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'physics',
               BridgeTypeAnnotation(
@@ -210,13 +197,11 @@ class $Scrollable implements $Instance {
                     'package:flutter/src/widgets/scroll_physics.dart',
                     'ScrollPhysics',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'viewportBuilder',
               BridgeTypeAnnotation(
@@ -228,7 +213,6 @@ class $Scrollable implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -240,12 +224,10 @@ class $Scrollable implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'position',
                         BridgeTypeAnnotation(
@@ -254,26 +236,23 @@ class $Scrollable implements $Instance {
                               'package:flutter/src/rendering/viewport_offset.dart',
                               'ViewportOffset',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'incrementCalculator',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                     ),
                     params: [
                       BridgeParameter(
@@ -284,38 +263,33 @@ class $Scrollable implements $Instance {
                               'package:flutter/src/widgets/scrollable_helpers.dart',
                               'ScrollIncrementDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'excludeFromSemantics',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'semanticChildCount',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dragStartBehavior',
               BridgeTypeAnnotation(
@@ -324,22 +298,19 @@ class $Scrollable implements $Instance {
                     'package:flutter/src/gestures/recognizer.dart',
                     'DragStartBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DragStartBehavior.start",
             ),
-
             BridgeParameter(
               'restorationId',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollBehavior',
               BridgeTypeAnnotation(
@@ -348,22 +319,19 @@ class $Scrollable implements $Instance {
                     'package:flutter/src/widgets/scroll_configuration.dart',
                     'ScrollBehavior',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.hardEdge",
             ),
-
             BridgeParameter(
               'hitTestBehavior',
               BridgeTypeAnnotation(
@@ -372,19 +340,15 @@ class $Scrollable implements $Instance {
                     'package:flutter/src/rendering/proxy_box.dart',
                     'HitTestBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "HitTestBehavior.opaque",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createState': BridgeMethodDef(
         BridgeFunctionDef(
@@ -394,18 +358,13 @@ class $Scrollable implements $Instance {
                 'package:flutter/src/widgets/scrollable.dart',
                 'ScrollableState',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -415,7 +374,6 @@ class $Scrollable implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -423,7 +381,6 @@ class $Scrollable implements $Instance {
           ],
         ),
       ),
-
       'maybeOf': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -432,26 +389,9 @@ class $Scrollable implements $Instance {
                 'package:flutter/src/widgets/scrollable.dart',
                 'ScrollableState',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [
-            BridgeParameter(
-              'axis',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/basic_types.dart',
-                    'Axis',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'context',
@@ -461,17 +401,29 @@ class $Scrollable implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'axis',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/painting/basic_types.dart',
+                    'Axis',
+                  ),
+                ),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'of': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -480,25 +432,8 @@ class $Scrollable implements $Instance {
                 'package:flutter/src/widgets/scrollable.dart',
                 'ScrollableState',
               ),
-              [],
             ),
           ),
-          namedParams: [
-            BridgeParameter(
-              'axis',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/basic_types.dart',
-                    'Axis',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'context',
@@ -508,38 +443,34 @@ class $Scrollable implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'axis',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/painting/basic_types.dart',
+                    'Axis',
+                  ),
+                ),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'recommendDeferredLoadingForContext': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [
-            BridgeParameter(
-              'axis',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/basic_types.dart',
-                    'Axis',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'context',
@@ -549,17 +480,29 @@ class $Scrollable implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'axis',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/painting/basic_types.dart',
+                    'Axis',
+                  ),
+                ),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-
         isStatic: true,
       ),
-
       'ensureVisible': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -567,25 +510,37 @@ class $Scrollable implements $Instance {
               BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
             ]),
           ),
+          params: [
+            BridgeParameter(
+              'context',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/widgets/framework.dart',
+                    'BuildContext',
+                  ),
+                ),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'alignment',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'duration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
               ),
               true,
               defaultValueSource: "Duration.zero",
             ),
-
             BridgeParameter(
               'curve',
               BridgeTypeAnnotation(
@@ -594,13 +549,11 @@ class $Scrollable implements $Instance {
                     'package:flutter/src/animation/curves.dart',
                     'Curve',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Curves.ease",
             ),
-
             BridgeParameter(
               'alignmentPolicy',
               BridgeTypeAnnotation(
@@ -609,30 +562,13 @@ class $Scrollable implements $Instance {
                     'package:flutter/src/widgets/scroll_position.dart',
                     'ScrollPositionAlignmentPolicy',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "ScrollPositionAlignmentPolicy.explicit",
             ),
           ],
-          params: [
-            BridgeParameter(
-              'context',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/framework.dart',
-                    'BuildContext',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-          ],
         ),
-
         isStatic: true,
       ),
     },
@@ -645,15 +581,11 @@ class $Scrollable implements $Instance {
                 'package:flutter/src/painting/basic_types.dart',
                 'Axis',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'axisDirection': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -662,12 +594,9 @@ class $Scrollable implements $Instance {
               'package:flutter/src/painting/basic_types.dart',
               'AxisDirection',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'controller': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -675,13 +604,10 @@ class $Scrollable implements $Instance {
               'package:flutter/src/widgets/scroll_controller.dart',
               'ScrollController',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'physics': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -689,13 +615,10 @@ class $Scrollable implements $Instance {
               'package:flutter/src/widgets/scroll_physics.dart',
               'ScrollPhysics',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'viewportBuilder': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -706,7 +629,6 @@ class $Scrollable implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               params: [
@@ -718,12 +640,10 @@ class $Scrollable implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'BuildContext',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'position',
                   BridgeTypeAnnotation(
@@ -732,25 +652,21 @@ class $Scrollable implements $Instance {
                         'package:flutter/src/rendering/viewport_offset.dart',
                         'ViewportOffset',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
         ),
-        isStatic: false,
       ),
-
       'incrementCalculator': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               params: [
                 BridgeParameter(
@@ -761,27 +677,21 @@ class $Scrollable implements $Instance {
                         'package:flutter/src/widgets/scrollable_helpers.dart',
                         'ScrollIncrementDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'excludeFromSemantics': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'hitTestBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -789,20 +699,15 @@ class $Scrollable implements $Instance {
               'package:flutter/src/rendering/proxy_box.dart',
               'HitTestBehavior',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'semanticChildCount': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'dragStartBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -810,20 +715,15 @@ class $Scrollable implements $Instance {
               'package:flutter/src/gestures/recognizer.dart',
               'DragStartBehavior',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'restorationId': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'scrollBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -831,22 +731,16 @@ class $Scrollable implements $Instance {
               'package:flutter/src/widgets/scroll_configuration.dart',
               'ScrollBehavior',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'clipBehavior': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'))),
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Scrollable.new] constructor
@@ -886,8 +780,8 @@ class $Scrollable implements $Instance {
           );
           return runtime.cachedCallback(
             _arg4! as EvalCallable,
-            "Widget Function(BuildContext, ViewportOffset);export=false" +
-                ";types=$_callbackType0,$_callbackType1",
+            "Widget Function(BuildContext, ViewportOffset);export=false"
+            ";types=$_callbackType0,$_callbackType1",
             (_callable) =>
                 (
                   bindgenNative1.BuildContext context,
@@ -925,8 +819,8 @@ class $Scrollable implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg5OrNull! as EvalCallable,
-                  "double Function(ScrollIncrementDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "double Function(ScrollIncrementDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) =>
                       (bindgenNative3.ScrollIncrementDetails details) {
                         return _callable
@@ -1175,7 +1069,6 @@ class $ScrollableState implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/widgets/framework.dart', 'State'),
@@ -1186,7 +1079,6 @@ class $ScrollableState implements $Instance {
                   'package:flutter/src/widgets/scrollable.dart',
                   'Scrollable',
                 ),
-                [],
               ),
             ),
           ],
@@ -1196,14 +1088,12 @@ class $ScrollableState implements $Instance {
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/scroll_context.dart',
             'ScrollContext',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -1217,7 +1107,6 @@ class $ScrollableState implements $Instance {
                   'package:flutter/src/widgets/scrollable.dart',
                   'Scrollable',
                 ),
-                [],
               ),
             ),
           ],
@@ -1227,7 +1116,6 @@ class $ScrollableState implements $Instance {
             'package:flutter/src/scheduler/ticker.dart',
             'TickerProvider',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -1241,7 +1129,6 @@ class $ScrollableState implements $Instance {
                   'package:flutter/src/widgets/scrollable.dart',
                   'Scrollable',
                 ),
-                [],
               ),
             ),
           ],
@@ -1250,15 +1137,9 @@ class $ScrollableState implements $Instance {
     ),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       'createTicker': BridgeMethodDef(
         BridgeFunctionDef(
@@ -1268,10 +1149,8 @@ class $ScrollableState implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'Ticker',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'onTick',
@@ -1287,13 +1166,11 @@ class $ScrollableState implements $Instance {
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'Duration'),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -1302,17 +1179,13 @@ class $ScrollableState implements $Instance {
           ],
         ),
       ),
-
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'toDiagnosticsNode': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1321,19 +1194,17 @@ class $ScrollableState implements $Instance {
                 'package:flutter/src/foundation/diagnostics.dart',
                 'DiagnosticsNode',
               ),
-              [],
             ),
           ),
           namedParams: [
             BridgeParameter(
               'name',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -1342,14 +1213,12 @@ class $ScrollableState implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsTreeStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
     },
@@ -1362,14 +1231,10 @@ class $ScrollableState implements $Instance {
                 'package:flutter/src/widgets/scrollable.dart',
                 'Scrollable',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'context': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1378,24 +1243,17 @@ class $ScrollableState implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'BuildContext',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'mounted': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'notificationContext': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1404,15 +1262,11 @@ class $ScrollableState implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'BuildContext',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'storageContext': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1421,14 +1275,10 @@ class $ScrollableState implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'BuildContext',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'vsync': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1437,14 +1287,10 @@ class $ScrollableState implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'TickerProvider',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'axisDirection': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1453,24 +1299,17 @@ class $ScrollableState implements $Instance {
                 'package:flutter/src/painting/basic_types.dart',
                 'AxisDirection',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'devicePixelRatio': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'bucket': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1479,25 +1318,18 @@ class $ScrollableState implements $Instance {
                 'package:flutter/src/services/restoration.dart',
                 'RestorationBucket',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'restorePending': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'position': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1506,14 +1338,10 @@ class $ScrollableState implements $Instance {
                 'package:flutter/src/widgets/scroll_position.dart',
                 'ScrollPosition',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'resolvedPhysics': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1522,29 +1350,21 @@ class $ScrollableState implements $Instance {
                 'package:flutter/src/widgets/scroll_physics.dart',
                 'ScrollPhysics',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'deltaToScrollOrigin': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ScrollableState.new] constructor
@@ -1642,7 +1462,8 @@ class $ScrollableState implements $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "void Function(Duration);export=false" + ";types=$_callbackType0",
+          "void Function(Duration);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Duration elapsed) {
             _callable.call(
               runtime,

@@ -85,7 +85,6 @@ class $MainAxisAlignment implements $Instance {
   /// Compile-time class declaration of [$MainAxisAlignment]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: [
       'start',
       'end',
@@ -94,30 +93,17 @@ class $MainAxisAlignment implements $Instance {
       'spaceAround',
       'spaceEvenly',
     ],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/rendering/flex.dart',
-                  'MainAxisAlignment',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'start': $MainAxisAlignment.wrap(MainAxisAlignment.start),
     'end': $MainAxisAlignment.wrap(MainAxisAlignment.end),
@@ -204,32 +190,18 @@ class $CrossAxisAlignment implements $Instance {
   /// Compile-time class declaration of [$CrossAxisAlignment]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['start', 'end', 'center', 'stretch', 'baseline'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/rendering/flex.dart',
-                  'CrossAxisAlignment',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'start': $CrossAxisAlignment.wrap(CrossAxisAlignment.start),
     'end': $CrossAxisAlignment.wrap(CrossAxisAlignment.end),
@@ -315,32 +287,18 @@ class $MainAxisSize implements $Instance {
   /// Compile-time class declaration of [$MainAxisSize]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['min', 'max'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/rendering/flex.dart',
-                  'MainAxisSize',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'min': $MainAxisSize.wrap(MainAxisSize.min),
     'max': $MainAxisSize.wrap(MainAxisSize.max),

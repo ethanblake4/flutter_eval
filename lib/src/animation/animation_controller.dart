@@ -77,7 +77,6 @@ class $AnimationController implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -86,7 +85,7 @@ class $AnimationController implements $Instance {
           ),
           [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
             ),
           ],
         ),
@@ -95,7 +94,6 @@ class $AnimationController implements $Instance {
             'package:flutter/src/foundation/change_notifier.dart',
             'Listenable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -104,7 +102,7 @@ class $AnimationController implements $Instance {
           ),
           [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
             ),
           ],
         ),
@@ -113,21 +111,18 @@ class $AnimationController implements $Instance {
             'package:flutter/src/animation/listener_helpers.dart',
             'AnimationEagerListenerMixin',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/animation/listener_helpers.dart',
             'AnimationLocalListenersMixin',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/animation/listener_helpers.dart',
             'AnimationLocalStatusListenersMixin',
           ),
-          [],
         ),
       ],
     ),
@@ -139,57 +134,51 @@ class $AnimationController implements $Instance {
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'duration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'reverseDuration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'debugLabel',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'lowerBound',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'upperBound',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'animationBehavior',
               BridgeTypeAnnotation(
@@ -198,13 +187,11 @@ class $AnimationController implements $Instance {
                     'package:flutter/src/animation/animation_controller.dart',
                     'AnimationBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "AnimationBehavior.normal",
             ),
-
             BridgeParameter(
               'vsync',
               BridgeTypeAnnotation(
@@ -213,17 +200,13 @@ class $AnimationController implements $Instance {
                     'package:flutter/src/scheduler/ticker.dart',
                     'TickerProvider',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'unbounded': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -231,39 +214,35 @@ class $AnimationController implements $Instance {
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'duration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'reverseDuration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'debugLabel',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'vsync',
               BridgeTypeAnnotation(
@@ -272,12 +251,10 @@ class $AnimationController implements $Instance {
                     'package:flutter/src/scheduler/ticker.dart',
                     'TickerProvider',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'animationBehavior',
               BridgeTypeAnnotation(
@@ -286,24 +263,19 @@ class $AnimationController implements $Instance {
                     'package:flutter/src/animation/animation_controller.dart',
                     'AnimationBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "AnimationBehavior.preserve",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'addStatusListener': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'listener',
@@ -322,13 +294,11 @@ class $AnimationController implements $Instance {
                               'package:flutter/src/animation/animation.dart',
                               'AnimationStatus',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -336,14 +306,11 @@ class $AnimationController implements $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'removeStatusListener': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'listener',
@@ -362,13 +329,11 @@ class $AnimationController implements $Instance {
                               'package:flutter/src/animation/animation.dart',
                               'AnimationStatus',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -376,14 +341,11 @@ class $AnimationController implements $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'addListener': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'listener',
@@ -393,8 +355,6 @@ class $AnimationController implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -402,14 +362,11 @@ class $AnimationController implements $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'removeListener': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'listener',
@@ -419,8 +376,6 @@ class $AnimationController implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -428,21 +383,15 @@ class $AnimationController implements $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'dispose': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'drive': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {'U': BridgeGenericParam()},
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(
               BridgeTypeSpec(
@@ -452,7 +401,7 @@ class $AnimationController implements $Instance {
               [BridgeTypeAnnotation(BridgeTypeRef.ref('U'))],
             ),
           ),
-          namedParams: [],
+          generics: {'U': BridgeGenericParam()},
           params: [
             BridgeParameter(
               'child',
@@ -470,21 +419,16 @@ class $AnimationController implements $Instance {
           ],
         ),
       ),
-
       'toStringDetails': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'resync': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'vsync',
@@ -494,7 +438,6 @@ class $AnimationController implements $Instance {
                     'package:flutter/src/scheduler/ticker.dart',
                     'TickerProvider',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -502,15 +445,11 @@ class $AnimationController implements $Instance {
           ],
         ),
       ),
-
       'reset': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'forward': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -519,23 +458,20 @@ class $AnimationController implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'TickerFuture',
               ),
-              [],
             ),
           ),
           namedParams: [
             BridgeParameter(
               'from',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'reverse': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -544,23 +480,20 @@ class $AnimationController implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'TickerFuture',
               ),
-              [],
             ),
           ),
           namedParams: [
             BridgeParameter(
               'from',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'toggle': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -569,23 +502,20 @@ class $AnimationController implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'TickerFuture',
               ),
-              [],
             ),
           ),
           namedParams: [
             BridgeParameter(
               'from',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'animateTo': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -594,19 +524,26 @@ class $AnimationController implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'TickerFuture',
               ),
-              [],
             ),
           ),
+          params: [
+            BridgeParameter(
+              'target',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'duration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'curve',
               BridgeTypeAnnotation(
@@ -615,25 +552,14 @@ class $AnimationController implements $Instance {
                     'package:flutter/src/animation/curves.dart',
                     'Curve',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Curves.linear",
             ),
           ],
-          params: [
-            BridgeParameter(
-              'target',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
-              ),
-              false,
-            ),
-          ],
         ),
       ),
-
       'animateBack': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -642,19 +568,26 @@ class $AnimationController implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'TickerFuture',
               ),
-              [],
             ),
           ),
+          params: [
+            BridgeParameter(
+              'target',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'duration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'curve',
               BridgeTypeAnnotation(
@@ -663,25 +596,14 @@ class $AnimationController implements $Instance {
                     'package:flutter/src/animation/curves.dart',
                     'Curve',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Curves.linear",
             ),
           ],
-          params: [
-            BridgeParameter(
-              'target',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
-              ),
-              false,
-            ),
-          ],
         ),
       ),
-
       'repeat': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -690,59 +612,52 @@ class $AnimationController implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'TickerFuture',
               ),
-              [],
             ),
           ),
           namedParams: [
             BridgeParameter(
               'min',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'max',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'reverse',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'period',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'count',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'fling': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -751,19 +666,17 @@ class $AnimationController implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'TickerFuture',
               ),
-              [],
             ),
           ),
           namedParams: [
             BridgeParameter(
               'velocity',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'springDescription',
               BridgeTypeAnnotation(
@@ -772,13 +685,11 @@ class $AnimationController implements $Instance {
                     'package:flutter/src/physics/spring_simulation.dart',
                     'SpringDescription',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'animationBehavior',
               BridgeTypeAnnotation(
@@ -787,17 +698,14 @@ class $AnimationController implements $Instance {
                     'package:flutter/src/animation/animation_controller.dart',
                     'AnimationBehavior',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'animateWith': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -806,10 +714,8 @@ class $AnimationController implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'TickerFuture',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'simulation',
@@ -819,7 +725,6 @@ class $AnimationController implements $Instance {
                     'package:flutter/src/physics/simulation.dart',
                     'Simulation',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -827,7 +732,6 @@ class $AnimationController implements $Instance {
           ],
         ),
       ),
-
       'animateBackWith': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -836,10 +740,8 @@ class $AnimationController implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'TickerFuture',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'simulation',
@@ -849,7 +751,6 @@ class $AnimationController implements $Instance {
                     'package:flutter/src/physics/simulation.dart',
                     'Simulation',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -857,7 +758,6 @@ class $AnimationController implements $Instance {
           ],
         ),
       ),
-
       'stop': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
@@ -865,13 +765,12 @@ class $AnimationController implements $Instance {
             BridgeParameter(
               'canceled',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
           ],
-          params: [],
         ),
       ),
     },
@@ -884,64 +783,45 @@ class $AnimationController implements $Instance {
                 'package:flutter/src/animation/animation.dart',
                 'AnimationStatus',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'value': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isDismissed': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isCompleted': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isAnimating': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'isForwardOrCompleted': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'view': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -952,34 +832,26 @@ class $AnimationController implements $Instance {
               ),
               [
                 BridgeTypeAnnotation(
-                  BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                  BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 ),
               ],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'velocity': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'lastElapsedDuration': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -987,12 +859,11 @@ class $AnimationController implements $Instance {
       'value': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'newValue',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -1003,26 +874,20 @@ class $AnimationController implements $Instance {
     fields: {
       'lowerBound': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'upperBound': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'debugLabel': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'animationBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1030,30 +895,24 @@ class $AnimationController implements $Instance {
               'package:flutter/src/animation/animation_controller.dart',
               'AnimationBehavior',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'duration': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'reverseDuration': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [AnimationController.new] constructor
@@ -1247,8 +1106,8 @@ class $AnimationController implements $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "void Function(AnimationStatus);export=false" +
-              ";types=$_callbackType0",
+          "void Function(AnimationStatus);export=false"
+          ";types=$_callbackType0",
           (_callable) => (bindgenNative0.AnimationStatus status) {
             _callable.call(
               runtime,
@@ -1289,8 +1148,8 @@ class $AnimationController implements $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "void Function(AnimationStatus);export=false" +
-              ";types=$_callbackType0",
+          "void Function(AnimationStatus);export=false"
+          ";types=$_callbackType0",
           (_callable) => (bindgenNative0.AnimationStatus status) {
             _callable.call(
               runtime,

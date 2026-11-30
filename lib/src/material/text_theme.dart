@@ -81,14 +81,12 @@ class $TextTheme implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -105,13 +103,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'displayMedium',
               BridgeTypeAnnotation(
@@ -120,13 +116,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'displaySmall',
               BridgeTypeAnnotation(
@@ -135,13 +129,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'headlineLarge',
               BridgeTypeAnnotation(
@@ -150,13 +142,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'headlineMedium',
               BridgeTypeAnnotation(
@@ -165,13 +155,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'headlineSmall',
               BridgeTypeAnnotation(
@@ -180,13 +168,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'titleLarge',
               BridgeTypeAnnotation(
@@ -195,13 +181,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'titleMedium',
               BridgeTypeAnnotation(
@@ -210,13 +194,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'titleSmall',
               BridgeTypeAnnotation(
@@ -225,13 +207,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bodyLarge',
               BridgeTypeAnnotation(
@@ -240,13 +220,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bodyMedium',
               BridgeTypeAnnotation(
@@ -255,13 +233,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bodySmall',
               BridgeTypeAnnotation(
@@ -270,13 +246,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'labelLarge',
               BridgeTypeAnnotation(
@@ -285,13 +259,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'labelMedium',
               BridgeTypeAnnotation(
@@ -300,13 +272,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'labelSmall',
               BridgeTypeAnnotation(
@@ -315,31 +285,19 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'copyWith': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/text_theme.dart',
-                'TextTheme',
-              ),
-              [],
-            ),
-          ),
+          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'displayLarge',
@@ -349,13 +307,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'displayMedium',
               BridgeTypeAnnotation(
@@ -364,13 +320,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'displaySmall',
               BridgeTypeAnnotation(
@@ -379,13 +333,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'headlineLarge',
               BridgeTypeAnnotation(
@@ -394,13 +346,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'headlineMedium',
               BridgeTypeAnnotation(
@@ -409,13 +359,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'headlineSmall',
               BridgeTypeAnnotation(
@@ -424,13 +372,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'titleLarge',
               BridgeTypeAnnotation(
@@ -439,13 +385,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'titleMedium',
               BridgeTypeAnnotation(
@@ -454,13 +398,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'titleSmall',
               BridgeTypeAnnotation(
@@ -469,13 +411,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bodyLarge',
               BridgeTypeAnnotation(
@@ -484,13 +424,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bodyMedium',
               BridgeTypeAnnotation(
@@ -499,13 +437,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bodySmall',
               BridgeTypeAnnotation(
@@ -514,13 +450,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'labelLarge',
               BridgeTypeAnnotation(
@@ -529,13 +463,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'labelMedium',
               BridgeTypeAnnotation(
@@ -544,13 +476,11 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'labelSmall',
               BridgeTypeAnnotation(
@@ -559,283 +489,193 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'merge': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/text_theme.dart',
-                'TextTheme',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/material/text_theme.dart',
-                    'TextTheme',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
           ],
         ),
       ),
-
       'apply': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/text_theme.dart',
-                'TextTheme',
-              ),
-              [],
-            ),
-          ),
+          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'fontFamily',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontFamilyFallback',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'package',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontSizeFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'fontSizeDelta',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'letterSpacingFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'letterSpacingDelta',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'wordSpacingFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'wordSpacingDelta',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'heightFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'heightDelta',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'displayColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bodyColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decoration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decorationColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decorationStyle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'TextDecorationStyle'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecorationStyle')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/text_theme.dart',
-                'TextTheme',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/material/text_theme.dart',
-                    'TextTheme',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/material/text_theme.dart',
-                    'TextTheme',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'of': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/text_theme.dart',
-                'TextTheme',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'context',
@@ -845,29 +685,17 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'primaryOf': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/text_theme.dart',
-                'TextTheme',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'context',
@@ -877,21 +705,17 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -901,7 +725,6 @@ class $TextTheme implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -910,8 +733,6 @@ class $TextTheme implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'displayLarge': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -920,13 +741,10 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'displayMedium': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -934,13 +752,10 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'displaySmall': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -948,13 +763,10 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'headlineLarge': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -962,13 +774,10 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'headlineMedium': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -976,13 +785,10 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'headlineSmall': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -990,13 +796,10 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'titleLarge': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1004,13 +807,10 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'titleMedium': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1018,13 +818,10 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'titleSmall': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1032,13 +829,10 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'bodyLarge': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1046,13 +840,10 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'bodyMedium': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1060,13 +851,10 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'bodySmall': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1074,13 +862,10 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'labelLarge': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1088,13 +873,10 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'labelMedium': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1102,13 +884,10 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'labelSmall': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1116,15 +895,13 @@ class $TextTheme implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [TextTheme.new] constructor

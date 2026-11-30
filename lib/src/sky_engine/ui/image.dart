@@ -246,26 +246,18 @@ class $FilterQuality implements $Instance {
   /// Compile-time class declaration of [$FilterQuality]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['none', 'low', 'medium', 'high'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'none': $FilterQuality.wrap(FilterQuality.none),
     'low': $FilterQuality.wrap(FilterQuality.low),

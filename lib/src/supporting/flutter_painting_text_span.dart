@@ -69,50 +69,42 @@ class $TextSpan implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/painting/inline_span.dart',
           'InlineSpan',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/painting/inline_span.dart',
             'InlineSpan',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/hit_test.dart',
             'HitTestTarget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/services/mouse_tracking.dart',
             'MouseTrackerAnnotation',
           ),
-          [],
         ),
       ],
     ),
@@ -124,12 +116,11 @@ class $TextSpan implements $Instance {
             BridgeParameter(
               'text',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'children',
               BridgeTypeAnnotation(
@@ -140,7 +131,6 @@ class $TextSpan implements $Instance {
                         'package:flutter/src/painting/inline_span.dart',
                         'InlineSpan',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -148,7 +138,6 @@ class $TextSpan implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -157,13 +146,11 @@ class $TextSpan implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'recognizer',
               BridgeTypeAnnotation(
@@ -172,13 +159,11 @@ class $TextSpan implements $Instance {
                     'package:flutter/src/gestures/recognizer.dart',
                     'GestureRecognizer',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'mouseCursor',
               BridgeTypeAnnotation(
@@ -187,13 +172,11 @@ class $TextSpan implements $Instance {
                     'package:flutter/src/services/mouse_cursor.dart',
                     'MouseCursor',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onEnter',
               BridgeTypeAnnotation(
@@ -211,20 +194,17 @@ class $TextSpan implements $Instance {
                               'package:flutter/src/gestures/events.dart',
                               'PointerEnterEvent',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onExit',
               BridgeTypeAnnotation(
@@ -242,67 +222,57 @@ class $TextSpan implements $Instance {
                               'package:flutter/src/gestures/events.dart',
                               'PointerExitEvent',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'semanticsLabel',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'semanticsIdentifier',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'locale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'spellOut',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'handleEvent': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'event',
@@ -312,12 +282,10 @@ class $TextSpan implements $Instance {
                     'package:flutter/src/gestures/events.dart',
                     'PointerEvent',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'entry',
               BridgeTypeAnnotation(
@@ -333,7 +301,6 @@ class $TextSpan implements $Instance {
                           'package:flutter/src/gestures/hit_test.dart',
                           'HitTestTarget',
                         ),
-                        [],
                       ),
                     ),
                   ],
@@ -344,17 +311,13 @@ class $TextSpan implements $Instance {
           ],
         ),
       ),
-
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'debugDescribeChildren': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -365,13 +328,10 @@ class $TextSpan implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsNode',
                   ),
-                  [],
                 ),
               ),
             ]),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -379,23 +339,18 @@ class $TextSpan implements $Instance {
       'validForMouseTracker': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'text': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'children': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
@@ -405,15 +360,12 @@ class $TextSpan implements $Instance {
                   'package:flutter/src/painting/inline_span.dart',
                   'InlineSpan',
                 ),
-                [],
               ),
             ),
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'recognizer': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -421,15 +373,13 @@ class $TextSpan implements $Instance {
               'package:flutter/src/gestures/recognizer.dart',
               'GestureRecognizer',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [TextSpan.new] constructor
@@ -468,8 +418,8 @@ class $TextSpan implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg5OrNull! as EvalCallable,
-                  "void Function(PointerEnterEvent);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(PointerEnterEvent);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative1.PointerEnterEvent event) {
                     _callable.call(
                       runtime,
@@ -496,8 +446,8 @@ class $TextSpan implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg6OrNull! as EvalCallable,
-                  "void Function(PointerExitEvent);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(PointerExitEvent);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative1.PointerExitEvent event) {
                     _callable.call(
                       runtime,

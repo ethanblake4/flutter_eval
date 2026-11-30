@@ -78,7 +78,6 @@ class $ScaffoldFeatureController<T extends Widget, U> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       generics: {
         'T': BridgeGenericParam(
           $extends: BridgeTypeRef(
@@ -86,20 +85,14 @@ class $ScaffoldFeatureController<T extends Widget, U> implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
         ),
         'U': BridgeGenericParam(),
       },
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -155,13 +148,8 @@ class $ScaffoldGeometry implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -212,7 +200,6 @@ class $ScaffoldState implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/widgets/framework.dart', 'State'),
@@ -223,7 +210,6 @@ class $ScaffoldState implements $Instance {
                   'package:flutter/src/material/scaffold.dart',
                   'Scaffold',
                 ),
-                [],
               ),
             ),
           ],
@@ -233,7 +219,6 @@ class $ScaffoldState implements $Instance {
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -247,7 +232,6 @@ class $ScaffoldState implements $Instance {
                   'package:flutter/src/material/scaffold.dart',
                   'Scaffold',
                 ),
-                [],
               ),
             ),
           ],
@@ -257,7 +241,6 @@ class $ScaffoldState implements $Instance {
             'package:flutter/src/scheduler/ticker.dart',
             'TickerProvider',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -271,7 +254,6 @@ class $ScaffoldState implements $Instance {
                   'package:flutter/src/material/scaffold.dart',
                   'Scaffold',
                 ),
-                [],
               ),
             ),
           ],
@@ -281,18 +263,12 @@ class $ScaffoldState implements $Instance {
             'package:flutter/src/widgets/binding.dart',
             'WidgetsBindingObserver',
           ),
-          [],
         ),
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

@@ -59,22 +59,15 @@ class $MethodCodec implements $Instance {
     BridgeClassType($type, isAbstract: true),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       'encodeMethodCall': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'ByteData'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'ByteData')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'methodCall',
@@ -84,17 +77,14 @@ class $MethodCodec implements $Instance {
                     'package:flutter/src/services/message_codec.dart',
                     'MethodCall',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'decodeMethodCall': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -103,113 +93,90 @@ class $MethodCodec implements $Instance {
                 'package:flutter/src/services/message_codec.dart',
                 'MethodCall',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'methodCall',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:typed_data', 'ByteData'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'ByteData')),
                 nullable: true,
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'decodeEnvelope': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.dynamic)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'envelope',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:typed_data', 'ByteData'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'ByteData')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'encodeSuccessEnvelope': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'ByteData'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'ByteData')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'result',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'encodeErrorEnvelope': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'ByteData'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:typed_data', 'ByteData')),
           ),
           namedParams: [
             BridgeParameter(
               'code',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
-
             BridgeParameter(
               'message',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'details',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-
         isAbstract: true,
       ),
     },
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

@@ -77,13 +77,8 @@ class $FocusAttachment implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -145,32 +140,18 @@ class $UnfocusDisposition implements $Instance {
   /// Compile-time class declaration of [$UnfocusDisposition]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['scope', 'previouslyFocusedChild'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/widgets/focus_manager.dart',
-                  'UnfocusDisposition',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'scope': $UnfocusDisposition.wrap(UnfocusDisposition.scope),
     'previouslyFocusedChild': $UnfocusDisposition.wrap(

@@ -99,43 +99,36 @@ class $MaterialApp implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatefulWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatefulWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -152,13 +145,11 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'navigatorKey',
               BridgeTypeAnnotation(
@@ -174,7 +165,6 @@ class $MaterialApp implements $Instance {
                           'package:flutter/src/widgets/navigator.dart',
                           'NavigatorState',
                         ),
-                        [],
                       ),
                     ),
                   ],
@@ -183,7 +173,6 @@ class $MaterialApp implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'scaffoldMessengerKey',
               BridgeTypeAnnotation(
@@ -199,7 +188,6 @@ class $MaterialApp implements $Instance {
                           'package:flutter/src/material/scaffold.dart',
                           'ScaffoldMessengerState',
                         ),
-                        [],
                       ),
                     ),
                   ],
@@ -208,7 +196,6 @@ class $MaterialApp implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'home',
               BridgeTypeAnnotation(
@@ -217,19 +204,17 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'routes',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                   BridgeTypeAnnotation(
                     BridgeTypeRef.genericFunction(
@@ -240,7 +225,6 @@ class $MaterialApp implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                         ),
                         params: [
@@ -252,13 +236,11 @@ class $MaterialApp implements $Instance {
                                   'package:flutter/src/widgets/framework.dart',
                                   'BuildContext',
                                 ),
-                                [],
                               ),
                             ),
                             false,
                           ),
                         ],
-                        namedParams: [],
                       ),
                     ),
                   ),
@@ -267,16 +249,14 @@ class $MaterialApp implements $Instance {
               true,
               defaultValueSource: "const <String, WidgetBuilder>{}",
             ),
-
             BridgeParameter(
               'initialRoute',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onGenerateRoute',
               BridgeTypeAnnotation(
@@ -305,20 +285,17 @@ class $MaterialApp implements $Instance {
                               'package:flutter/src/widgets/navigator.dart',
                               'RouteSettings',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onGenerateInitialRoutes',
               BridgeTypeAnnotation(
@@ -345,22 +322,17 @@ class $MaterialApp implements $Instance {
                       BridgeParameter(
                         'initialRoute',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'String'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onUnknownRoute',
               BridgeTypeAnnotation(
@@ -389,27 +361,24 @@ class $MaterialApp implements $Instance {
                               'package:flutter/src/widgets/navigator.dart',
                               'RouteSettings',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onNavigationNotification',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -420,20 +389,17 @@ class $MaterialApp implements $Instance {
                               'package:flutter/src/widgets/navigator.dart',
                               'NavigationNotification',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'navigatorObservers',
               BridgeTypeAnnotation(
@@ -444,7 +410,6 @@ class $MaterialApp implements $Instance {
                         'package:flutter/src/widgets/navigator.dart',
                         'NavigatorObserver',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -452,7 +417,6 @@ class $MaterialApp implements $Instance {
               true,
               defaultValueSource: "const <NavigatorObserver>[]",
             ),
-
             BridgeParameter(
               'builder',
               BridgeTypeAnnotation(
@@ -464,7 +428,6 @@ class $MaterialApp implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -476,12 +439,10 @@ class $MaterialApp implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -490,38 +451,34 @@ class $MaterialApp implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'title',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
               defaultValueSource: "''",
             ),
-
             BridgeParameter(
               'onGenerateTitle',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                     ),
                     params: [
                       BridgeParameter(
@@ -532,29 +489,25 @@ class $MaterialApp implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'theme',
               BridgeTypeAnnotation(
@@ -563,13 +516,11 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'ThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'darkTheme',
               BridgeTypeAnnotation(
@@ -578,13 +529,11 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'ThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'highContrastTheme',
               BridgeTypeAnnotation(
@@ -593,13 +542,11 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'ThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'highContrastDarkTheme',
               BridgeTypeAnnotation(
@@ -608,13 +555,11 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'ThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'themeMode',
               BridgeTypeAnnotation(
@@ -623,23 +568,20 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/material/app.dart',
                     'ThemeMode',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
               defaultValueSource: "ThemeMode.system",
             ),
-
             BridgeParameter(
               'themeAnimationDuration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
               ),
               true,
               defaultValueSource: "kThemeAnimationDuration",
             ),
-
             BridgeParameter(
               'themeAnimationCurve',
               BridgeTypeAnnotation(
@@ -648,22 +590,19 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/animation/curves.dart',
                     'Curve',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Curves.linear",
             ),
-
             BridgeParameter(
               'locale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'localizationsDelegates',
               BridgeTypeAnnotation(
@@ -682,14 +621,13 @@ class $MaterialApp implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'localeListResolutionCallback',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                       nullable: true,
                     ),
                     params: [
@@ -700,7 +638,6 @@ class $MaterialApp implements $Instance {
                             BridgeTypeAnnotation(
                               BridgeTypeRef(
                                 BridgeTypeSpec('dart:ui', 'Locale'),
-                                [],
                               ),
                             ),
                           ]),
@@ -708,7 +645,6 @@ class $MaterialApp implements $Instance {
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'supportedLocales',
                         BridgeTypeAnnotation(
@@ -718,7 +654,6 @@ class $MaterialApp implements $Instance {
                               BridgeTypeAnnotation(
                                 BridgeTypeRef(
                                   BridgeTypeSpec('dart:ui', 'Locale'),
-                                  [],
                                 ),
                               ),
                             ],
@@ -727,36 +662,30 @@ class $MaterialApp implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'localeResolutionCallback',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                       nullable: true,
                     ),
                     params: [
                       BridgeParameter(
                         'locale',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:ui', 'Locale'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                           nullable: true,
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'supportedLocales',
                         BridgeTypeAnnotation(
@@ -766,7 +695,6 @@ class $MaterialApp implements $Instance {
                               BridgeTypeAnnotation(
                                 BridgeTypeRef(
                                   BridgeTypeSpec('dart:ui', 'Locale'),
-                                  [],
                                 ),
                               ),
                             ],
@@ -775,81 +703,72 @@ class $MaterialApp implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'supportedLocales',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                   ),
                 ]),
               ),
               true,
               defaultValueSource: "const <Locale>[Locale('en', 'US')]",
             ),
-
             BridgeParameter(
               'debugShowMaterialGrid',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'showPerformanceOverlay',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'checkerboardRasterCacheImages',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'checkerboardOffscreenLayers',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'showSemanticsDebugger',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'debugShowCheckedModeBanner',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'shortcuts',
               BridgeTypeAnnotation(
@@ -860,7 +779,6 @@ class $MaterialApp implements $Instance {
                         'package:flutter/src/widgets/shortcuts.dart',
                         'ShortcutActivator',
                       ),
-                      [],
                     ),
                   ),
                   BridgeTypeAnnotation(
@@ -869,7 +787,6 @@ class $MaterialApp implements $Instance {
                         'package:flutter/src/widgets/actions.dart',
                         'Intent',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -877,13 +794,12 @@ class $MaterialApp implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'actions',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type')),
                   ),
                   BridgeTypeAnnotation(
                     BridgeTypeRef(
@@ -898,7 +814,6 @@ class $MaterialApp implements $Instance {
                               'package:flutter/src/widgets/actions.dart',
                               'Intent',
                             ),
-                            [],
                           ),
                         ),
                       ],
@@ -909,16 +824,14 @@ class $MaterialApp implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'restorationScopeId',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollBehavior',
               BridgeTypeAnnotation(
@@ -927,22 +840,19 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/widgets/scroll_configuration.dart',
                     'ScrollBehavior',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'useInheritedMediaQuery',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'themeAnimationStyle',
               BridgeTypeAnnotation(
@@ -951,18 +861,14 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/animation/animation_style.dart',
                     'AnimationStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'router': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -975,13 +881,11 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scaffoldMessengerKey',
               BridgeTypeAnnotation(
@@ -997,7 +901,6 @@ class $MaterialApp implements $Instance {
                           'package:flutter/src/material/scaffold.dart',
                           'ScaffoldMessengerState',
                         ),
-                        [],
                       ),
                     ),
                   ],
@@ -1006,7 +909,6 @@ class $MaterialApp implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'routeInformationProvider',
               BridgeTypeAnnotation(
@@ -1015,13 +917,11 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/widgets/router.dart',
                     'RouteInformationProvider',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'routeInformationParser',
               BridgeTypeAnnotation(
@@ -1032,7 +932,7 @@ class $MaterialApp implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                     ),
                   ],
                 ),
@@ -1040,7 +940,6 @@ class $MaterialApp implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'routerDelegate',
               BridgeTypeAnnotation(
@@ -1051,7 +950,7 @@ class $MaterialApp implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                     ),
                   ],
                 ),
@@ -1059,7 +958,6 @@ class $MaterialApp implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'routerConfig',
               BridgeTypeAnnotation(
@@ -1070,7 +968,7 @@ class $MaterialApp implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                     ),
                   ],
                 ),
@@ -1078,7 +976,6 @@ class $MaterialApp implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'backButtonDispatcher',
               BridgeTypeAnnotation(
@@ -1087,13 +984,11 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/widgets/router.dart',
                     'BackButtonDispatcher',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'builder',
               BridgeTypeAnnotation(
@@ -1105,7 +1000,6 @@ class $MaterialApp implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -1117,12 +1011,10 @@ class $MaterialApp implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -1131,37 +1023,33 @@ class $MaterialApp implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'title',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onGenerateTitle',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                     ),
                     params: [
                       BridgeParameter(
@@ -1172,27 +1060,24 @@ class $MaterialApp implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onNavigationNotification',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -1203,29 +1088,25 @@ class $MaterialApp implements $Instance {
                               'package:flutter/src/widgets/navigator.dart',
                               'NavigationNotification',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'theme',
               BridgeTypeAnnotation(
@@ -1234,13 +1115,11 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'ThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'darkTheme',
               BridgeTypeAnnotation(
@@ -1249,13 +1128,11 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'ThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'highContrastTheme',
               BridgeTypeAnnotation(
@@ -1264,13 +1141,11 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'ThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'highContrastDarkTheme',
               BridgeTypeAnnotation(
@@ -1279,13 +1154,11 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'ThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'themeMode',
               BridgeTypeAnnotation(
@@ -1294,23 +1167,20 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/material/app.dart',
                     'ThemeMode',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
               defaultValueSource: "ThemeMode.system",
             ),
-
             BridgeParameter(
               'themeAnimationDuration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
               ),
               true,
               defaultValueSource: "kThemeAnimationDuration",
             ),
-
             BridgeParameter(
               'themeAnimationCurve',
               BridgeTypeAnnotation(
@@ -1319,22 +1189,19 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/animation/curves.dart',
                     'Curve',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Curves.linear",
             ),
-
             BridgeParameter(
               'locale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'localizationsDelegates',
               BridgeTypeAnnotation(
@@ -1353,14 +1220,13 @@ class $MaterialApp implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'localeListResolutionCallback',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                       nullable: true,
                     ),
                     params: [
@@ -1371,7 +1237,6 @@ class $MaterialApp implements $Instance {
                             BridgeTypeAnnotation(
                               BridgeTypeRef(
                                 BridgeTypeSpec('dart:ui', 'Locale'),
-                                [],
                               ),
                             ),
                           ]),
@@ -1379,7 +1244,6 @@ class $MaterialApp implements $Instance {
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'supportedLocales',
                         BridgeTypeAnnotation(
@@ -1389,7 +1253,6 @@ class $MaterialApp implements $Instance {
                               BridgeTypeAnnotation(
                                 BridgeTypeRef(
                                   BridgeTypeSpec('dart:ui', 'Locale'),
-                                  [],
                                 ),
                               ),
                             ],
@@ -1398,36 +1261,30 @@ class $MaterialApp implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'localeResolutionCallback',
               BridgeTypeAnnotation(
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                       nullable: true,
                     ),
                     params: [
                       BridgeParameter(
                         'locale',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:ui', 'Locale'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                           nullable: true,
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'supportedLocales',
                         BridgeTypeAnnotation(
@@ -1437,7 +1294,6 @@ class $MaterialApp implements $Instance {
                               BridgeTypeAnnotation(
                                 BridgeTypeRef(
                                   BridgeTypeSpec('dart:ui', 'Locale'),
-                                  [],
                                 ),
                               ),
                             ],
@@ -1446,81 +1302,72 @@ class $MaterialApp implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'supportedLocales',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                   ),
                 ]),
               ),
               true,
               defaultValueSource: "const <Locale>[Locale('en', 'US')]",
             ),
-
             BridgeParameter(
               'debugShowMaterialGrid',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'showPerformanceOverlay',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'checkerboardRasterCacheImages',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'checkerboardOffscreenLayers',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'showSemanticsDebugger',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'debugShowCheckedModeBanner',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'shortcuts',
               BridgeTypeAnnotation(
@@ -1531,7 +1378,6 @@ class $MaterialApp implements $Instance {
                         'package:flutter/src/widgets/shortcuts.dart',
                         'ShortcutActivator',
                       ),
-                      [],
                     ),
                   ),
                   BridgeTypeAnnotation(
@@ -1540,7 +1386,6 @@ class $MaterialApp implements $Instance {
                         'package:flutter/src/widgets/actions.dart',
                         'Intent',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -1548,13 +1393,12 @@ class $MaterialApp implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'actions',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type')),
                   ),
                   BridgeTypeAnnotation(
                     BridgeTypeRef(
@@ -1569,7 +1413,6 @@ class $MaterialApp implements $Instance {
                               'package:flutter/src/widgets/actions.dart',
                               'Intent',
                             ),
-                            [],
                           ),
                         ),
                       ],
@@ -1580,16 +1423,14 @@ class $MaterialApp implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'restorationScopeId',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollBehavior',
               BridgeTypeAnnotation(
@@ -1598,22 +1439,19 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/widgets/scroll_configuration.dart',
                     'ScrollBehavior',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'useInheritedMediaQuery',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'themeAnimationStyle',
               BridgeTypeAnnotation(
@@ -1622,19 +1460,15 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/animation/animation_style.dart',
                     'AnimationStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createState': BridgeMethodDef(
         BridgeFunctionDef(
@@ -1644,24 +1478,11 @@ class $MaterialApp implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'State',
               ),
-              [
-                BridgeTypeAnnotation(
-                  BridgeTypeRef(
-                    BridgeTypeSpec(
-                      'package:flutter/src/material/app.dart',
-                      'MaterialApp',
-                    ),
-                    [],
-                  ),
-                ),
-              ],
+              [BridgeTypeAnnotation($type)],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'createMaterialHeroController': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1670,18 +1491,12 @@ class $MaterialApp implements $Instance {
                 'package:flutter/src/widgets/heroes.dart',
                 'HeroController',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isStatic: true,
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'navigatorKey': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -1697,16 +1512,13 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/widgets/navigator.dart',
                     'NavigatorState',
                   ),
-                  [],
                 ),
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'scaffoldMessengerKey': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1721,16 +1533,13 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/material/scaffold.dart',
                     'ScaffoldMessengerState',
                   ),
-                  [],
                 ),
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'home': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1738,18 +1547,15 @@ class $MaterialApp implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'routes': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
             ),
             BridgeTypeAnnotation(
               BridgeTypeRef.genericFunction(
@@ -1760,7 +1566,6 @@ class $MaterialApp implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'Widget',
                       ),
-                      [],
                     ),
                   ),
                   params: [
@@ -1772,30 +1577,24 @@ class $MaterialApp implements $Instance {
                             'package:flutter/src/widgets/framework.dart',
                             'BuildContext',
                           ),
-                          [],
                         ),
                       ),
                       false,
                     ),
                   ],
-                  namedParams: [],
                 ),
               ),
             ),
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'initialRoute': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onGenerateRoute': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1819,20 +1618,16 @@ class $MaterialApp implements $Instance {
                         'package:flutter/src/widgets/navigator.dart',
                         'RouteSettings',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onGenerateInitialRoutes': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1854,19 +1649,16 @@ class $MaterialApp implements $Instance {
                 BridgeParameter(
                   'initialRoute',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onUnknownRoute': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1890,26 +1682,22 @@ class $MaterialApp implements $Instance {
                         'package:flutter/src/widgets/navigator.dart',
                         'RouteSettings',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onNavigationNotification': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               params: [
                 BridgeParameter(
@@ -1920,20 +1708,16 @@ class $MaterialApp implements $Instance {
                         'package:flutter/src/widgets/navigator.dart',
                         'NavigationNotification',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'navigatorObservers': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
@@ -1943,15 +1727,12 @@ class $MaterialApp implements $Instance {
                   'package:flutter/src/widgets/navigator.dart',
                   'NavigatorObserver',
                 ),
-                [],
               ),
             ),
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'routeInformationProvider': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1959,13 +1740,10 @@ class $MaterialApp implements $Instance {
               'package:flutter/src/widgets/router.dart',
               'RouteInformationProvider',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'routeInformationParser': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1975,15 +1753,13 @@ class $MaterialApp implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'routerDelegate': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1993,15 +1769,13 @@ class $MaterialApp implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'backButtonDispatcher': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2009,13 +1783,10 @@ class $MaterialApp implements $Instance {
               'package:flutter/src/widgets/router.dart',
               'BackButtonDispatcher',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'routerConfig': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2025,15 +1796,13 @@ class $MaterialApp implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'builder': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2044,7 +1813,6 @@ class $MaterialApp implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               params: [
@@ -2056,12 +1824,10 @@ class $MaterialApp implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'BuildContext',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'child',
                   BridgeTypeAnnotation(
@@ -2070,35 +1836,29 @@ class $MaterialApp implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'Widget',
                       ),
-                      [],
                     ),
                     nullable: true,
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'title': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onGenerateTitle': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               params: [
                 BridgeParameter(
@@ -2109,20 +1869,16 @@ class $MaterialApp implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'BuildContext',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'theme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2130,13 +1886,10 @@ class $MaterialApp implements $Instance {
               'package:flutter/src/material/theme_data.dart',
               'ThemeData',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'darkTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2144,13 +1897,10 @@ class $MaterialApp implements $Instance {
               'package:flutter/src/material/theme_data.dart',
               'ThemeData',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'highContrastTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2158,13 +1908,10 @@ class $MaterialApp implements $Instance {
               'package:flutter/src/material/theme_data.dart',
               'ThemeData',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'highContrastDarkTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2172,13 +1919,10 @@ class $MaterialApp implements $Instance {
               'package:flutter/src/material/theme_data.dart',
               'ThemeData',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'themeMode': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2186,20 +1930,15 @@ class $MaterialApp implements $Instance {
               'package:flutter/src/material/app.dart',
               'ThemeMode',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'themeAnimationDuration': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
         ),
-        isStatic: false,
       ),
-
       'themeAnimationCurve': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2207,28 +1946,21 @@ class $MaterialApp implements $Instance {
               'package:flutter/src/animation/curves.dart',
               'Curve',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'color': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'locale': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'localizationsDelegates': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
@@ -2244,15 +1976,13 @@ class $MaterialApp implements $Instance {
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'localeListResolutionCallback': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                 nullable: true,
               ),
               params: [
@@ -2261,118 +1991,98 @@ class $MaterialApp implements $Instance {
                   BridgeTypeAnnotation(
                     BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                       BridgeTypeAnnotation(
-                        BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                        BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                       ),
                     ]),
                     nullable: true,
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'supportedLocales',
                   BridgeTypeAnnotation(
                     BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
                       BridgeTypeAnnotation(
-                        BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                        BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                       ),
                     ]),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'localeResolutionCallback': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                 nullable: true,
               ),
               params: [
                 BridgeParameter(
                   'locale',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                     nullable: true,
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'supportedLocales',
                   BridgeTypeAnnotation(
                     BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
                       BridgeTypeAnnotation(
-                        BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                        BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                       ),
                     ]),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'supportedLocales': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
             ),
           ]),
         ),
-        isStatic: false,
       ),
-
       'showPerformanceOverlay': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'checkerboardRasterCacheImages': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'checkerboardOffscreenLayers': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'showSemanticsDebugger': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'debugShowCheckedModeBanner': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'shortcuts': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
@@ -2382,7 +2092,6 @@ class $MaterialApp implements $Instance {
                   'package:flutter/src/widgets/shortcuts.dart',
                   'ShortcutActivator',
                 ),
-                [],
               ),
             ),
             BridgeTypeAnnotation(
@@ -2391,20 +2100,17 @@ class $MaterialApp implements $Instance {
                   'package:flutter/src/widgets/actions.dart',
                   'Intent',
                 ),
-                [],
               ),
             ),
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'actions': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type')),
             ),
             BridgeTypeAnnotation(
               BridgeTypeRef(
@@ -2419,7 +2125,6 @@ class $MaterialApp implements $Instance {
                         'package:flutter/src/widgets/actions.dart',
                         'Intent',
                       ),
-                      [],
                     ),
                   ),
                 ],
@@ -2428,17 +2133,13 @@ class $MaterialApp implements $Instance {
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'restorationScopeId': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'scrollBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2446,27 +2147,20 @@ class $MaterialApp implements $Instance {
               'package:flutter/src/widgets/scroll_configuration.dart',
               'ScrollBehavior',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'debugShowMaterialGrid': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'useInheritedMediaQuery': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'themeAnimationStyle': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2474,15 +2168,13 @@ class $MaterialApp implements $Instance {
               'package:flutter/src/animation/animation_style.dart',
               'AnimationStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [MaterialApp.new] constructor
@@ -2550,8 +2242,8 @@ class $MaterialApp implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg6OrNull! as EvalCallable,
-                  "Route<dynamic>? Function(RouteSettings);export=false" +
-                      ";types=$_callbackType0",
+                  "Route<dynamic>? Function(RouteSettings);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative1.RouteSettings settings) {
                     return _callable
                             .call(
@@ -2578,8 +2270,8 @@ class $MaterialApp implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg7OrNull! as EvalCallable,
-                  "List<Route<dynamic>> Function(String);export=false" +
-                      ";types=$_callbackType0",
+                  "List<Route<dynamic>> Function(String);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (String initialRoute) {
                     return _callable
                             .call(runtime, null, $String(initialRoute), null, 1)
@@ -2599,8 +2291,8 @@ class $MaterialApp implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg8OrNull! as EvalCallable,
-                  "Route<dynamic>? Function(RouteSettings);export=false" +
-                      ";types=$_callbackType0",
+                  "Route<dynamic>? Function(RouteSettings);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative1.RouteSettings settings) {
                     return _callable
                             .call(
@@ -2630,8 +2322,8 @@ class $MaterialApp implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg9OrNull! as EvalCallable,
-                  "bool Function(NavigationNotification);export=false" +
-                      ";types=$_callbackType0",
+                  "bool Function(NavigationNotification);export=false"
+                  ";types=$_callbackType0",
                   (_callable) =>
                       (bindgenNative1.NavigationNotification notification) {
                         return _callable
@@ -2675,8 +2367,8 @@ class $MaterialApp implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg11OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Widget?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "Widget Function(BuildContext, Widget?);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -2717,8 +2409,8 @@ class $MaterialApp implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg13OrNull! as EvalCallable,
-                  "String Function(BuildContext);export=false" +
-                      ";types=$_callbackType0",
+                  "String Function(BuildContext);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.BuildContext context) {
                     return _callable
                             .call(
@@ -2770,8 +2462,8 @@ class $MaterialApp implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg24OrNull! as EvalCallable,
-                  "Locale? Function(List<Locale>?, Iterable<Locale>);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "Locale? Function(List<Locale>?, Iterable<Locale>);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (
                         List<Locale>? locales,
@@ -2838,8 +2530,8 @@ class $MaterialApp implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg25OrNull! as EvalCallable,
-                  "Locale? Function(Locale?, Iterable<Locale>);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "Locale? Function(Locale?, Iterable<Locale>);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (Locale? locale, Iterable<Locale> supportedLocales) {
                         return _callable
@@ -2991,8 +2683,8 @@ class $MaterialApp implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg7OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Widget?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "Widget Function(BuildContext, Widget?);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -3033,8 +2725,8 @@ class $MaterialApp implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg9OrNull! as EvalCallable,
-                  "String Function(BuildContext);export=false" +
-                      ";types=$_callbackType0",
+                  "String Function(BuildContext);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.BuildContext context) {
                     return _callable
                             .call(
@@ -3064,8 +2756,8 @@ class $MaterialApp implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg10OrNull! as EvalCallable,
-                  "bool Function(NavigationNotification);export=false" +
-                      ";types=$_callbackType0",
+                  "bool Function(NavigationNotification);export=false"
+                  ";types=$_callbackType0",
                   (_callable) =>
                       (bindgenNative1.NavigationNotification notification) {
                         return _callable
@@ -3118,8 +2810,8 @@ class $MaterialApp implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg21OrNull! as EvalCallable,
-                  "Locale? Function(List<Locale>?, Iterable<Locale>);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "Locale? Function(List<Locale>?, Iterable<Locale>);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (
                         List<Locale>? locales,
@@ -3186,8 +2878,8 @@ class $MaterialApp implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg22OrNull! as EvalCallable,
-                  "Locale? Function(Locale?, Iterable<Locale>);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "Locale? Function(Locale?, Iterable<Locale>);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (Locale? locale, Iterable<Locale> supportedLocales) {
                         return _callable

@@ -124,36 +124,30 @@ class $StatelessWidget implements StatelessWidget, $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec('package:flutter/src/widgets/framework.dart', 'Widget'),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {
       '': BridgeConstructorDef(
@@ -168,19 +162,15 @@ class $StatelessWidget implements StatelessWidget, $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createElement': BridgeMethodDef(
         BridgeFunctionDef(
@@ -190,19 +180,13 @@ class $StatelessWidget implements StatelessWidget, $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'StatelessElement',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -325,36 +309,30 @@ class $StatefulWidget implements StatefulWidget, $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec('package:flutter/src/widgets/framework.dart', 'Widget'),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {
       '': BridgeConstructorDef(
@@ -369,19 +347,15 @@ class $StatefulWidget implements StatefulWidget, $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createElement': BridgeMethodDef(
         BridgeFunctionDef(
@@ -391,19 +365,13 @@ class $StatefulWidget implements StatefulWidget, $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'StatefulElement',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -526,8 +494,15 @@ class $State<T extends StatefulWidget> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
+      $implements: [
+        BridgeTypeRef(
+          BridgeTypeSpec(
+            'package:flutter/src/foundation/diagnostics.dart',
+            'Diagnosticable',
+          ),
+        ),
+      ],
       isAbstract: true,
-
       generics: {
         'T': BridgeGenericParam(
           $extends: BridgeTypeRef(
@@ -535,37 +510,19 @@ class $State<T extends StatefulWidget> implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'StatefulWidget',
             ),
-            [],
           ),
         ),
       },
-
-      $implements: [
-        BridgeTypeRef(
-          BridgeTypeSpec(
-            'package:flutter/src/foundation/diagnostics.dart',
-            'Diagnosticable',
-          ),
-          [],
-        ),
-      ],
     ),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -575,7 +532,6 @@ class $State<T extends StatefulWidget> implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -588,11 +544,8 @@ class $State<T extends StatefulWidget> implements $Instance {
       'widget': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T')),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'context': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -601,28 +554,20 @@ class $State<T extends StatefulWidget> implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'BuildContext',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'mounted': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -714,8 +659,15 @@ class $GlobalKey<T extends State<StatefulWidget>> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
+      $extends: BridgeTypeRef(
+        BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'Key'),
+      ),
+      $implements: [
+        BridgeTypeRef(
+          BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'Key'),
+        ),
+      ],
       isAbstract: true,
-
       generics: {
         'T': BridgeGenericParam(
           $extends: BridgeTypeRef(
@@ -730,25 +682,12 @@ class $GlobalKey<T extends State<StatefulWidget>> implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'StatefulWidget',
                   ),
-                  [],
                 ),
               ),
             ],
           ),
         ),
       },
-
-      $extends: BridgeTypeRef(
-        BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'Key'),
-        [],
-      ),
-
-      $implements: [
-        BridgeTypeRef(
-          BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'Key'),
-          [],
-        ),
-      ],
     ),
     constructors: {
       '': BridgeConstructorDef(
@@ -758,28 +697,19 @@ class $GlobalKey<T extends State<StatefulWidget>> implements $Instance {
             BridgeParameter(
               'debugLabel',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
-
       'constructor': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
-    methods: {},
     getters: {
       'currentContext': BridgeMethodDef(
         BridgeFunctionDef(
@@ -789,15 +719,11 @@ class $GlobalKey<T extends State<StatefulWidget>> implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'BuildContext',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'currentWidget': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -806,27 +732,19 @@ class $GlobalKey<T extends State<StatefulWidget>> implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'currentState': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [GlobalKey.new] constructor
@@ -916,32 +834,27 @@ class $Widget implements Widget, $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/foundation/diagnostics.dart',
           'DiagnosticableTree',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {
       '': BridgeConstructorDef(
@@ -956,34 +869,26 @@ class $Widget implements Widget, $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -993,7 +898,6 @@ class $Widget implements Widget, $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1001,63 +905,31 @@ class $Widget implements Widget, $Instance {
           ],
         ),
       ),
-
       'canUpdate': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
-            BridgeParameter(
-              'oldWidget',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/framework.dart',
-                    'Widget',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'newWidget',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/framework.dart',
-                    'Widget',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('oldWidget', BridgeTypeAnnotation($type), false),
+            BridgeParameter('newWidget', BridgeTypeAnnotation($type), false),
           ],
         ),
-
         isStatic: true,
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'key': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
             BridgeTypeSpec('package:flutter/src/foundation/key.dart', 'Key'),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Widget.canUpdate] method
@@ -1208,15 +1080,9 @@ class $BuildContext implements BuildContext, $Instance {
     BridgeClassType($type, isAbstract: true),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       'findRenderObject': BridgeMethodDef(
         BridgeFunctionDef(
@@ -1226,17 +1092,12 @@ class $BuildContext implements BuildContext, $Instance {
                 'package:flutter/src/rendering/object.dart',
                 'RenderObject',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'dependOnInheritedElement': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1245,19 +1106,8 @@ class $BuildContext implements BuildContext, $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'InheritedWidget',
               ),
-              [],
             ),
           ),
-          namedParams: [
-            BridgeParameter(
-              'aspect',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'ancestor',
@@ -1267,49 +1117,53 @@ class $BuildContext implements BuildContext, $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'InheritedElement',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
-        ),
-
-        isAbstract: true,
-      ),
-
-      'dependOnInheritedWidgetOfExactType': BridgeMethodDef(
-        BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/widgets/framework.dart',
-                  'InheritedWidget',
-                ),
-                [],
-              ),
-            ),
-          },
-          returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
           namedParams: [
             BridgeParameter(
               'aspect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
+      'dependOnInheritedWidgetOfExactType': BridgeMethodDef(
+        BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(
+                BridgeTypeSpec(
+                  'package:flutter/src/widgets/framework.dart',
+                  'InheritedWidget',
+                ),
+              ),
+            ),
+          },
+          namedParams: [
+            BridgeParameter(
+              'aspect',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
+        ),
+        isAbstract: true,
+      ),
       'getInheritedWidgetOfExactType': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
           generics: {
             'T': BridgeGenericParam(
               $extends: BridgeTypeRef(
@@ -1317,50 +1171,39 @@ class $BuildContext implements BuildContext, $Instance {
                   'package:flutter/src/widgets/framework.dart',
                   'InheritedWidget',
                 ),
-                [],
               ),
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'getElementForInheritedWidgetOfExactType': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {
-            'T': BridgeGenericParam(
-              $extends: BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/widgets/framework.dart',
-                  'InheritedWidget',
-                ),
-                [],
-              ),
-            ),
-          },
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(
               BridgeTypeSpec(
                 'package:flutter/src/widgets/framework.dart',
                 'InheritedElement',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
+          generics: {
+            'T': BridgeGenericParam(
+              $extends: BridgeTypeRef(
+                BridgeTypeSpec(
+                  'package:flutter/src/widgets/framework.dart',
+                  'InheritedWidget',
+                ),
+              ),
+            ),
+          },
         ),
-
         isAbstract: true,
       ),
-
       'findAncestorWidgetOfExactType': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
           generics: {
             'T': BridgeGenericParam(
               $extends: BridgeTypeRef(
@@ -1368,20 +1211,15 @@ class $BuildContext implements BuildContext, $Instance {
                   'package:flutter/src/widgets/framework.dart',
                   'Widget',
                 ),
-                [],
               ),
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'findAncestorStateOfType': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
           generics: {
             'T': BridgeGenericParam(
               $extends: BridgeTypeRef(
@@ -1396,23 +1234,18 @@ class $BuildContext implements BuildContext, $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'StatefulWidget',
                       ),
-                      [],
                     ),
                   ),
                 ],
               ),
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'findRootAncestorStateOfType': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
           generics: {
             'T': BridgeGenericParam(
               $extends: BridgeTypeRef(
@@ -1427,23 +1260,18 @@ class $BuildContext implements BuildContext, $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'StatefulWidget',
                       ),
-                      [],
                     ),
                   ),
                 ],
               ),
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'findAncestorRenderObjectOfType': BridgeMethodDef(
         BridgeFunctionDef(
+          returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
           generics: {
             'T': BridgeGenericParam(
               $extends: BridgeTypeRef(
@@ -1451,22 +1279,15 @@ class $BuildContext implements BuildContext, $Instance {
                   'package:flutter/src/rendering/object.dart',
                   'RenderObject',
                 ),
-                [],
               ),
             ),
           },
-          returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'visitAncestorElements': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'visitor',
@@ -1474,7 +1295,7 @@ class $BuildContext implements BuildContext, $Instance {
                 BridgeTypeRef.genericFunction(
                   BridgeFunctionDef(
                     returns: BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                     ),
                     params: [
                       BridgeParameter(
@@ -1485,13 +1306,11 @@ class $BuildContext implements BuildContext, $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Element',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -1499,14 +1318,11 @@ class $BuildContext implements BuildContext, $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'visitChildElements': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'visitor',
@@ -1525,13 +1341,11 @@ class $BuildContext implements BuildContext, $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Element',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -1539,14 +1353,11 @@ class $BuildContext implements BuildContext, $Instance {
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'dispatchNotification': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'notification',
@@ -1556,17 +1367,14 @@ class $BuildContext implements BuildContext, $Instance {
                     'package:flutter/src/widgets/notification_listener.dart',
                     'Notification',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'describeElement': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1575,9 +1383,17 @@ class $BuildContext implements BuildContext, $Instance {
                 'package:flutter/src/foundation/diagnostics.dart',
                 'DiagnosticsNode',
               ),
-              [],
             ),
           ),
+          params: [
+            BridgeParameter(
+              'name',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'style',
@@ -1587,27 +1403,15 @@ class $BuildContext implements BuildContext, $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsTreeStyle',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DiagnosticsTreeStyle.errorProperty",
             ),
           ],
-          params: [
-            BridgeParameter(
-              'name',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-              ),
-              false,
-            ),
-          ],
         ),
-
         isAbstract: true,
       ),
-
       'describeWidget': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1616,9 +1420,17 @@ class $BuildContext implements BuildContext, $Instance {
                 'package:flutter/src/foundation/diagnostics.dart',
                 'DiagnosticsNode',
               ),
-              [],
             ),
           ),
+          params: [
+            BridgeParameter(
+              'name',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'style',
@@ -1628,27 +1440,15 @@ class $BuildContext implements BuildContext, $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsTreeStyle',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DiagnosticsTreeStyle.errorProperty",
             ),
           ],
-          params: [
-            BridgeParameter(
-              'name',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-              ),
-              false,
-            ),
-          ],
         ),
-
         isAbstract: true,
       ),
-
       'describeMissingAncestor': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1659,7 +1459,6 @@ class $BuildContext implements BuildContext, $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsNode',
                   ),
-                  [],
                 ),
               ),
             ]),
@@ -1668,17 +1467,14 @@ class $BuildContext implements BuildContext, $Instance {
             BridgeParameter(
               'expectedAncestorType',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type')),
               ),
               false,
             ),
           ],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'describeOwnershipChain': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1687,21 +1483,18 @@ class $BuildContext implements BuildContext, $Instance {
                 'package:flutter/src/foundation/diagnostics.dart',
                 'DiagnosticsNode',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'name',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
     },
@@ -1714,16 +1507,11 @@ class $BuildContext implements BuildContext, $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'owner': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1732,58 +1520,40 @@ class $BuildContext implements BuildContext, $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'BuildOwner',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'mounted': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'debugDoingBuild': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
-
       'size': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
-
         isAbstract: true,
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -2062,7 +1832,8 @@ class $BuildContext implements BuildContext, $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "bool Function(Element);export=false" + ";types=$_callbackType0",
+          "bool Function(Element);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Element element) {
             return _callable
                     .call(
@@ -2104,7 +1875,8 @@ class $BuildContext implements BuildContext, $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "void Function(Element);export=false" + ";types=$_callbackType0",
+          "void Function(Element);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Element element) {
             _callable.call(
               runtime,

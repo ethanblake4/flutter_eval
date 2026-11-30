@@ -74,13 +74,8 @@ class $Adaptation<T> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type, generics: {'T': BridgeGenericParam()}),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -137,7 +132,6 @@ class $ThemeExtension implements $Instance {
     BridgeClassType(
       $type,
       isAbstract: true,
-
       generics: {
         'T': BridgeGenericParam(
           $extends: BridgeTypeRef(
@@ -151,13 +145,8 @@ class $ThemeExtension implements $Instance {
       },
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

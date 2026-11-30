@@ -70,32 +70,18 @@ class $TraversalDirection implements $Instance {
   /// Compile-time class declaration of [$TraversalDirection]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['up', 'right', 'down', 'left'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/widgets/focus_traversal.dart',
-                  'TraversalDirection',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'up': $TraversalDirection.wrap(TraversalDirection.up),
     'right': $TraversalDirection.wrap(TraversalDirection.right),
@@ -180,32 +166,18 @@ class $TraversalEdgeBehavior implements $Instance {
   /// Compile-time class declaration of [$TraversalEdgeBehavior]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['closedLoop', 'leaveFlutterView', 'parentScope', 'stop'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/widgets/focus_traversal.dart',
-                  'TraversalEdgeBehavior',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'closedLoop': $TraversalEdgeBehavior.wrap(TraversalEdgeBehavior.closedLoop),
     'leaveFlutterView': $TraversalEdgeBehavior.wrap(

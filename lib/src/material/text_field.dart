@@ -121,43 +121,36 @@ class $TextField implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatefulWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatefulWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -174,22 +167,19 @@ class $TextField implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'groupId',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               ),
               true,
               defaultValueSource: "EditableText",
             ),
-
             BridgeParameter(
               'controller',
               BridgeTypeAnnotation(
@@ -198,13 +188,11 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/editable_text.dart',
                     'TextEditingController',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusNode',
               BridgeTypeAnnotation(
@@ -213,13 +201,11 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'FocusNode',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'undoController',
               BridgeTypeAnnotation(
@@ -228,13 +214,11 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/undo_history.dart',
                     'UndoHistoryController',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'decoration',
               BridgeTypeAnnotation(
@@ -243,14 +227,12 @@ class $TextField implements $Instance {
                     'package:flutter/src/material/input_decorator.dart',
                     'InputDecoration',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
               defaultValueSource: "const InputDecoration()",
             ),
-
             BridgeParameter(
               'keyboardType',
               BridgeTypeAnnotation(
@@ -259,13 +241,11 @@ class $TextField implements $Instance {
                     'package:flutter/src/services/text_input.dart',
                     'TextInputType',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textInputAction',
               BridgeTypeAnnotation(
@@ -274,13 +254,11 @@ class $TextField implements $Instance {
                     'package:flutter/src/services/text_input.dart',
                     'TextInputAction',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textCapitalization',
               BridgeTypeAnnotation(
@@ -289,13 +267,11 @@ class $TextField implements $Instance {
                     'package:flutter/src/services/text_input.dart',
                     'TextCapitalization',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "TextCapitalization.none",
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -304,13 +280,11 @@ class $TextField implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'strutStyle',
               BridgeTypeAnnotation(
@@ -319,22 +293,19 @@ class $TextField implements $Instance {
                     'package:flutter/src/painting/strut_style.dart',
                     'StrutStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textAlign',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextAlign'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextAlign')),
               ),
               true,
               defaultValueSource: "TextAlign.start",
             ),
-
             BridgeParameter(
               'textAlignVertical',
               BridgeTypeAnnotation(
@@ -343,31 +314,27 @@ class $TextField implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'TextAlignVertical',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'readOnly',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'toolbarOptions',
               BridgeTypeAnnotation(
@@ -376,31 +343,27 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/editable_text.dart',
                     'ToolbarOptions',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'showCursor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'autofocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'statesController',
               BridgeTypeAnnotation(
@@ -409,40 +372,35 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/widget_state.dart',
                     'WidgetStatesController',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'obscuringCharacter',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "'•'",
             ),
-
             BridgeParameter(
               'obscureText',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'autocorrect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'smartDashesType',
               BridgeTypeAnnotation(
@@ -451,13 +409,11 @@ class $TextField implements $Instance {
                     'package:flutter/src/services/text_input.dart',
                     'SmartDashesType',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'smartQuotesType',
               BridgeTypeAnnotation(
@@ -466,59 +422,52 @@ class $TextField implements $Instance {
                     'package:flutter/src/services/text_input.dart',
                     'SmartQuotesType',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'enableSuggestions',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'maxLines',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
               defaultValueSource: "1",
             ),
-
             BridgeParameter(
               'minLines',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'expands',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'maxLength',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'maxLengthEnforcement',
               BridgeTypeAnnotation(
@@ -527,13 +476,11 @@ class $TextField implements $Instance {
                     'package:flutter/src/services/text_formatter.dart',
                     'MaxLengthEnforcement',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onChanged',
               BridgeTypeAnnotation(
@@ -546,22 +493,17 @@ class $TextField implements $Instance {
                       BridgeParameter(
                         'value',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'String'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onEditingComplete',
               BridgeTypeAnnotation(
@@ -570,15 +512,12 @@ class $TextField implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSubmitted',
               BridgeTypeAnnotation(
@@ -591,22 +530,17 @@ class $TextField implements $Instance {
                       BridgeParameter(
                         'value',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'String'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onAppPrivateCommand',
               BridgeTypeAnnotation(
@@ -619,14 +553,10 @@ class $TextField implements $Instance {
                       BridgeParameter(
                         'action',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'String'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'data',
                         BridgeTypeAnnotation(
@@ -634,7 +564,6 @@ class $TextField implements $Instance {
                             BridgeTypeAnnotation(
                               BridgeTypeRef(
                                 BridgeTypeSpec('dart:core', 'String'),
-                                [],
                               ),
                             ),
                             BridgeTypeAnnotation(
@@ -645,14 +574,12 @@ class $TextField implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'inputFormatters',
               BridgeTypeAnnotation(
@@ -663,7 +590,6 @@ class $TextField implements $Instance {
                         'package:flutter/src/services/text_formatter.dart',
                         'TextInputFormatter',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -671,106 +597,94 @@ class $TextField implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'enabled',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'ignorePointers',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cursorWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "2.0",
             ),
-
             BridgeParameter(
               'cursorHeight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cursorRadius',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cursorOpacityAnimates',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cursorColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cursorErrorColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'selectionHeightStyle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BoxHeightStyle'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BoxHeightStyle')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'selectionWidthStyle',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BoxWidthStyle'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BoxWidthStyle')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'keyboardAppearance',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollPadding',
               BridgeTypeAnnotation(
@@ -779,13 +693,11 @@ class $TextField implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsets',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "const EdgeInsets.all(20.0)",
             ),
-
             BridgeParameter(
               'dragStartBehavior',
               BridgeTypeAnnotation(
@@ -794,31 +706,27 @@ class $TextField implements $Instance {
                     'package:flutter/src/gestures/recognizer.dart',
                     'DragStartBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DragStartBehavior.start",
             ),
-
             BridgeParameter(
               'enableInteractiveSelection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'selectAllOnFocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'selectionControls',
               BridgeTypeAnnotation(
@@ -827,13 +735,11 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/text_selection.dart',
                     'TextSelectionControls',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTap',
               BridgeTypeAnnotation(
@@ -842,24 +748,20 @@ class $TextField implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTapAlwaysCalled',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'onTapOutside',
               BridgeTypeAnnotation(
@@ -877,20 +779,17 @@ class $TextField implements $Instance {
                               'package:flutter/src/gestures/events.dart',
                               'PointerDownEvent',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTapUpOutside',
               BridgeTypeAnnotation(
@@ -908,20 +807,17 @@ class $TextField implements $Instance {
                               'package:flutter/src/gestures/events.dart',
                               'PointerUpEvent',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'mouseCursor',
               BridgeTypeAnnotation(
@@ -930,13 +826,11 @@ class $TextField implements $Instance {
                     'package:flutter/src/services/mouse_cursor.dart',
                     'MouseCursor',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'buildCounter',
               BridgeTypeAnnotation(
@@ -948,7 +842,6 @@ class $TextField implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
@@ -961,7 +854,6 @@ class $TextField implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
@@ -971,26 +863,21 @@ class $TextField implements $Instance {
                       BridgeParameter(
                         'currentLength',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'isFocused',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'maxLength',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                           nullable: true,
                         ),
                         false,
@@ -1002,7 +889,6 @@ class $TextField implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollController',
               BridgeTypeAnnotation(
@@ -1011,13 +897,11 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/scroll_controller.dart',
                     'ScrollController',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollPhysics',
               BridgeTypeAnnotation(
@@ -1026,19 +910,17 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/scroll_physics.dart',
                     'ScrollPhysics',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'autofillHints',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                 ]),
                 nullable: true,
@@ -1046,7 +928,6 @@ class $TextField implements $Instance {
               true,
               defaultValueSource: "const <String>[]",
             ),
-
             BridgeParameter(
               'contentInsertionConfiguration',
               BridgeTypeAnnotation(
@@ -1055,68 +936,60 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/editable_text.dart',
                     'ContentInsertionConfiguration',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
               ),
               true,
               defaultValueSource: "Clip.hardEdge",
             ),
-
             BridgeParameter(
               'restorationId',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scribbleEnabled',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'stylusHandwritingEnabled',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource:
                   "EditableText.defaultStylusHandwritingEnabled",
             ),
-
             BridgeParameter(
               'enableIMEPersonalizedLearning',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'enableInlinePrediction',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'contextMenuBuilder',
               BridgeTypeAnnotation(
@@ -1128,7 +1001,6 @@ class $TextField implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -1140,12 +1012,10 @@ class $TextField implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'editableTextState',
                         BridgeTypeAnnotation(
@@ -1154,13 +1024,11 @@ class $TextField implements $Instance {
                               'package:flutter/src/widgets/editable_text.dart',
                               'EditableTextState',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
@@ -1168,16 +1036,14 @@ class $TextField implements $Instance {
               true,
               defaultValueSource: "_defaultContextMenuBuilder",
             ),
-
             BridgeParameter(
               'canRequestFocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'spellCheckConfiguration',
               BridgeTypeAnnotation(
@@ -1186,13 +1052,11 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/spell_check.dart',
                     'SpellCheckConfiguration',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'magnifierConfiguration',
               BridgeTypeAnnotation(
@@ -1201,19 +1065,17 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/magnifier.dart',
                     'TextMagnifierConfiguration',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hintLocales',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                   ),
                 ]),
                 nullable: true,
@@ -1221,12 +1083,9 @@ class $TextField implements $Instance {
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'defaultSpellCheckSuggestionsToolbarBuilder': BridgeMethodDef(
         BridgeFunctionDef(
@@ -1236,10 +1095,8 @@ class $TextField implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -1249,12 +1106,10 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'editableTextState',
               BridgeTypeAnnotation(
@@ -1263,17 +1118,14 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/editable_text.dart',
                     'EditableTextState',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'inferAndroidSpellCheckConfiguration': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1282,10 +1134,8 @@ class $TextField implements $Instance {
                 'package:flutter/src/widgets/spell_check.dart',
                 'SpellCheckConfiguration',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'configuration',
@@ -1295,7 +1145,6 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/spell_check.dart',
                     'SpellCheckConfiguration',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -1303,10 +1152,8 @@ class $TextField implements $Instance {
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'createState': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1315,28 +1162,14 @@ class $TextField implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'State',
               ),
-              [
-                BridgeTypeAnnotation(
-                  BridgeTypeRef(
-                    BridgeTypeSpec(
-                      'package:flutter/src/material/text_field.dart',
-                      'TextField',
-                    ),
-                    [],
-                  ),
-                ),
-              ],
+              [BridgeTypeAnnotation($type)],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -1346,7 +1179,6 @@ class $TextField implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1359,14 +1191,11 @@ class $TextField implements $Instance {
       'selectionEnabled': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'magnifierConfiguration': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -1375,20 +1204,15 @@ class $TextField implements $Instance {
               'package:flutter/src/widgets/magnifier.dart',
               'TextMagnifierConfiguration',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'groupId': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
         ),
-        isStatic: false,
       ),
-
       'controller': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1396,13 +1220,10 @@ class $TextField implements $Instance {
               'package:flutter/src/widgets/editable_text.dart',
               'TextEditingController',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'focusNode': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1410,13 +1231,10 @@ class $TextField implements $Instance {
               'package:flutter/src/widgets/focus_manager.dart',
               'FocusNode',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'decoration': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1424,13 +1242,10 @@ class $TextField implements $Instance {
               'package:flutter/src/material/input_decorator.dart',
               'InputDecoration',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'keyboardType': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1438,12 +1253,9 @@ class $TextField implements $Instance {
               'package:flutter/src/services/text_input.dart',
               'TextInputType',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'textInputAction': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1451,13 +1263,10 @@ class $TextField implements $Instance {
               'package:flutter/src/services/text_input.dart',
               'TextInputAction',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'textCapitalization': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1465,12 +1274,9 @@ class $TextField implements $Instance {
               'package:flutter/src/services/text_input.dart',
               'TextCapitalization',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'style': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1478,13 +1284,10 @@ class $TextField implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'strutStyle': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1492,20 +1295,15 @@ class $TextField implements $Instance {
               'package:flutter/src/painting/strut_style.dart',
               'StrutStyle',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'textAlign': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextAlign'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextAlign')),
         ),
-        isStatic: false,
       ),
-
       'textAlignVertical': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1513,28 +1311,21 @@ class $TextField implements $Instance {
               'package:flutter/src/painting/alignment.dart',
               'TextAlignVertical',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'textDirection': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'autofocus': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'statesController': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1542,35 +1333,26 @@ class $TextField implements $Instance {
               'package:flutter/src/widgets/widget_state.dart',
               'WidgetStatesController',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'obscuringCharacter': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'obscureText': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'autocorrect': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'smartDashesType': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1578,12 +1360,9 @@ class $TextField implements $Instance {
               'package:flutter/src/services/text_input.dart',
               'SmartDashesType',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'smartQuotesType': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1591,49 +1370,36 @@ class $TextField implements $Instance {
               'package:flutter/src/services/text_input.dart',
               'SmartQuotesType',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'enableSuggestions': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'maxLines': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'minLines': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'expands': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'readOnly': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'toolbarOptions': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1641,36 +1407,26 @@ class $TextField implements $Instance {
               'package:flutter/src/widgets/editable_text.dart',
               'ToolbarOptions',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'showCursor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'noMaxLength': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
         isStatic: true,
       ),
-
       'maxLength': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'maxLengthEnforcement': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1678,13 +1434,10 @@ class $TextField implements $Instance {
               'package:flutter/src/services/text_formatter.dart',
               'MaxLengthEnforcement',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onChanged': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1694,33 +1447,26 @@ class $TextField implements $Instance {
                 BridgeParameter(
                   'value',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onEditingComplete': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onSubmitted': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1730,19 +1476,16 @@ class $TextField implements $Instance {
                 BridgeParameter(
                   'value',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onAppPrivateCommand': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1752,20 +1495,16 @@ class $TextField implements $Instance {
                 BridgeParameter(
                   'action',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'data',
                   BridgeTypeAnnotation(
                     BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
                       BridgeTypeAnnotation(
-                        BridgeTypeRef(
-                          BridgeTypeSpec('dart:core', 'String'),
-                          [],
-                        ),
+                        BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                       ),
                       BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.dynamic)),
                     ]),
@@ -1773,14 +1512,11 @@ class $TextField implements $Instance {
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'inputFormatters': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
@@ -1790,102 +1526,77 @@ class $TextField implements $Instance {
                   'package:flutter/src/services/text_formatter.dart',
                   'TextInputFormatter',
                 ),
-                [],
               ),
             ),
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'enabled': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'ignorePointers': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'cursorWidth': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'cursorHeight': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'cursorRadius': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'cursorOpacityAnimates': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'cursorColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'cursorErrorColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'selectionHeightStyle': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BoxHeightStyle'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BoxHeightStyle')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'selectionWidthStyle': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BoxWidthStyle'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BoxWidthStyle')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'keyboardAppearance': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'scrollPadding': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1893,27 +1604,20 @@ class $TextField implements $Instance {
               'package:flutter/src/painting/edge_insets.dart',
               'EdgeInsets',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'enableInteractiveSelection': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'selectAllOnFocus': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'selectionControls': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1921,13 +1625,10 @@ class $TextField implements $Instance {
               'package:flutter/src/widgets/text_selection.dart',
               'TextSelectionControls',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'dragStartBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1935,33 +1636,24 @@ class $TextField implements $Instance {
               'package:flutter/src/gestures/recognizer.dart',
               'DragStartBehavior',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'onTap': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTapAlwaysCalled': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'onTapOutside': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1976,20 +1668,16 @@ class $TextField implements $Instance {
                         'package:flutter/src/gestures/events.dart',
                         'PointerDownEvent',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTapUpOutside': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2004,20 +1692,16 @@ class $TextField implements $Instance {
                         'package:flutter/src/gestures/events.dart',
                         'PointerUpEvent',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'mouseCursor': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2025,13 +1709,10 @@ class $TextField implements $Instance {
               'package:flutter/src/services/mouse_cursor.dart',
               'MouseCursor',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'buildCounter': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2042,7 +1723,6 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
@@ -2055,7 +1735,6 @@ class $TextField implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'BuildContext',
                       ),
-                      [],
                     ),
                   ),
                   false,
@@ -2065,23 +1744,21 @@ class $TextField implements $Instance {
                 BridgeParameter(
                   'currentLength',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'isFocused',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'maxLength',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                     nullable: true,
                   ),
                   false,
@@ -2091,9 +1768,7 @@ class $TextField implements $Instance {
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'scrollPhysics': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2101,13 +1776,10 @@ class $TextField implements $Instance {
               'package:flutter/src/widgets/scroll_physics.dart',
               'ScrollPhysics',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'scrollController': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2115,69 +1787,50 @@ class $TextField implements $Instance {
               'package:flutter/src/widgets/scroll_controller.dart',
               'ScrollController',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'autofillHints': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'Iterable'), [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
             ),
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'clipBehavior': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'))),
       ),
-
       'restorationId': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'scribbleEnabled': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'stylusHandwritingEnabled': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'enableIMEPersonalizedLearning': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'enableInlinePrediction': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'contentInsertionConfiguration': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2185,13 +1838,10 @@ class $TextField implements $Instance {
               'package:flutter/src/widgets/editable_text.dart',
               'ContentInsertionConfiguration',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'contextMenuBuilder': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2202,7 +1852,6 @@ class $TextField implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               params: [
@@ -2214,12 +1863,10 @@ class $TextField implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'BuildContext',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'editableTextState',
                   BridgeTypeAnnotation(
@@ -2228,27 +1875,21 @@ class $TextField implements $Instance {
                         'package:flutter/src/widgets/editable_text.dart',
                         'EditableTextState',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'canRequestFocus': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'undoController': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2256,25 +1897,20 @@ class $TextField implements $Instance {
               'package:flutter/src/widgets/undo_history.dart',
               'UndoHistoryController',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'hintLocales': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
             ),
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'spellCheckConfiguration': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2282,13 +1918,10 @@ class $TextField implements $Instance {
               'package:flutter/src/widgets/spell_check.dart',
               'SpellCheckConfiguration',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'materialMisspelledTextStyle': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2296,14 +1929,13 @@ class $TextField implements $Instance {
               'package:flutter/src/painting/text_style.dart',
               'TextStyle',
             ),
-            [],
           ),
         ),
         isStatic: true,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [TextField.new] constructor
@@ -2439,8 +2071,8 @@ class $TextField implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg30OrNull! as EvalCallable,
-                  "void Function(String);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(String);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (String value) {
                     _callable.call(runtime, null, $String(value), null, 1);
                   },
@@ -2463,8 +2095,8 @@ class $TextField implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg32OrNull! as EvalCallable,
-                  "void Function(String);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(String);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (String value) {
                     _callable.call(runtime, null, $String(value), null, 1);
                   },
@@ -2485,8 +2117,8 @@ class $TextField implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg33OrNull! as EvalCallable,
-                  "void Function(String, Map<String, dynamic>);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "void Function(String, Map<String, dynamic>);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) => (String action, Map<String, dynamic> data) {
                     _callable.call(
                       runtime,
@@ -2551,8 +2183,8 @@ class $TextField implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg53OrNull! as EvalCallable,
-                  "void Function(PointerDownEvent);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(PointerDownEvent);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative6.PointerDownEvent event) {
                     _callable.call(
                       runtime,
@@ -2579,8 +2211,8 @@ class $TextField implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg54OrNull! as EvalCallable,
-                  "void Function(PointerUpEvent);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(PointerUpEvent);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative6.PointerUpEvent event) {
                     _callable.call(
                       runtime,
@@ -2619,8 +2251,8 @@ class $TextField implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg56OrNull! as EvalCallable,
-                  "Widget? Function(BuildContext, {required int currentLength, required bool isFocused, required int? maxLength});export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2,$_callbackType3",
+                  "Widget? Function(BuildContext, {required int currentLength, required bool isFocused, required int? maxLength});export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2,$_callbackType3",
                   (_callable) =>
                       (
                         bindgenNative7.BuildContext context, {
@@ -2689,8 +2321,8 @@ class $TextField implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg67OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, EditableTextState);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "Widget Function(BuildContext, EditableTextState);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (
                         bindgenNative7.BuildContext context,

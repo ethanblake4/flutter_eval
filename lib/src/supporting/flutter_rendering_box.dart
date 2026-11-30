@@ -76,33 +76,24 @@ class $BoxParentData implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/rendering/object.dart',
           'ParentData',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/object.dart',
             'ParentData',
           ),
-          [],
         ),
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -154,24 +145,18 @@ class $ContainerBoxParentData<ChildType extends RenderObject>
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
-      generics: {'ChildType': BridgeGenericParam()},
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/box.dart',
             'BoxParentData',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/object.dart',
             'ParentData',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -181,15 +166,12 @@ class $ContainerBoxParentData<ChildType extends RenderObject>
           [BridgeTypeAnnotation(BridgeTypeRef.ref('ChildType'))],
         ),
       ],
+      isAbstract: true,
+      generics: {'ChildType': BridgeGenericParam()},
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -245,62 +227,49 @@ class $RenderBox implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/rendering/object.dart',
           'RenderObject',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/object.dart',
             'RenderObject',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/hit_test.dart',
             'HitTestTarget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTreeMixin',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -342,27 +311,6 @@ class $RenderBoxContainerDefaultsMixin<
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-      generics: {
-        'ChildType': BridgeGenericParam(
-          $extends: BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/rendering/box.dart',
-              'RenderBox',
-            ),
-            [],
-          ),
-        ),
-        'ParentDataType': BridgeGenericParam(
-          $extends: BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/rendering/box.dart',
-              'ContainerBoxParentData',
-            ),
-            [BridgeTypeAnnotation(BridgeTypeRef.ref('ChildType'))],
-          ),
-        ),
-      },
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -379,41 +327,56 @@ class $RenderBoxContainerDefaultsMixin<
             'package:flutter/src/rendering/object.dart',
             'RenderObject',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/hit_test.dart',
             'HitTestTarget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTreeMixin',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
+      generics: {
+        'ChildType': BridgeGenericParam(
+          $extends: BridgeTypeRef(
+            BridgeTypeSpec(
+              'package:flutter/src/rendering/box.dart',
+              'RenderBox',
+            ),
+          ),
+        ),
+        'ParentDataType': BridgeGenericParam(
+          $extends: BridgeTypeRef(
+            BridgeTypeSpec(
+              'package:flutter/src/rendering/box.dart',
+              'ContainerBoxParentData',
+            ),
+            [BridgeTypeAnnotation(BridgeTypeRef.ref('ChildType'))],
+          ),
+        ),
+      },
     ),
     constructors: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
   static void configureForRuntime(Runtime runtime) {}
   static void configureForCompile(BridgeDeclarationRegistry registry) =>

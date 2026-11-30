@@ -247,26 +247,18 @@ class $FontStyle implements $Instance {
   /// Compile-time class declaration of [$FontStyle]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['normal', 'italic'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontStyle'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'normal': $FontStyle.wrap(FontStyle.normal),
     'italic': $FontStyle.wrap(FontStyle.italic),
@@ -417,58 +409,42 @@ class $FontWeight implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'value',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
               ),
               false,
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-            nullable: true,
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type, nullable: true),
           params: [
             BridgeParameter(
               'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
     },
@@ -476,112 +452,37 @@ class $FontWeight implements $Instance {
       'index': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'value': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'))),
       ),
-
-      'w100': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'w200': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'w300': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'w400': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'w500': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'w600': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'w700': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'w800': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'w900': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'normal': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'bold': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-        ),
-        isStatic: true,
-      ),
-
+      'w100': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'w200': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'w300': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'w400': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'w500': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'w600': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'w700': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'w800': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'w900': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'normal': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'bold': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [FontWeight.new] constructor
@@ -742,26 +643,18 @@ class $TextDirection implements $Instance {
   /// Compile-time class declaration of [$TextDirection]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['rtl', 'ltr'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'rtl': $TextDirection.wrap(TextDirection.rtl),
     'ltr': $TextDirection.wrap(TextDirection.ltr),
@@ -836,26 +729,18 @@ class $TextBaseline implements $Instance {
   /// Compile-time class declaration of [$TextBaseline]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['alphabetic', 'ideographic'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextBaseline'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'alphabetic': $TextBaseline.wrap(TextBaseline.alphabetic),
     'ideographic': $TextBaseline.wrap(TextBaseline.ideographic),
@@ -930,26 +815,18 @@ class $TextAlign implements $Instance {
   /// Compile-time class declaration of [$TextAlign]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['left', 'right', 'center', 'justify', 'start', 'end'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextAlign'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'left': $TextAlign.wrap(TextAlign.left),
     'right': $TextAlign.wrap(TextAlign.right),
@@ -1050,18 +927,12 @@ class $TextDecoration implements $Instance {
       'combine': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'decorations',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-                  BridgeTypeAnnotation(
-                    BridgeTypeRef(
-                      BridgeTypeSpec('dart:ui', 'TextDecoration'),
-                      [],
-                    ),
-                  ),
+                  BridgeTypeAnnotation($type),
                 ]),
               ),
               false,
@@ -1071,22 +942,14 @@ class $TextDecoration implements $Instance {
         isFactory: true,
       ),
     },
-
     methods: {
       'contains': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
           params: [
-            BridgeParameter(
-              'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration'), []),
-              ),
-              false,
-            ),
+            BridgeParameter('other', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
@@ -1095,45 +958,22 @@ class $TextDecoration implements $Instance {
       'maskValue': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
-      'none': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'underline': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration'), []),
-        ),
-        isStatic: true,
-      ),
-
-      'overline': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration'), []),
-        ),
-        isStatic: true,
-      ),
-
+      'none': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'underline': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
+      'overline': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'lineThrough': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDecoration'), []),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [TextDecoration.combine] constructor
@@ -1251,26 +1091,18 @@ class $TextAffinity implements $Instance {
   /// Compile-time class declaration of [$TextAffinity]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['upstream', 'downstream'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextAffinity'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'upstream': $TextAffinity.wrap(TextAffinity.upstream),
     'downstream': $TextAffinity.wrap(TextAffinity.downstream),
@@ -1345,29 +1177,25 @@ class $Locale implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               '_languageCode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
-
             BridgeParameter(
               '_countryCode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
           ],
         ),
-        isFactory: false,
       ),
-
       'fromSubtags': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -1375,44 +1203,37 @@ class $Locale implements $Instance {
             BridgeParameter(
               'languageCode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               true,
               defaultValueSource: "'und'",
             ),
-
             BridgeParameter(
               'scriptCode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'countryCode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'toLanguageTag': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -1420,36 +1241,29 @@ class $Locale implements $Instance {
       'languageCode': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'countryCode': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'scriptCode': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Locale.new] constructor
@@ -1559,26 +1373,18 @@ class $Brightness implements $Instance {
   /// Compile-time class declaration of [$Brightness]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['dark', 'light'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'dark': $Brightness.wrap(Brightness.dark),
     'light': $Brightness.wrap(Brightness.light),
@@ -1653,7 +1459,6 @@ class $BlendMode implements $Instance {
   /// Compile-time class declaration of [$BlendMode]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: [
       'clear',
       'src',
@@ -1685,24 +1490,17 @@ class $BlendMode implements $Instance {
       'color',
       'luminosity',
     ],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'clear': $BlendMode.wrap(BlendMode.clear),
     'src': $BlendMode.wrap(BlendMode.src),
@@ -1804,26 +1602,18 @@ class $PaintingStyle implements $Instance {
   /// Compile-time class declaration of [$PaintingStyle]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['fill', 'stroke'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PaintingStyle'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'fill': $PaintingStyle.wrap(PaintingStyle.fill),
     'stroke': $PaintingStyle.wrap(PaintingStyle.stroke),
@@ -1898,26 +1688,18 @@ class $StrokeCap implements $Instance {
   /// Compile-time class declaration of [$StrokeCap]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['butt', 'round', 'square'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'StrokeCap'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'butt': $StrokeCap.wrap(StrokeCap.butt),
     'round': $StrokeCap.wrap(StrokeCap.round),
@@ -1993,26 +1775,18 @@ class $StrokeJoin implements $Instance {
   /// Compile-time class declaration of [$StrokeJoin]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['miter', 'round', 'bevel'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'StrokeJoin'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'miter': $StrokeJoin.wrap(StrokeJoin.miter),
     'round': $StrokeJoin.wrap(StrokeJoin.round),

@@ -110,23 +110,16 @@ class $BorderRadiusGeometry implements $Instance {
     BridgeClassType($type, isAbstract: true),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
-
       'all': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'radius',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               false,
             ),
@@ -134,16 +127,14 @@ class $BorderRadiusGeometry implements $Instance {
         ),
         isFactory: true,
       ),
-
       'circular': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'radius',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
@@ -151,7 +142,6 @@ class $BorderRadiusGeometry implements $Instance {
         ),
         isFactory: true,
       ),
-
       'horizontal': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -159,44 +149,39 @@ class $BorderRadiusGeometry implements $Instance {
             BridgeParameter(
               'left',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'right',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'start',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'end',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
-
       'only': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -204,40 +189,35 @@ class $BorderRadiusGeometry implements $Instance {
             BridgeParameter(
               'topLeft',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
             ),
-
             BridgeParameter(
               'topRight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomLeft',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomRight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
-
       'directional': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -245,40 +225,35 @@ class $BorderRadiusGeometry implements $Instance {
             BridgeParameter(
               'topStart',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
             ),
-
             BridgeParameter(
               'topEnd',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomStart',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomEnd',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
-
       'vertical': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -286,265 +261,128 @@ class $BorderRadiusGeometry implements $Instance {
             BridgeParameter(
               'top',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
             ),
-
             BridgeParameter(
               'bottom',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
     },
-
     methods: {
       'subtract': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadiusGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/border_radius.dart',
-                    'BorderRadiusGeometry',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('other', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
-
       'add': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadiusGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/border_radius.dart',
-                    'BorderRadiusGeometry',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('other', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
-
       'unary-': BridgeMethodDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadiusGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
-          params: [],
-        ),
-
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
         isAbstract: true,
       ),
-
       '*': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadiusGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       '/': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadiusGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       '~/': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadiusGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       '%': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadiusGeometry',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadiusGeometry',
-              ),
-              [],
-            ),
-            nullable: true,
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type, nullable: true),
           params: [
             BridgeParameter(
               'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/border_radius.dart',
-                    'BorderRadiusGeometry',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/border_radius.dart',
-                    'BorderRadiusGeometry',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'resolve': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -553,43 +391,27 @@ class $BorderRadiusGeometry implements $Instance {
                 'package:flutter/src/painting/border_radius.dart',
                 'BorderRadius',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'direction',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
                 nullable: true,
               ),
               false,
             ),
           ],
         ),
-
         isAbstract: true,
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
-      'zero': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/painting/border_radius.dart',
-              'BorderRadiusGeometry',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
+      'zero': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [BorderRadiusGeometry.all] constructor
@@ -901,22 +723,18 @@ class $BorderRadius implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/painting/border_radius.dart',
           'BorderRadiusGeometry',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/painting/border_radius.dart',
             'BorderRadiusGeometry',
           ),
-          [],
         ),
       ],
     ),
@@ -924,37 +742,31 @@ class $BorderRadius implements $Instance {
       'all': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'radius',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               false,
             ),
           ],
         ),
-        isFactory: false,
       ),
-
       'circular': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'radius',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-        isFactory: false,
       ),
-
       'vertical': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -962,26 +774,22 @@ class $BorderRadius implements $Instance {
             BridgeParameter(
               'top',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
               defaultValueSource: "Radius.zero",
             ),
-
             BridgeParameter(
               'bottom',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
               defaultValueSource: "Radius.zero",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'horizontal': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -989,26 +797,22 @@ class $BorderRadius implements $Instance {
             BridgeParameter(
               'left',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
               defaultValueSource: "Radius.zero",
             ),
-
             BridgeParameter(
               'right',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
               defaultValueSource: "Radius.zero",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'only': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -1016,134 +820,111 @@ class $BorderRadius implements $Instance {
             BridgeParameter(
               'topLeft',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
               defaultValueSource: "Radius.zero",
             ),
-
             BridgeParameter(
               'topRight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
               defaultValueSource: "Radius.zero",
             ),
-
             BridgeParameter(
               'bottomLeft',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
               defaultValueSource: "Radius.zero",
             ),
-
             BridgeParameter(
               'bottomRight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
               ),
               true,
               defaultValueSource: "Radius.zero",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'copyWith': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadius',
-              ),
-              [],
-            ),
-          ),
+          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'topLeft',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'topRight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomLeft',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomRight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'toRRect': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RRect')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'toRSuperellipse': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RSuperellipse'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'RSuperellipse')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'rect',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'subtract': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1152,10 +933,8 @@ class $BorderRadius implements $Instance {
                 'package:flutter/src/painting/border_radius.dart',
                 'BorderRadiusGeometry',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'other',
@@ -1165,7 +944,6 @@ class $BorderRadius implements $Instance {
                     'package:flutter/src/painting/border_radius.dart',
                     'BorderRadiusGeometry',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1173,7 +951,6 @@ class $BorderRadius implements $Instance {
           ],
         ),
       ),
-
       'add': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1182,10 +959,8 @@ class $BorderRadius implements $Instance {
                 'package:flutter/src/painting/border_radius.dart',
                 'BorderRadiusGeometry',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'other',
@@ -1195,7 +970,6 @@ class $BorderRadius implements $Instance {
                     'package:flutter/src/painting/border_radius.dart',
                     'BorderRadiusGeometry',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1203,253 +977,114 @@ class $BorderRadius implements $Instance {
           ],
         ),
       ),
-
       '-': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadius',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/border_radius.dart',
-                    'BorderRadius',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('other', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
-
       '+': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadius',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'other',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/border_radius.dart',
-                    'BorderRadius',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
+            BridgeParameter('other', BridgeTypeAnnotation($type), false),
           ],
         ),
       ),
-
       'unary-': BridgeMethodDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadius',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
-          params: [],
-        ),
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
-
       '*': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadius',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       '/': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadius',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       '~/': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadius',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       '%': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadius',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'other',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadius',
-              ),
-              [],
-            ),
-            nullable: true,
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type, nullable: true),
           params: [
             BridgeParameter(
               'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/border_radius.dart',
-                    'BorderRadius',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/painting/border_radius.dart',
-                    'BorderRadius',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
+              BridgeTypeAnnotation($type, nullable: true),
               false,
             ),
-
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'resolve': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/painting/border_radius.dart',
-                'BorderRadius',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'direction',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
                 nullable: true,
               ),
               false,
@@ -1458,52 +1093,31 @@ class $BorderRadius implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
-      'zero': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/painting/border_radius.dart',
-              'BorderRadius',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'zero': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'topLeft': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
         ),
-        isStatic: false,
       ),
-
       'topRight': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
         ),
-        isStatic: false,
       ),
-
       'bottomLeft': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
         ),
-        isStatic: false,
       ),
-
       'bottomRight': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Radius')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [BorderRadius.all] constructor

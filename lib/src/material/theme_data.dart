@@ -149,32 +149,18 @@ class $MaterialTapTargetSize implements $Instance {
   /// Compile-time class declaration of [$MaterialTapTargetSize]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['padded', 'shrinkWrap'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/material/theme_data.dart',
-                  'MaterialTapTargetSize',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'padded': $MaterialTapTargetSize.wrap(MaterialTapTargetSize.padded),
     'shrinkWrap': $MaterialTapTargetSize.wrap(MaterialTapTargetSize.shrinkWrap),
@@ -300,14 +286,12 @@ class $ThemeData implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -328,10 +312,7 @@ class $ThemeData implements $Instance {
                       ),
                       [
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                       ],
                     ),
@@ -341,16 +322,14 @@ class $ThemeData implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'applyElevationOverlayColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cupertinoOverrideTheme',
               BridgeTypeAnnotation(
@@ -359,13 +338,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/cupertino/theme.dart',
                     'NoDefaultCupertinoThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'extensions',
               BridgeTypeAnnotation(
@@ -384,16 +361,14 @@ class $ThemeData implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'inputDecorationTheme',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'materialTapTargetSize',
               BridgeTypeAnnotation(
@@ -402,13 +377,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'MaterialTapTargetSize',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'pageTransitionsTheme',
               BridgeTypeAnnotation(
@@ -417,13 +390,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/page_transitions_theme.dart',
                     'PageTransitionsTheme',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'platform',
               BridgeTypeAnnotation(
@@ -432,13 +403,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/foundation/platform.dart',
                     'TargetPlatform',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollbarTheme',
               BridgeTypeAnnotation(
@@ -447,13 +416,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/scrollbar_theme.dart',
                     'ScrollbarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'splashFactory',
               BridgeTypeAnnotation(
@@ -462,31 +429,27 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/ink_well.dart',
                     'InteractiveInkFeatureFactory',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'useMaterial3',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'useSystemColors',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'visualDensity',
               BridgeTypeAnnotation(
@@ -495,13 +458,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'VisualDensity',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'colorScheme',
               BridgeTypeAnnotation(
@@ -510,130 +471,115 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/color_scheme.dart',
                     'ColorScheme',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'brightness',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'colorSchemeSeed',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'canvasColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cardColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'disabledColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dividerColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'highlightColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hintColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hoverColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primaryColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primaryColorDark',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primaryColorLight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primarySwatch',
               BridgeTypeAnnotation(
@@ -642,89 +588,79 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/colors.dart',
                     'MaterialColor',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scaffoldBackgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'secondaryHeaderColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shadowColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'splashColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'unselectedWidgetColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontFamily',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fontFamilyFallback',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'package',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'iconTheme',
               BridgeTypeAnnotation(
@@ -733,13 +669,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/widgets/icon_theme_data.dart',
                     'IconThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primaryIconTheme',
               BridgeTypeAnnotation(
@@ -748,13 +682,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/widgets/icon_theme_data.dart',
                     'IconThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primaryTextTheme',
               BridgeTypeAnnotation(
@@ -763,13 +695,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/text_theme.dart',
                     'TextTheme',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textTheme',
               BridgeTypeAnnotation(
@@ -778,13 +708,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/text_theme.dart',
                     'TextTheme',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'typography',
               BridgeTypeAnnotation(
@@ -793,13 +721,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/typography.dart',
                     'Typography',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'actionIconTheme',
               BridgeTypeAnnotation(
@@ -808,22 +734,19 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/action_icons_theme.dart',
                     'ActionIconThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'appBarTheme',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'badgeTheme',
               BridgeTypeAnnotation(
@@ -832,13 +755,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/badge_theme.dart',
                     'BadgeThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bannerTheme',
               BridgeTypeAnnotation(
@@ -847,13 +768,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/banner_theme.dart',
                     'MaterialBannerThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomAppBarTheme',
               BridgeTypeAnnotation(
@@ -862,13 +781,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/bottom_app_bar_theme.dart',
                     'BottomAppBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomNavigationBarTheme',
               BridgeTypeAnnotation(
@@ -877,13 +794,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/bottom_navigation_bar_theme.dart',
                     'BottomNavigationBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomSheetTheme',
               BridgeTypeAnnotation(
@@ -892,13 +807,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/bottom_sheet_theme.dart',
                     'BottomSheetThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'buttonTheme',
               BridgeTypeAnnotation(
@@ -907,13 +820,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/button_theme.dart',
                     'ButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cardTheme',
               BridgeTypeAnnotation(
@@ -922,13 +833,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/card_theme.dart',
                     'CardThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'carouselViewTheme',
               BridgeTypeAnnotation(
@@ -937,13 +846,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/carousel_theme.dart',
                     'CarouselViewThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'checkboxTheme',
               BridgeTypeAnnotation(
@@ -952,13 +859,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/checkbox_theme.dart',
                     'CheckboxThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'chipTheme',
               BridgeTypeAnnotation(
@@ -967,13 +872,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/chip_theme.dart',
                     'ChipThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dataTableTheme',
               BridgeTypeAnnotation(
@@ -982,13 +885,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/data_table_theme.dart',
                     'DataTableThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'datePickerTheme',
               BridgeTypeAnnotation(
@@ -997,13 +898,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/date_picker_theme.dart',
                     'DatePickerThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dialogTheme',
               BridgeTypeAnnotation(
@@ -1012,13 +911,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/dialog_theme.dart',
                     'DialogThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dividerTheme',
               BridgeTypeAnnotation(
@@ -1027,13 +924,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/divider_theme.dart',
                     'DividerThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'drawerTheme',
               BridgeTypeAnnotation(
@@ -1042,13 +937,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/drawer_theme.dart',
                     'DrawerThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dropdownMenuTheme',
               BridgeTypeAnnotation(
@@ -1057,13 +950,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/dropdown_menu_theme.dart',
                     'DropdownMenuThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'elevatedButtonTheme',
               BridgeTypeAnnotation(
@@ -1072,13 +963,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/elevated_button_theme.dart',
                     'ElevatedButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'expansionTileTheme',
               BridgeTypeAnnotation(
@@ -1087,13 +976,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/expansion_tile_theme.dart',
                     'ExpansionTileThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'filledButtonTheme',
               BridgeTypeAnnotation(
@@ -1102,13 +989,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/filled_button_theme.dart',
                     'FilledButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'floatingActionButtonTheme',
               BridgeTypeAnnotation(
@@ -1117,13 +1002,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/floating_action_button_theme.dart',
                     'FloatingActionButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'iconButtonTheme',
               BridgeTypeAnnotation(
@@ -1132,13 +1015,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/icon_button_theme.dart',
                     'IconButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'listTileTheme',
               BridgeTypeAnnotation(
@@ -1147,13 +1028,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/list_tile_theme.dart',
                     'ListTileThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'menuBarTheme',
               BridgeTypeAnnotation(
@@ -1162,13 +1041,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/menu_bar_theme.dart',
                     'MenuBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'menuButtonTheme',
               BridgeTypeAnnotation(
@@ -1177,13 +1054,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/menu_button_theme.dart',
                     'MenuButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'menuTheme',
               BridgeTypeAnnotation(
@@ -1192,13 +1067,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/menu_theme.dart',
                     'MenuThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'navigationBarTheme',
               BridgeTypeAnnotation(
@@ -1207,13 +1080,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/navigation_bar_theme.dart',
                     'NavigationBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'navigationDrawerTheme',
               BridgeTypeAnnotation(
@@ -1222,13 +1093,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/navigation_drawer_theme.dart',
                     'NavigationDrawerThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'navigationRailTheme',
               BridgeTypeAnnotation(
@@ -1237,13 +1106,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/navigation_rail_theme.dart',
                     'NavigationRailThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'outlinedButtonTheme',
               BridgeTypeAnnotation(
@@ -1252,13 +1119,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/outlined_button_theme.dart',
                     'OutlinedButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'popupMenuTheme',
               BridgeTypeAnnotation(
@@ -1267,13 +1132,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/popup_menu_theme.dart',
                     'PopupMenuThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'progressIndicatorTheme',
               BridgeTypeAnnotation(
@@ -1282,13 +1145,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/progress_indicator_theme.dart',
                     'ProgressIndicatorThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'radioTheme',
               BridgeTypeAnnotation(
@@ -1297,13 +1158,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/radio_theme.dart',
                     'RadioThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'searchBarTheme',
               BridgeTypeAnnotation(
@@ -1312,13 +1171,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/search_bar_theme.dart',
                     'SearchBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'searchViewTheme',
               BridgeTypeAnnotation(
@@ -1327,13 +1184,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/search_view_theme.dart',
                     'SearchViewThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'segmentedButtonTheme',
               BridgeTypeAnnotation(
@@ -1342,13 +1197,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/segmented_button_theme.dart',
                     'SegmentedButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'sliderTheme',
               BridgeTypeAnnotation(
@@ -1357,13 +1210,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/slider_theme.dart',
                     'SliderThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'snackBarTheme',
               BridgeTypeAnnotation(
@@ -1372,13 +1223,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/snack_bar_theme.dart',
                     'SnackBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'switchTheme',
               BridgeTypeAnnotation(
@@ -1387,13 +1236,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/switch_theme.dart',
                     'SwitchThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'tabBarTheme',
               BridgeTypeAnnotation(
@@ -1402,13 +1249,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/tab_bar_theme.dart',
                     'TabBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textButtonTheme',
               BridgeTypeAnnotation(
@@ -1417,13 +1262,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/text_button_theme.dart',
                     'TextButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textSelectionTheme',
               BridgeTypeAnnotation(
@@ -1432,13 +1275,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/text_selection_theme.dart',
                     'TextSelectionThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'timePickerTheme',
               BridgeTypeAnnotation(
@@ -1447,13 +1288,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/time_picker_theme.dart',
                     'TimePickerThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'toggleButtonsTheme',
               BridgeTypeAnnotation(
@@ -1462,13 +1301,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/toggle_buttons_theme.dart',
                     'ToggleButtonsThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'tooltipTheme',
               BridgeTypeAnnotation(
@@ -1477,13 +1314,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/tooltip_theme.dart',
                     'TooltipThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'buttonBarTheme',
               BridgeTypeAnnotation(
@@ -1492,36 +1327,31 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/button_bar_theme.dart',
                     'ButtonBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dialogBackgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'indicatorColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
-
       'raw': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -1531,7 +1361,7 @@ class $ThemeData implements $Instance {
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type')),
                   ),
                   BridgeTypeAnnotation(
                     BridgeTypeRef(
@@ -1541,10 +1371,7 @@ class $ThemeData implements $Instance {
                       ),
                       [
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                       ],
                     ),
@@ -1553,15 +1380,13 @@ class $ThemeData implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'applyElevationOverlayColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
-
             BridgeParameter(
               'cupertinoOverrideTheme',
               BridgeTypeAnnotation(
@@ -1570,19 +1395,17 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/cupertino/theme.dart',
                     'NoDefaultCupertinoThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'extensions',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                   ),
                   BridgeTypeAnnotation(
                     BridgeTypeRef(
@@ -1597,7 +1420,6 @@ class $ThemeData implements $Instance {
               ),
               false,
             ),
-
             BridgeParameter(
               'inputDecorationTheme',
               BridgeTypeAnnotation(
@@ -1606,12 +1428,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/input_decorator.dart',
                     'InputDecorationThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'materialTapTargetSize',
               BridgeTypeAnnotation(
@@ -1620,12 +1440,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'MaterialTapTargetSize',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'pageTransitionsTheme',
               BridgeTypeAnnotation(
@@ -1634,12 +1452,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/page_transitions_theme.dart',
                     'PageTransitionsTheme',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'platform',
               BridgeTypeAnnotation(
@@ -1648,12 +1464,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/foundation/platform.dart',
                     'TargetPlatform',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'scrollbarTheme',
               BridgeTypeAnnotation(
@@ -1662,12 +1476,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/scrollbar_theme.dart',
                     'ScrollbarThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'splashFactory',
               BridgeTypeAnnotation(
@@ -1676,20 +1488,17 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/ink_well.dart',
                     'InteractiveInkFeatureFactory',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'useMaterial3',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               false,
             ),
-
             BridgeParameter(
               'visualDensity',
               BridgeTypeAnnotation(
@@ -1698,12 +1507,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'VisualDensity',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'colorScheme',
               BridgeTypeAnnotation(
@@ -1712,140 +1519,122 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/color_scheme.dart',
                     'ColorScheme',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'canvasColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'cardColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'disabledColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'dividerColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'focusColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'highlightColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'hintColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'hoverColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'primaryColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'primaryColorDark',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'primaryColorLight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'scaffoldBackgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'secondaryHeaderColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'shadowColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'splashColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'unselectedWidgetColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'iconTheme',
               BridgeTypeAnnotation(
@@ -1854,12 +1643,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/widgets/icon_theme_data.dart',
                     'IconThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'primaryIconTheme',
               BridgeTypeAnnotation(
@@ -1868,12 +1655,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/widgets/icon_theme_data.dart',
                     'IconThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'primaryTextTheme',
               BridgeTypeAnnotation(
@@ -1882,12 +1667,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/text_theme.dart',
                     'TextTheme',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'textTheme',
               BridgeTypeAnnotation(
@@ -1896,12 +1679,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/text_theme.dart',
                     'TextTheme',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'typography',
               BridgeTypeAnnotation(
@@ -1910,12 +1691,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/typography.dart',
                     'Typography',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'actionIconTheme',
               BridgeTypeAnnotation(
@@ -1924,13 +1703,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/action_icons_theme.dart',
                     'ActionIconThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'appBarTheme',
               BridgeTypeAnnotation(
@@ -1939,12 +1716,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/app_bar_theme.dart',
                     'AppBarThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'badgeTheme',
               BridgeTypeAnnotation(
@@ -1953,12 +1728,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/badge_theme.dart',
                     'BadgeThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'bannerTheme',
               BridgeTypeAnnotation(
@@ -1967,12 +1740,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/banner_theme.dart',
                     'MaterialBannerThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'bottomAppBarTheme',
               BridgeTypeAnnotation(
@@ -1981,12 +1752,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/bottom_app_bar_theme.dart',
                     'BottomAppBarThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'bottomNavigationBarTheme',
               BridgeTypeAnnotation(
@@ -1995,12 +1764,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/bottom_navigation_bar_theme.dart',
                     'BottomNavigationBarThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'bottomSheetTheme',
               BridgeTypeAnnotation(
@@ -2009,12 +1776,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/bottom_sheet_theme.dart',
                     'BottomSheetThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'buttonTheme',
               BridgeTypeAnnotation(
@@ -2023,12 +1788,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/button_theme.dart',
                     'ButtonThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'cardTheme',
               BridgeTypeAnnotation(
@@ -2037,12 +1800,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/card_theme.dart',
                     'CardThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'carouselViewTheme',
               BridgeTypeAnnotation(
@@ -2051,12 +1812,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/carousel_theme.dart',
                     'CarouselViewThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'checkboxTheme',
               BridgeTypeAnnotation(
@@ -2065,12 +1824,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/checkbox_theme.dart',
                     'CheckboxThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'chipTheme',
               BridgeTypeAnnotation(
@@ -2079,12 +1836,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/chip_theme.dart',
                     'ChipThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'dataTableTheme',
               BridgeTypeAnnotation(
@@ -2093,12 +1848,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/data_table_theme.dart',
                     'DataTableThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'datePickerTheme',
               BridgeTypeAnnotation(
@@ -2107,12 +1860,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/date_picker_theme.dart',
                     'DatePickerThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'dialogTheme',
               BridgeTypeAnnotation(
@@ -2121,12 +1872,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/dialog_theme.dart',
                     'DialogThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'dividerTheme',
               BridgeTypeAnnotation(
@@ -2135,12 +1884,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/divider_theme.dart',
                     'DividerThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'drawerTheme',
               BridgeTypeAnnotation(
@@ -2149,12 +1896,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/drawer_theme.dart',
                     'DrawerThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'dropdownMenuTheme',
               BridgeTypeAnnotation(
@@ -2163,12 +1908,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/dropdown_menu_theme.dart',
                     'DropdownMenuThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'elevatedButtonTheme',
               BridgeTypeAnnotation(
@@ -2177,12 +1920,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/elevated_button_theme.dart',
                     'ElevatedButtonThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'expansionTileTheme',
               BridgeTypeAnnotation(
@@ -2191,12 +1932,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/expansion_tile_theme.dart',
                     'ExpansionTileThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'filledButtonTheme',
               BridgeTypeAnnotation(
@@ -2205,12 +1944,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/filled_button_theme.dart',
                     'FilledButtonThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'floatingActionButtonTheme',
               BridgeTypeAnnotation(
@@ -2219,12 +1956,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/floating_action_button_theme.dart',
                     'FloatingActionButtonThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'iconButtonTheme',
               BridgeTypeAnnotation(
@@ -2233,12 +1968,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/icon_button_theme.dart',
                     'IconButtonThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'listTileTheme',
               BridgeTypeAnnotation(
@@ -2247,12 +1980,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/list_tile_theme.dart',
                     'ListTileThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'menuBarTheme',
               BridgeTypeAnnotation(
@@ -2261,12 +1992,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/menu_bar_theme.dart',
                     'MenuBarThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'menuButtonTheme',
               BridgeTypeAnnotation(
@@ -2275,12 +2004,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/menu_button_theme.dart',
                     'MenuButtonThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'menuTheme',
               BridgeTypeAnnotation(
@@ -2289,12 +2016,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/menu_theme.dart',
                     'MenuThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'navigationBarTheme',
               BridgeTypeAnnotation(
@@ -2303,12 +2028,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/navigation_bar_theme.dart',
                     'NavigationBarThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'navigationDrawerTheme',
               BridgeTypeAnnotation(
@@ -2317,12 +2040,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/navigation_drawer_theme.dart',
                     'NavigationDrawerThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'navigationRailTheme',
               BridgeTypeAnnotation(
@@ -2331,12 +2052,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/navigation_rail_theme.dart',
                     'NavigationRailThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'outlinedButtonTheme',
               BridgeTypeAnnotation(
@@ -2345,12 +2064,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/outlined_button_theme.dart',
                     'OutlinedButtonThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'popupMenuTheme',
               BridgeTypeAnnotation(
@@ -2359,12 +2076,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/popup_menu_theme.dart',
                     'PopupMenuThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'progressIndicatorTheme',
               BridgeTypeAnnotation(
@@ -2373,12 +2088,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/progress_indicator_theme.dart',
                     'ProgressIndicatorThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'radioTheme',
               BridgeTypeAnnotation(
@@ -2387,12 +2100,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/radio_theme.dart',
                     'RadioThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'searchBarTheme',
               BridgeTypeAnnotation(
@@ -2401,12 +2112,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/search_bar_theme.dart',
                     'SearchBarThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'searchViewTheme',
               BridgeTypeAnnotation(
@@ -2415,12 +2124,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/search_view_theme.dart',
                     'SearchViewThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'segmentedButtonTheme',
               BridgeTypeAnnotation(
@@ -2429,12 +2136,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/segmented_button_theme.dart',
                     'SegmentedButtonThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'sliderTheme',
               BridgeTypeAnnotation(
@@ -2443,12 +2148,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/slider_theme.dart',
                     'SliderThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'snackBarTheme',
               BridgeTypeAnnotation(
@@ -2457,12 +2160,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/snack_bar_theme.dart',
                     'SnackBarThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'switchTheme',
               BridgeTypeAnnotation(
@@ -2471,12 +2172,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/switch_theme.dart',
                     'SwitchThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'tabBarTheme',
               BridgeTypeAnnotation(
@@ -2485,12 +2184,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/tab_bar_theme.dart',
                     'TabBarThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'textButtonTheme',
               BridgeTypeAnnotation(
@@ -2499,12 +2196,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/text_button_theme.dart',
                     'TextButtonThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'textSelectionTheme',
               BridgeTypeAnnotation(
@@ -2513,12 +2208,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/text_selection_theme.dart',
                     'TextSelectionThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'timePickerTheme',
               BridgeTypeAnnotation(
@@ -2527,12 +2220,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/time_picker_theme.dart',
                     'TimePickerThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'toggleButtonsTheme',
               BridgeTypeAnnotation(
@@ -2541,12 +2232,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/toggle_buttons_theme.dart',
                     'ToggleButtonsThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'tooltipTheme',
               BridgeTypeAnnotation(
@@ -2555,12 +2244,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/tooltip_theme.dart',
                     'TooltipThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'buttonBarTheme',
               BridgeTypeAnnotation(
@@ -2569,34 +2256,28 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/button_bar_theme.dart',
                     'ButtonBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dialogBackgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
-
             BridgeParameter(
               'indicatorColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'from': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -2609,12 +2290,10 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/color_scheme.dart',
                     'ColorScheme',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'textTheme',
               BridgeTypeAnnotation(
@@ -2623,27 +2302,23 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/text_theme.dart',
                     'TextTheme',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'useMaterial3',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
-
       'light': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -2651,17 +2326,15 @@ class $ThemeData implements $Instance {
             BridgeParameter(
               'useMaterial3',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
-
       'dark': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -2669,17 +2342,15 @@ class $ThemeData implements $Instance {
             BridgeParameter(
               'useMaterial3',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
-
       'fallback': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -2687,22 +2358,19 @@ class $ThemeData implements $Instance {
             BridgeParameter(
               'useMaterial3',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
         isFactory: true,
       ),
     },
-
     methods: {
       'getAdaptation': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {'T': BridgeGenericParam()},
           returns: BridgeTypeAnnotation(
             BridgeTypeRef(
               BridgeTypeSpec(
@@ -2713,31 +2381,18 @@ class $ThemeData implements $Instance {
             ),
             nullable: true,
           ),
-          namedParams: [],
-          params: [],
+          generics: {'T': BridgeGenericParam()},
         ),
       ),
-
       'extension': BridgeMethodDef(
         BridgeFunctionDef(
-          generics: {'T': BridgeGenericParam()},
           returns: BridgeTypeAnnotation(BridgeTypeRef.ref('T'), nullable: true),
-          namedParams: [],
-          params: [],
+          generics: {'T': BridgeGenericParam()},
         ),
       ),
-
       'copyWith': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/theme_data.dart',
-                'ThemeData',
-              ),
-              [],
-            ),
-          ),
+          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'adaptations',
@@ -2751,10 +2406,7 @@ class $ThemeData implements $Instance {
                       ),
                       [
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                       ],
                     ),
@@ -2764,16 +2416,14 @@ class $ThemeData implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'applyElevationOverlayColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cupertinoOverrideTheme',
               BridgeTypeAnnotation(
@@ -2782,13 +2432,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/cupertino/theme.dart',
                     'NoDefaultCupertinoThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'extensions',
               BridgeTypeAnnotation(
@@ -2807,16 +2455,14 @@ class $ThemeData implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'inputDecorationTheme',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'materialTapTargetSize',
               BridgeTypeAnnotation(
@@ -2825,13 +2471,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'MaterialTapTargetSize',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'pageTransitionsTheme',
               BridgeTypeAnnotation(
@@ -2840,13 +2484,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/page_transitions_theme.dart',
                     'PageTransitionsTheme',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'platform',
               BridgeTypeAnnotation(
@@ -2855,13 +2497,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/foundation/platform.dart',
                     'TargetPlatform',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scrollbarTheme',
               BridgeTypeAnnotation(
@@ -2870,13 +2510,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/scrollbar_theme.dart',
                     'ScrollbarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'splashFactory',
               BridgeTypeAnnotation(
@@ -2885,13 +2523,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/ink_well.dart',
                     'InteractiveInkFeatureFactory',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'visualDensity',
               BridgeTypeAnnotation(
@@ -2900,13 +2536,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'VisualDensity',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'colorScheme',
               BridgeTypeAnnotation(
@@ -2915,166 +2549,147 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/color_scheme.dart',
                     'ColorScheme',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'brightness',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'canvasColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cardColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'disabledColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dividerColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'highlightColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hintColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hoverColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primaryColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primaryColorDark',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primaryColorLight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scaffoldBackgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'secondaryHeaderColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shadowColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'splashColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'unselectedWidgetColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'iconTheme',
               BridgeTypeAnnotation(
@@ -3083,13 +2698,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/widgets/icon_theme_data.dart',
                     'IconThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primaryIconTheme',
               BridgeTypeAnnotation(
@@ -3098,13 +2711,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/widgets/icon_theme_data.dart',
                     'IconThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primaryTextTheme',
               BridgeTypeAnnotation(
@@ -3113,13 +2724,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/text_theme.dart',
                     'TextTheme',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textTheme',
               BridgeTypeAnnotation(
@@ -3128,13 +2737,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/text_theme.dart',
                     'TextTheme',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'typography',
               BridgeTypeAnnotation(
@@ -3143,13 +2750,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/typography.dart',
                     'Typography',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'actionIconTheme',
               BridgeTypeAnnotation(
@@ -3158,22 +2763,19 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/action_icons_theme.dart',
                     'ActionIconThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'appBarTheme',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'badgeTheme',
               BridgeTypeAnnotation(
@@ -3182,13 +2784,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/badge_theme.dart',
                     'BadgeThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bannerTheme',
               BridgeTypeAnnotation(
@@ -3197,13 +2797,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/banner_theme.dart',
                     'MaterialBannerThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomAppBarTheme',
               BridgeTypeAnnotation(
@@ -3212,13 +2810,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/bottom_app_bar_theme.dart',
                     'BottomAppBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomNavigationBarTheme',
               BridgeTypeAnnotation(
@@ -3227,13 +2823,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/bottom_navigation_bar_theme.dart',
                     'BottomNavigationBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomSheetTheme',
               BridgeTypeAnnotation(
@@ -3242,13 +2836,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/bottom_sheet_theme.dart',
                     'BottomSheetThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'buttonTheme',
               BridgeTypeAnnotation(
@@ -3257,13 +2849,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/button_theme.dart',
                     'ButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cardTheme',
               BridgeTypeAnnotation(
@@ -3272,13 +2862,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/card_theme.dart',
                     'CardThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'carouselViewTheme',
               BridgeTypeAnnotation(
@@ -3287,13 +2875,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/carousel_theme.dart',
                     'CarouselViewThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'checkboxTheme',
               BridgeTypeAnnotation(
@@ -3302,13 +2888,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/checkbox_theme.dart',
                     'CheckboxThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'chipTheme',
               BridgeTypeAnnotation(
@@ -3317,13 +2901,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/chip_theme.dart',
                     'ChipThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dataTableTheme',
               BridgeTypeAnnotation(
@@ -3332,13 +2914,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/data_table_theme.dart',
                     'DataTableThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'datePickerTheme',
               BridgeTypeAnnotation(
@@ -3347,13 +2927,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/date_picker_theme.dart',
                     'DatePickerThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dialogTheme',
               BridgeTypeAnnotation(
@@ -3362,13 +2940,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/dialog_theme.dart',
                     'DialogThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dividerTheme',
               BridgeTypeAnnotation(
@@ -3377,13 +2953,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/divider_theme.dart',
                     'DividerThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'drawerTheme',
               BridgeTypeAnnotation(
@@ -3392,13 +2966,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/drawer_theme.dart',
                     'DrawerThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dropdownMenuTheme',
               BridgeTypeAnnotation(
@@ -3407,13 +2979,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/dropdown_menu_theme.dart',
                     'DropdownMenuThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'elevatedButtonTheme',
               BridgeTypeAnnotation(
@@ -3422,13 +2992,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/elevated_button_theme.dart',
                     'ElevatedButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'expansionTileTheme',
               BridgeTypeAnnotation(
@@ -3437,13 +3005,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/expansion_tile_theme.dart',
                     'ExpansionTileThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'filledButtonTheme',
               BridgeTypeAnnotation(
@@ -3452,13 +3018,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/filled_button_theme.dart',
                     'FilledButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'floatingActionButtonTheme',
               BridgeTypeAnnotation(
@@ -3467,13 +3031,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/floating_action_button_theme.dart',
                     'FloatingActionButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'iconButtonTheme',
               BridgeTypeAnnotation(
@@ -3482,13 +3044,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/icon_button_theme.dart',
                     'IconButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'listTileTheme',
               BridgeTypeAnnotation(
@@ -3497,13 +3057,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/list_tile_theme.dart',
                     'ListTileThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'menuBarTheme',
               BridgeTypeAnnotation(
@@ -3512,13 +3070,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/menu_bar_theme.dart',
                     'MenuBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'menuButtonTheme',
               BridgeTypeAnnotation(
@@ -3527,13 +3083,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/menu_button_theme.dart',
                     'MenuButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'menuTheme',
               BridgeTypeAnnotation(
@@ -3542,13 +3096,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/menu_theme.dart',
                     'MenuThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'navigationBarTheme',
               BridgeTypeAnnotation(
@@ -3557,13 +3109,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/navigation_bar_theme.dart',
                     'NavigationBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'navigationDrawerTheme',
               BridgeTypeAnnotation(
@@ -3572,13 +3122,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/navigation_drawer_theme.dart',
                     'NavigationDrawerThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'navigationRailTheme',
               BridgeTypeAnnotation(
@@ -3587,13 +3135,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/navigation_rail_theme.dart',
                     'NavigationRailThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'outlinedButtonTheme',
               BridgeTypeAnnotation(
@@ -3602,13 +3148,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/outlined_button_theme.dart',
                     'OutlinedButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'popupMenuTheme',
               BridgeTypeAnnotation(
@@ -3617,13 +3161,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/popup_menu_theme.dart',
                     'PopupMenuThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'progressIndicatorTheme',
               BridgeTypeAnnotation(
@@ -3632,13 +3174,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/progress_indicator_theme.dart',
                     'ProgressIndicatorThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'radioTheme',
               BridgeTypeAnnotation(
@@ -3647,13 +3187,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/radio_theme.dart',
                     'RadioThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'searchBarTheme',
               BridgeTypeAnnotation(
@@ -3662,13 +3200,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/search_bar_theme.dart',
                     'SearchBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'searchViewTheme',
               BridgeTypeAnnotation(
@@ -3677,13 +3213,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/search_view_theme.dart',
                     'SearchViewThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'segmentedButtonTheme',
               BridgeTypeAnnotation(
@@ -3692,13 +3226,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/segmented_button_theme.dart',
                     'SegmentedButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'sliderTheme',
               BridgeTypeAnnotation(
@@ -3707,13 +3239,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/slider_theme.dart',
                     'SliderThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'snackBarTheme',
               BridgeTypeAnnotation(
@@ -3722,13 +3252,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/snack_bar_theme.dart',
                     'SnackBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'switchTheme',
               BridgeTypeAnnotation(
@@ -3737,13 +3265,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/switch_theme.dart',
                     'SwitchThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'tabBarTheme',
               BridgeTypeAnnotation(
@@ -3752,13 +3278,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/tab_bar_theme.dart',
                     'TabBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textButtonTheme',
               BridgeTypeAnnotation(
@@ -3767,13 +3291,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/text_button_theme.dart',
                     'TextButtonThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textSelectionTheme',
               BridgeTypeAnnotation(
@@ -3782,13 +3304,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/text_selection_theme.dart',
                     'TextSelectionThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'timePickerTheme',
               BridgeTypeAnnotation(
@@ -3797,13 +3317,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/time_picker_theme.dart',
                     'TimePickerThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'toggleButtonsTheme',
               BridgeTypeAnnotation(
@@ -3812,13 +3330,11 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/toggle_buttons_theme.dart',
                     'ToggleButtonsThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'tooltipTheme',
               BridgeTypeAnnotation(
@@ -3827,22 +3343,19 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/tooltip_theme.dart',
                     'TooltipThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'useMaterial3',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'buttonBarTheme',
               BridgeTypeAnnotation(
@@ -3851,62 +3364,35 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/button_bar_theme.dart',
                     'ButtonBarThemeData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'dialogBackgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'indicatorColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'localize': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/theme_data.dart',
-                'ThemeData',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'baseTheme',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/material/theme_data.dart',
-                    'ThemeData',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-
+            BridgeParameter('baseTheme', BridgeTypeAnnotation($type), false),
             BridgeParameter(
               'localTextGeometry',
               BridgeTypeAnnotation(
@@ -3915,95 +3401,51 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/material/text_theme.dart',
                     'TextTheme',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'estimateBrightnessForColor': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/theme_data.dart',
-                'ThemeData',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/material/theme_data.dart',
-                    'ThemeData',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/material/theme_data.dart',
-                    'ThemeData',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-
+            BridgeParameter('a', BridgeTypeAnnotation($type), false),
+            BridgeParameter('b', BridgeTypeAnnotation($type), false),
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -4013,7 +3455,6 @@ class $ThemeData implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -4026,13 +3467,10 @@ class $ThemeData implements $Instance {
       'brightness': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'buttonBarTheme': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -4041,23 +3479,17 @@ class $ThemeData implements $Instance {
                 'package:flutter/src/material/button_bar_theme.dart',
                 'ButtonBarThemeData',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'applyElevationOverlayColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'cupertinoOverrideTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4065,18 +3497,15 @@ class $ThemeData implements $Instance {
               'package:flutter/src/cupertino/theme.dart',
               'NoDefaultCupertinoThemeData',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'extensions': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
             ),
             BridgeTypeAnnotation(
               BridgeTypeRef(
@@ -4089,14 +3518,12 @@ class $ThemeData implements $Instance {
             ),
           ]),
         ),
-        isStatic: false,
       ),
-
       'adaptationMap': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:core', 'Type')),
             ),
             BridgeTypeAnnotation(
               BridgeTypeRef(
@@ -4106,16 +3533,14 @@ class $ThemeData implements $Instance {
                 ),
                 [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                   ),
                 ],
               ),
             ),
           ]),
         ),
-        isStatic: false,
       ),
-
       'inputDecorationTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4123,12 +3548,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/input_decorator.dart',
               'InputDecorationThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'materialTapTargetSize': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4136,12 +3558,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/theme_data.dart',
               'MaterialTapTargetSize',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'pageTransitionsTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4149,12 +3568,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/page_transitions_theme.dart',
               'PageTransitionsTheme',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'platform': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4162,12 +3578,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/foundation/platform.dart',
               'TargetPlatform',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'scrollbarTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4175,12 +3588,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/scrollbar_theme.dart',
               'ScrollbarThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'splashFactory': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4188,19 +3598,14 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/ink_well.dart',
               'InteractiveInkFeatureFactory',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'useMaterial3': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'visualDensity': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4208,26 +3613,15 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/theme_data.dart',
               'VisualDensity',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'canvasColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'cardColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'colorScheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4235,110 +3629,51 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/color_scheme.dart',
               'ColorScheme',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'disabledColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'dividerColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'focusColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'highlightColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'hintColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'hoverColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'primaryColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'primaryColorDark': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'primaryColorLight': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'scaffoldBackgroundColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'secondaryHeaderColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'shadowColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'splashColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'unselectedWidgetColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'iconTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4346,12 +3681,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/widgets/icon_theme_data.dart',
               'IconThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'primaryIconTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4359,12 +3691,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/widgets/icon_theme_data.dart',
               'IconThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'primaryTextTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4372,12 +3701,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/text_theme.dart',
               'TextTheme',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'textTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4385,12 +3711,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/text_theme.dart',
               'TextTheme',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'typography': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4398,12 +3721,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/typography.dart',
               'Typography',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'actionIconTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4411,13 +3731,10 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/action_icons_theme.dart',
               'ActionIconThemeData',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'appBarTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4425,12 +3742,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/app_bar_theme.dart',
               'AppBarThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'badgeTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4438,12 +3752,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/badge_theme.dart',
               'BadgeThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'bannerTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4451,12 +3762,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/banner_theme.dart',
               'MaterialBannerThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'bottomAppBarTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4464,12 +3772,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/bottom_app_bar_theme.dart',
               'BottomAppBarThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'bottomNavigationBarTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4477,12 +3782,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/bottom_navigation_bar_theme.dart',
               'BottomNavigationBarThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'bottomSheetTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4490,12 +3792,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/bottom_sheet_theme.dart',
               'BottomSheetThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'buttonTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4503,12 +3802,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/button_theme.dart',
               'ButtonThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'cardTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4516,12 +3812,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/card_theme.dart',
               'CardThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'carouselViewTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4529,12 +3822,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/carousel_theme.dart',
               'CarouselViewThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'checkboxTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4542,12 +3832,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/checkbox_theme.dart',
               'CheckboxThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'chipTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4555,12 +3842,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/chip_theme.dart',
               'ChipThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'dataTableTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4568,12 +3852,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/data_table_theme.dart',
               'DataTableThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'datePickerTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4581,12 +3862,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/date_picker_theme.dart',
               'DatePickerThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'dialogTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4594,12 +3872,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/dialog_theme.dart',
               'DialogThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'dividerTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4607,12 +3882,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/divider_theme.dart',
               'DividerThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'drawerTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4620,12 +3892,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/drawer_theme.dart',
               'DrawerThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'dropdownMenuTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4633,12 +3902,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/dropdown_menu_theme.dart',
               'DropdownMenuThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'elevatedButtonTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4646,12 +3912,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/elevated_button_theme.dart',
               'ElevatedButtonThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'expansionTileTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4659,12 +3922,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/expansion_tile_theme.dart',
               'ExpansionTileThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'filledButtonTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4672,12 +3932,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/filled_button_theme.dart',
               'FilledButtonThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'floatingActionButtonTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4685,12 +3942,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/floating_action_button_theme.dart',
               'FloatingActionButtonThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'iconButtonTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4698,12 +3952,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/icon_button_theme.dart',
               'IconButtonThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'listTileTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4711,12 +3962,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/list_tile_theme.dart',
               'ListTileThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'menuBarTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4724,12 +3972,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/menu_bar_theme.dart',
               'MenuBarThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'menuButtonTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4737,12 +3982,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/menu_button_theme.dart',
               'MenuButtonThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'menuTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4750,12 +3992,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/menu_theme.dart',
               'MenuThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'navigationBarTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4763,12 +4002,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/navigation_bar_theme.dart',
               'NavigationBarThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'navigationDrawerTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4776,12 +4012,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/navigation_drawer_theme.dart',
               'NavigationDrawerThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'navigationRailTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4789,12 +4022,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/navigation_rail_theme.dart',
               'NavigationRailThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'outlinedButtonTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4802,12 +4032,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/outlined_button_theme.dart',
               'OutlinedButtonThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'popupMenuTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4815,12 +4042,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/popup_menu_theme.dart',
               'PopupMenuThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'progressIndicatorTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4828,12 +4052,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/progress_indicator_theme.dart',
               'ProgressIndicatorThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'radioTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4841,12 +4062,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/radio_theme.dart',
               'RadioThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'searchBarTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4854,12 +4072,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/search_bar_theme.dart',
               'SearchBarThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'searchViewTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4867,12 +4082,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/search_view_theme.dart',
               'SearchViewThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'segmentedButtonTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4880,12 +4092,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/segmented_button_theme.dart',
               'SegmentedButtonThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'sliderTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4893,12 +4102,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/slider_theme.dart',
               'SliderThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'snackBarTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4906,12 +4112,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/snack_bar_theme.dart',
               'SnackBarThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'switchTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4919,12 +4122,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/switch_theme.dart',
               'SwitchThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'tabBarTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4932,12 +4132,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/tab_bar_theme.dart',
               'TabBarThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'textButtonTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4945,12 +4142,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/text_button_theme.dart',
               'TextButtonThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'textSelectionTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4958,12 +4152,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/text_selection_theme.dart',
               'TextSelectionThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'timePickerTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4971,12 +4162,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/time_picker_theme.dart',
               'TimePickerThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'toggleButtonsTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4984,12 +4172,9 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/toggle_buttons_theme.dart',
               'ToggleButtonsThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'tooltipTheme': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -4997,28 +4182,18 @@ class $ThemeData implements $Instance {
               'package:flutter/src/material/tooltip_theme.dart',
               'TooltipThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'dialogBackgroundColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
-
       'indicatorColor': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-        ),
-        isStatic: false,
+        BridgeTypeAnnotation(BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'))),
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ThemeData.new] constructor
@@ -6326,14 +5501,12 @@ class $VisualDensity implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -6345,40 +5518,27 @@ class $VisualDensity implements $Instance {
             BridgeParameter(
               'horizontal',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'vertical',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'defaultDensityForPlatform': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/theme_data.dart',
-                'VisualDensity',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
               'platform',
@@ -6388,105 +5548,54 @@ class $VisualDensity implements $Instance {
                     'package:flutter/src/foundation/platform.dart',
                     'TargetPlatform',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'copyWith': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/theme_data.dart',
-                'VisualDensity',
-              ),
-              [],
-            ),
-          ),
+          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'horizontal',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'vertical',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'lerp': BridgeMethodDef(
         BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/theme_data.dart',
-                'VisualDensity',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
+          returns: BridgeTypeAnnotation($type),
           params: [
-            BridgeParameter(
-              'a',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/material/theme_data.dart',
-                    'VisualDensity',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-
-            BridgeParameter(
-              'b',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/material/theme_data.dart',
-                    'VisualDensity',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-
+            BridgeParameter('a', BridgeTypeAnnotation($type), false),
+            BridgeParameter('b', BridgeTypeAnnotation($type), false),
             BridgeParameter(
               't',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'effectiveConstraints': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -6495,10 +5604,8 @@ class $VisualDensity implements $Instance {
                 'package:flutter/src/rendering/box.dart',
                 'BoxConstraints',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'constraints',
@@ -6508,7 +5615,6 @@ class $VisualDensity implements $Instance {
                     'package:flutter/src/rendering/box.dart',
                     'BoxConstraints',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -6516,11 +5622,9 @@ class $VisualDensity implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -6530,7 +5634,6 @@ class $VisualDensity implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -6538,117 +5641,59 @@ class $VisualDensity implements $Instance {
           ],
         ),
       ),
-
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
     getters: {
       'adaptivePlatformDensity': BridgeMethodDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation(
-            BridgeTypeRef(
-              BridgeTypeSpec(
-                'package:flutter/src/material/theme_data.dart',
-                'VisualDensity',
-              ),
-              [],
-            ),
-          ),
-          namedParams: [],
-          params: [],
-        ),
-
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
         isStatic: true,
       ),
-
       'baseSizeAdjustment': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
     fields: {
       'minimumDensity': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
         isStatic: true,
       ),
-
       'maximumDensity': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
         isStatic: true,
       ),
-
-      'standard': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/material/theme_data.dart',
-              'VisualDensity',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'standard': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'comfortable': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/material/theme_data.dart',
-              'VisualDensity',
-            ),
-            [],
-          ),
-        ),
+        BridgeTypeAnnotation($type),
         isStatic: true,
       ),
-
-      'compact': BridgeFieldDef(
-        BridgeTypeAnnotation(
-          BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/material/theme_data.dart',
-              'VisualDensity',
-            ),
-            [],
-          ),
-        ),
-        isStatic: true,
-      ),
-
+      'compact': BridgeFieldDef(BridgeTypeAnnotation($type), isStatic: true),
       'horizontal': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
-
       'vertical': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [VisualDensity.new] constructor

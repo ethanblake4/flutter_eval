@@ -178,8 +178,8 @@ can also specify a placeholder widget to display when loading from the cache via
 the _loading_ parameter.
 
 For a complete example of code push, see 
-[examples/code_push_app](https://github.com/ethanblake4/flutter_eval/tree/master/examples/code_push_app)
-and its subfolder [hot_update](https://github.com/ethanblake4/flutter_eval/tree/master/examples/code_push_app/hot_update).
+[examples/code_push_app](https://github.com/ethanblake4/flutter_eval/tree/main/examples/code_push_app)
+and its subfolder [hot_update](https://github.com/ethanblake4/flutter_eval/tree/main/examples/code_push_app/hot_update).
 
 ## Quickstart for dynamic execution and server-driven UI
 

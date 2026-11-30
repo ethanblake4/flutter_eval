@@ -81,50 +81,42 @@ class $ElevatedButton implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/material/button_style_button.dart',
           'ButtonStyleButton',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/material/button_style_button.dart',
             'ButtonStyleButton',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatefulWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -141,13 +133,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onPressed',
               BridgeTypeAnnotation(
@@ -156,15 +146,12 @@ class $ElevatedButton implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'onLongPress',
               BridgeTypeAnnotation(
@@ -173,15 +160,12 @@ class $ElevatedButton implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onHover',
               BridgeTypeAnnotation(
@@ -194,22 +178,17 @@ class $ElevatedButton implements $Instance {
                       BridgeParameter(
                         'value',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onFocusChange',
               BridgeTypeAnnotation(
@@ -222,22 +201,17 @@ class $ElevatedButton implements $Instance {
                       BridgeParameter(
                         'value',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -246,13 +220,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/material/button_style.dart',
                     'ButtonStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusNode',
               BridgeTypeAnnotation(
@@ -261,31 +233,27 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'FocusNode',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'autofocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'statesController',
               BridgeTypeAnnotation(
@@ -294,13 +262,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/widgets/widget_state.dart',
                     'WidgetStatesController',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -309,18 +275,14 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               false,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'icon': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
@@ -333,13 +295,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onPressed',
               BridgeTypeAnnotation(
@@ -348,15 +308,12 @@ class $ElevatedButton implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               false,
             ),
-
             BridgeParameter(
               'onLongPress',
               BridgeTypeAnnotation(
@@ -365,15 +322,12 @@ class $ElevatedButton implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onHover',
               BridgeTypeAnnotation(
@@ -386,22 +340,17 @@ class $ElevatedButton implements $Instance {
                       BridgeParameter(
                         'value',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onFocusChange',
               BridgeTypeAnnotation(
@@ -414,22 +363,17 @@ class $ElevatedButton implements $Instance {
                       BridgeParameter(
                         'value',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -438,13 +382,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/material/button_style.dart',
                     'ButtonStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusNode',
               BridgeTypeAnnotation(
@@ -453,32 +395,28 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'FocusNode',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'autofocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'clipBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Clip')),
                 nullable: true,
               ),
               true,
               defaultValueSource: "Clip.none",
             ),
-
             BridgeParameter(
               'statesController',
               BridgeTypeAnnotation(
@@ -487,13 +425,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/widgets/widget_state.dart',
                     'WidgetStatesController',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'icon',
               BridgeTypeAnnotation(
@@ -502,13 +438,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'label',
               BridgeTypeAnnotation(
@@ -517,12 +451,10 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'iconAlignment',
               BridgeTypeAnnotation(
@@ -531,19 +463,15 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/material/button_style_button.dart',
                     'IconAlignment',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'styleFrom': BridgeMethodDef(
         BridgeFunctionDef(
@@ -553,82 +481,73 @@ class $ElevatedButton implements $Instance {
                 'package:flutter/src/material/button_style.dart',
                 'ButtonStyle',
               ),
-              [],
             ),
           ),
           namedParams: [
             BridgeParameter(
               'foregroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'backgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'disabledForegroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'disabledBackgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shadowColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'surfaceTintColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'iconColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'iconSize',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'iconAlignment',
               BridgeTypeAnnotation(
@@ -637,40 +556,35 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/material/button_style_button.dart',
                     'IconAlignment',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'disabledIconColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'overlayColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'elevation',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textStyle',
               BridgeTypeAnnotation(
@@ -679,13 +593,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/painting/text_style.dart',
                     'TextStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'padding',
               BridgeTypeAnnotation(
@@ -694,40 +606,35 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/painting/edge_insets.dart',
                     'EdgeInsetsGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'minimumSize',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fixedSize',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'maximumSize',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Size')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'side',
               BridgeTypeAnnotation(
@@ -736,13 +643,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/painting/borders.dart',
                     'BorderSide',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'shape',
               BridgeTypeAnnotation(
@@ -751,13 +656,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/painting/borders.dart',
                     'OutlinedBorder',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'enabledMouseCursor',
               BridgeTypeAnnotation(
@@ -766,13 +669,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/services/mouse_cursor.dart',
                     'MouseCursor',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'disabledMouseCursor',
               BridgeTypeAnnotation(
@@ -781,13 +682,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/services/mouse_cursor.dart',
                     'MouseCursor',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'visualDensity',
               BridgeTypeAnnotation(
@@ -796,13 +695,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'VisualDensity',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'tapTargetSize',
               BridgeTypeAnnotation(
@@ -811,31 +708,27 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'MaterialTapTargetSize',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'animationDuration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'enableFeedback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'alignment',
               BridgeTypeAnnotation(
@@ -844,13 +737,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentGeometry',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'splashFactory',
               BridgeTypeAnnotation(
@@ -859,13 +750,11 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/material/ink_well.dart',
                     'InteractiveInkFeatureFactory',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'backgroundBuilder',
               BridgeTypeAnnotation(
@@ -877,7 +766,6 @@ class $ElevatedButton implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -889,12 +777,10 @@ class $ElevatedButton implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'states',
                         BridgeTypeAnnotation(
@@ -905,14 +791,12 @@ class $ElevatedButton implements $Instance {
                                   'package:flutter/src/widgets/widget_state.dart',
                                   'WidgetState',
                                 ),
-                                [],
                               ),
                             ),
                           ]),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -921,21 +805,18 @@ class $ElevatedButton implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'foregroundBuilder',
               BridgeTypeAnnotation(
@@ -947,7 +828,6 @@ class $ElevatedButton implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -959,12 +839,10 @@ class $ElevatedButton implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'states',
                         BridgeTypeAnnotation(
@@ -975,14 +853,12 @@ class $ElevatedButton implements $Instance {
                                   'package:flutter/src/widgets/widget_state.dart',
                                   'WidgetState',
                                 ),
-                                [],
                               ),
                             ),
                           ]),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -991,14 +867,12 @@ class $ElevatedButton implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
@@ -1006,12 +880,9 @@ class $ElevatedButton implements $Instance {
               true,
             ),
           ],
-          params: [],
         ),
-
         isStatic: true,
       ),
-
       'defaultStyleOf': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1020,10 +891,8 @@ class $ElevatedButton implements $Instance {
                 'package:flutter/src/material/button_style.dart',
                 'ButtonStyle',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -1033,7 +902,6 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1041,7 +909,6 @@ class $ElevatedButton implements $Instance {
           ],
         ),
       ),
-
       'themeStyleOf': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1050,11 +917,9 @@ class $ElevatedButton implements $Instance {
                 'package:flutter/src/material/button_style.dart',
                 'ButtonStyle',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -1064,7 +929,6 @@ class $ElevatedButton implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1073,11 +937,8 @@ class $ElevatedButton implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ElevatedButton.new] constructor
@@ -1121,7 +982,8 @@ class $ElevatedButton implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg3OrNull! as EvalCallable,
-                  "void Function(bool);export=false" + ";types=$_callbackType0",
+                  "void Function(bool);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bool value) {
                     _callable.call(runtime, null, $bool(value), null, 1);
                   },
@@ -1135,7 +997,8 @@ class $ElevatedButton implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg4OrNull! as EvalCallable,
-                  "void Function(bool);export=false" + ";types=$_callbackType0",
+                  "void Function(bool);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bool value) {
                     _callable.call(runtime, null, $bool(value), null, 1);
                   },
@@ -1194,7 +1057,8 @@ class $ElevatedButton implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg3OrNull! as EvalCallable,
-                  "void Function(bool);export=false" + ";types=$_callbackType0",
+                  "void Function(bool);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bool value) {
                     _callable.call(runtime, null, $bool(value), null, 1);
                   },
@@ -1208,7 +1072,8 @@ class $ElevatedButton implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg4OrNull! as EvalCallable,
-                  "void Function(bool);export=false" + ";types=$_callbackType0",
+                  "void Function(bool);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bool value) {
                     _callable.call(runtime, null, $bool(value), null, 1);
                   },
@@ -1312,8 +1177,8 @@ class $ElevatedButton implements $Instance {
               );
               return runtime.cachedCallback(
                 _arg27OrNull! as EvalCallable,
-                "Widget Function(BuildContext, Set<WidgetState>, Widget?);export=false" +
-                    ";types=$_callbackType0,$_callbackType1,$_callbackType2",
+                "Widget Function(BuildContext, Set<WidgetState>, Widget?);export=false"
+                ";types=$_callbackType0,$_callbackType1,$_callbackType2",
                 (_callable) =>
                     (
                       bindgenNative0.BuildContext context,
@@ -1375,8 +1240,8 @@ class $ElevatedButton implements $Instance {
               );
               return runtime.cachedCallback(
                 _arg28OrNull! as EvalCallable,
-                "Widget Function(BuildContext, Set<WidgetState>, Widget?);export=false" +
-                    ";types=$_callbackType0,$_callbackType1,$_callbackType2",
+                "Widget Function(BuildContext, Set<WidgetState>, Widget?);export=false"
+                ";types=$_callbackType0,$_callbackType1,$_callbackType2",
                 (_callable) =>
                     (
                       bindgenNative0.BuildContext context,

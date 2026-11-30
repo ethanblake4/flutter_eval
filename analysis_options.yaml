@@ -1,6 +1,7 @@
 analyzer:
   exclude:
     - .dart_eval/sources/**
+    - examples/**
     - build/**
     - android/**
     - ios/**
@@ -9,6 +10,11 @@ analyzer:
     - macos/**
     - linux/**
 include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Generated bindings use camelCase native import prefixes (bindgenNative0).
+    library_prefixes: false
 
 # Additional information about this file can be found at
 # https://dart.dev/guides/language/analysis-options

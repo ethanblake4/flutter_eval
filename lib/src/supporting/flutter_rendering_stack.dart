@@ -58,13 +58,8 @@ class $RelativeRect implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -115,46 +110,39 @@ class $RenderStack implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/rendering/box.dart', 'RenderBox'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/object.dart',
             'RenderObject',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/hit_test.dart',
             'HitTestTarget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTreeMixin',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -168,7 +156,6 @@ class $RenderStack implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
             BridgeTypeAnnotation(
@@ -177,7 +164,6 @@ class $RenderStack implements $Instance {
                   'package:flutter/src/rendering/stack.dart',
                   'StackParentData',
                 ),
-                [],
               ),
             ),
           ],
@@ -194,7 +180,6 @@ class $RenderStack implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
             BridgeTypeAnnotation(
@@ -203,7 +188,6 @@ class $RenderStack implements $Instance {
                   'package:flutter/src/rendering/stack.dart',
                   'StackParentData',
                 ),
-                [],
               ),
             ),
           ],
@@ -211,13 +195,8 @@ class $RenderStack implements $Instance {
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -268,7 +247,6 @@ class $StackParentData implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -282,7 +260,6 @@ class $StackParentData implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
           ],
@@ -292,14 +269,12 @@ class $StackParentData implements $Instance {
             'package:flutter/src/rendering/box.dart',
             'BoxParentData',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/object.dart',
             'ParentData',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -313,7 +288,6 @@ class $StackParentData implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
           ],
@@ -321,13 +295,8 @@ class $StackParentData implements $Instance {
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;

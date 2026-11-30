@@ -126,43 +126,36 @@ class $Scaffold implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatefulWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatefulWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -179,13 +172,11 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'appBar',
               BridgeTypeAnnotation(
@@ -194,13 +185,11 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/widgets/preferred_size.dart',
                     'PreferredSizeWidget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'body',
               BridgeTypeAnnotation(
@@ -209,13 +198,11 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'floatingActionButton',
               BridgeTypeAnnotation(
@@ -224,13 +211,11 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'floatingActionButtonLocation',
               BridgeTypeAnnotation(
@@ -239,13 +224,11 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/material/floating_action_button_location.dart',
                     'FloatingActionButtonLocation',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'floatingActionButtonAnimator',
               BridgeTypeAnnotation(
@@ -254,13 +237,11 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/material/floating_action_button_location.dart',
                     'FloatingActionButtonAnimator',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'persistentFooterButtons',
               BridgeTypeAnnotation(
@@ -271,7 +252,6 @@ class $Scaffold implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'Widget',
                       ),
-                      [],
                     ),
                   ),
                 ]),
@@ -279,7 +259,6 @@ class $Scaffold implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'persistentFooterAlignment',
               BridgeTypeAnnotation(
@@ -288,13 +267,11 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentDirectional',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "AlignmentDirectional.centerEnd",
             ),
-
             BridgeParameter(
               'persistentFooterDecoration',
               BridgeTypeAnnotation(
@@ -303,13 +280,11 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/painting/box_decoration.dart',
                     'BoxDecoration',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'drawer',
               BridgeTypeAnnotation(
@@ -318,13 +293,11 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onDrawerChanged',
               BridgeTypeAnnotation(
@@ -337,22 +310,17 @@ class $Scaffold implements $Instance {
                       BridgeParameter(
                         'isOpened',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'endDrawer',
               BridgeTypeAnnotation(
@@ -361,13 +329,11 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onEndDrawerChanged',
               BridgeTypeAnnotation(
@@ -380,22 +346,17 @@ class $Scaffold implements $Instance {
                       BridgeParameter(
                         'isOpened',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomNavigationBar',
               BridgeTypeAnnotation(
@@ -404,13 +365,11 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomSheet',
               BridgeTypeAnnotation(
@@ -419,40 +378,35 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'backgroundColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'resizeToAvoidBottomInset',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'primary',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'drawerDragStartBehavior',
               BridgeTypeAnnotation(
@@ -461,49 +415,43 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/gestures/recognizer.dart',
                     'DragStartBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DragStartBehavior.start",
             ),
-
             BridgeParameter(
               'extendBody',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'drawerBarrierDismissible',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'extendBodyBehindAppBar',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'drawerScrimColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bottomSheetScrimBuilder',
               BridgeTypeAnnotation(
@@ -515,27 +463,24 @@ class $Scaffold implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                       nullable: true,
                     ),
                     params: [
                       BridgeParameter(
-                        'null',
+                        '',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec(
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
-                        'null',
+                        '',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec(
@@ -546,7 +491,6 @@ class $Scaffold implements $Instance {
                               BridgeTypeAnnotation(
                                 BridgeTypeRef(
                                   BridgeTypeSpec('dart:core', 'double'),
-                                  [],
                                 ),
                               ),
                             ],
@@ -555,56 +499,48 @@ class $Scaffold implements $Instance {
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
               true,
               defaultValueSource: "_defaultBottomSheetScrimBuilder",
             ),
-
             BridgeParameter(
               'drawerEdgeDragWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'drawerEnableOpenDragGesture',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'endDrawerEnableOpenDragGesture',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'restorationId',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'of': BridgeMethodDef(
         BridgeFunctionDef(
@@ -614,10 +550,8 @@ class $Scaffold implements $Instance {
                 'package:flutter/src/material/scaffold.dart',
                 'ScaffoldState',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -627,17 +561,14 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'maybeOf': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -646,11 +577,9 @@ class $Scaffold implements $Instance {
                 'package:flutter/src/material/scaffold.dart',
                 'ScaffoldState',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -660,17 +589,14 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'geometryOf': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -686,13 +612,11 @@ class $Scaffold implements $Instance {
                       'package:flutter/src/material/scaffold.dart',
                       'ScaffoldGeometry',
                     ),
-                    [],
                   ),
                 ),
               ],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -702,52 +626,46 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'hasDrawer': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
+          params: [
+            BridgeParameter(
+              'context',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/widgets/framework.dart',
+                    'BuildContext',
+                  ),
+                ),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'registerForUpdates',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
           ],
-          params: [
-            BridgeParameter(
-              'context',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/widgets/framework.dart',
-                    'BuildContext',
-                  ),
-                  [],
-                ),
-              ),
-              false,
-            ),
-          ],
         ),
-
         isStatic: true,
       ),
-
       'createState': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -756,38 +674,27 @@ class $Scaffold implements $Instance {
                 'package:flutter/src/material/scaffold.dart',
                 'ScaffoldState',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'extendBody': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'drawerBarrierDismissible': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'extendBodyBehindAppBar': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'appBar': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -795,13 +702,10 @@ class $Scaffold implements $Instance {
               'package:flutter/src/widgets/preferred_size.dart',
               'PreferredSizeWidget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'body': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -809,13 +713,10 @@ class $Scaffold implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'floatingActionButton': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -823,13 +724,10 @@ class $Scaffold implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'floatingActionButtonLocation': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -837,13 +735,10 @@ class $Scaffold implements $Instance {
               'package:flutter/src/material/floating_action_button_location.dart',
               'FloatingActionButtonLocation',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'floatingActionButtonAnimator': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -851,13 +746,10 @@ class $Scaffold implements $Instance {
               'package:flutter/src/material/floating_action_button_location.dart',
               'FloatingActionButtonAnimator',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'persistentFooterButtons': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
@@ -867,15 +759,12 @@ class $Scaffold implements $Instance {
                   'package:flutter/src/widgets/framework.dart',
                   'Widget',
                 ),
-                [],
               ),
             ),
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'persistentFooterAlignment': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -883,12 +772,9 @@ class $Scaffold implements $Instance {
               'package:flutter/src/painting/alignment.dart',
               'AlignmentDirectional',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'persistentFooterDecoration': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -896,13 +782,10 @@ class $Scaffold implements $Instance {
               'package:flutter/src/painting/box_decoration.dart',
               'BoxDecoration',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'drawer': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -910,13 +793,10 @@ class $Scaffold implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onDrawerChanged': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -926,19 +806,16 @@ class $Scaffold implements $Instance {
                 BridgeParameter(
                   'isOpened',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'endDrawer': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -946,13 +823,10 @@ class $Scaffold implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onEndDrawerChanged': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -962,27 +836,22 @@ class $Scaffold implements $Instance {
                 BridgeParameter(
                   'isOpened',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'drawerScrimColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'bottomSheetScrimBuilder': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -993,27 +862,24 @@ class $Scaffold implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               params: [
                 BridgeParameter(
-                  'null',
+                  '',
                   BridgeTypeAnnotation(
                     BridgeTypeRef(
                       BridgeTypeSpec(
                         'package:flutter/src/widgets/framework.dart',
                         'BuildContext',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
-                  'null',
+                  '',
                   BridgeTypeAnnotation(
                     BridgeTypeRef(
                       BridgeTypeSpec(
@@ -1022,10 +888,7 @@ class $Scaffold implements $Instance {
                       ),
                       [
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'double'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                         ),
                       ],
                     ),
@@ -1033,21 +896,16 @@ class $Scaffold implements $Instance {
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
         ),
-        isStatic: false,
       ),
-
       'backgroundColor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'bottomNavigationBar': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1055,13 +913,10 @@ class $Scaffold implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'bottomSheet': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1069,28 +924,21 @@ class $Scaffold implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'resizeToAvoidBottomInset': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'primary': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'drawerDragStartBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -1098,44 +946,34 @@ class $Scaffold implements $Instance {
               'package:flutter/src/gestures/recognizer.dart',
               'DragStartBehavior',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'drawerEdgeDragWidth': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'drawerEnableOpenDragGesture': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'endDrawerEnableOpenDragGesture': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'restorationId': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Scaffold.new] constructor
@@ -1192,7 +1030,8 @@ class $Scaffold implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg10OrNull! as EvalCallable,
-                  "void Function(bool);export=false" + ";types=$_callbackType0",
+                  "void Function(bool);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bool isOpened) {
                     _callable.call(runtime, null, $bool(isOpened), null, 1);
                   },
@@ -1207,7 +1046,8 @@ class $Scaffold implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg12OrNull! as EvalCallable,
-                  "void Function(bool);export=false" + ";types=$_callbackType0",
+                  "void Function(bool);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bool isOpened) {
                     _callable.call(runtime, null, $bool(isOpened), null, 1);
                   },
@@ -1249,8 +1089,8 @@ class $Scaffold implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg23OrNull! as EvalCallable,
-                  "Widget? Function(BuildContext, Animation<double>);export=false" +
-                      ";types=$_callbackType0,$_callbackType1",
+                  "Widget? Function(BuildContext, Animation<double>);export=false"
+                  ";types=$_callbackType0,$_callbackType1",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext arg0,
@@ -1537,43 +1377,36 @@ class $ScaffoldMessenger implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatefulWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatefulWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -1590,13 +1423,11 @@ class $ScaffoldMessenger implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -1605,18 +1436,14 @@ class $ScaffoldMessenger implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'of': BridgeMethodDef(
         BridgeFunctionDef(
@@ -1626,10 +1453,8 @@ class $ScaffoldMessenger implements $Instance {
                 'package:flutter/src/material/scaffold.dart',
                 'ScaffoldMessengerState',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -1639,17 +1464,14 @@ class $ScaffoldMessenger implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'maybeOf': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1658,11 +1480,9 @@ class $ScaffoldMessenger implements $Instance {
                 'package:flutter/src/material/scaffold.dart',
                 'ScaffoldMessengerState',
               ),
-              [],
             ),
             nullable: true,
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -1672,17 +1492,14 @@ class $ScaffoldMessenger implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'createState': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1691,16 +1508,11 @@ class $ScaffoldMessenger implements $Instance {
                 'package:flutter/src/material/scaffold.dart',
                 'ScaffoldMessengerState',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'child': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -1709,14 +1521,12 @@ class $ScaffoldMessenger implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ScaffoldMessenger.new] constructor
@@ -1816,7 +1626,6 @@ class $ScaffoldMessengerState implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/widgets/framework.dart', 'State'),
@@ -1827,7 +1636,6 @@ class $ScaffoldMessengerState implements $Instance {
                   'package:flutter/src/material/scaffold.dart',
                   'ScaffoldMessenger',
                 ),
-                [],
               ),
             ),
           ],
@@ -1837,7 +1645,6 @@ class $ScaffoldMessengerState implements $Instance {
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -1851,7 +1658,6 @@ class $ScaffoldMessengerState implements $Instance {
                   'package:flutter/src/material/scaffold.dart',
                   'ScaffoldMessenger',
                 ),
-                [],
               ),
             ),
           ],
@@ -1861,21 +1667,14 @@ class $ScaffoldMessengerState implements $Instance {
             'package:flutter/src/scheduler/ticker.dart',
             'TickerProvider',
           ),
-          [],
         ),
       ],
     ),
     constructors: {
       '': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
-          namedParams: [],
-          params: [],
-        ),
-        isFactory: false,
+        BridgeFunctionDef(returns: BridgeTypeAnnotation($type)),
       ),
     },
-
     methods: {
       'createTicker': BridgeMethodDef(
         BridgeFunctionDef(
@@ -1885,10 +1684,8 @@ class $ScaffoldMessengerState implements $Instance {
                 'package:flutter/src/scheduler/ticker.dart',
                 'Ticker',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'onTick',
@@ -1904,13 +1701,11 @@ class $ScaffoldMessengerState implements $Instance {
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'Duration'),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
               ),
@@ -1919,17 +1714,13 @@ class $ScaffoldMessengerState implements $Instance {
           ],
         ),
       ),
-
       'toStringShort': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'toDiagnosticsNode': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1938,19 +1729,17 @@ class $ScaffoldMessengerState implements $Instance {
                 'package:flutter/src/foundation/diagnostics.dart',
                 'DiagnosticsNode',
               ),
-              [],
             ),
           ),
           namedParams: [
             BridgeParameter(
               'name',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'style',
               BridgeTypeAnnotation(
@@ -1959,17 +1748,14 @@ class $ScaffoldMessengerState implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticsTreeStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
       ),
-
       'showSnackBar': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -1985,7 +1771,6 @@ class $ScaffoldMessengerState implements $Instance {
                       'package:flutter/src/material/snack_bar.dart',
                       'SnackBar',
                     ),
-                    [],
                   ),
                 ),
                 BridgeTypeAnnotation(
@@ -1994,28 +1779,11 @@ class $ScaffoldMessengerState implements $Instance {
                       'package:flutter/src/material/snack_bar.dart',
                       'SnackBarClosedReason',
                     ),
-                    [],
                   ),
                 ),
               ],
             ),
           ),
-          namedParams: [
-            BridgeParameter(
-              'snackBarAnimationStyle',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/animation/animation_style.dart',
-                    'AnimationStyle',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'snackBar',
@@ -2025,15 +1793,28 @@ class $ScaffoldMessengerState implements $Instance {
                     'package:flutter/src/material/snack_bar.dart',
                     'SnackBar',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'snackBarAnimationStyle',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/animation/animation_style.dart',
+                    'AnimationStyle',
+                  ),
+                ),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
       ),
-
       'removeCurrentSnackBar': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
@@ -2046,17 +1827,14 @@ class $ScaffoldMessengerState implements $Instance {
                     'package:flutter/src/material/snack_bar.dart',
                     'SnackBarClosedReason',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "SnackBarClosedReason.remove",
             ),
           ],
-          params: [],
         ),
       ),
-
       'hideCurrentSnackBar': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
@@ -2069,25 +1847,19 @@ class $ScaffoldMessengerState implements $Instance {
                     'package:flutter/src/material/snack_bar.dart',
                     'SnackBarClosedReason',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "SnackBarClosedReason.hide",
             ),
           ],
-          params: [],
         ),
       ),
-
       'clearSnackBars': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'showMaterialBanner': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -2103,7 +1875,6 @@ class $ScaffoldMessengerState implements $Instance {
                       'package:flutter/src/material/banner.dart',
                       'MaterialBanner',
                     ),
-                    [],
                   ),
                 ),
                 BridgeTypeAnnotation(
@@ -2112,13 +1883,11 @@ class $ScaffoldMessengerState implements $Instance {
                       'package:flutter/src/material/banner.dart',
                       'MaterialBannerClosedReason',
                     ),
-                    [],
                   ),
                 ),
               ],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'materialBanner',
@@ -2128,7 +1897,6 @@ class $ScaffoldMessengerState implements $Instance {
                     'package:flutter/src/material/banner.dart',
                     'MaterialBanner',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -2136,7 +1904,6 @@ class $ScaffoldMessengerState implements $Instance {
           ],
         ),
       ),
-
       'removeCurrentMaterialBanner': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
@@ -2149,17 +1916,14 @@ class $ScaffoldMessengerState implements $Instance {
                     'package:flutter/src/material/banner.dart',
                     'MaterialBannerClosedReason',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "MaterialBannerClosedReason.remove",
             ),
           ],
-          params: [],
         ),
       ),
-
       'hideCurrentMaterialBanner': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
@@ -2172,22 +1936,17 @@ class $ScaffoldMessengerState implements $Instance {
                     'package:flutter/src/material/banner.dart',
                     'MaterialBannerClosedReason',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "MaterialBannerClosedReason.hide",
             ),
           ],
-          params: [],
         ),
       ),
-
       'clearMaterialBanners': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -2200,14 +1959,10 @@ class $ScaffoldMessengerState implements $Instance {
                 'package:flutter/src/material/scaffold.dart',
                 'ScaffoldMessenger',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'context': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -2216,28 +1971,20 @@ class $ScaffoldMessengerState implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'BuildContext',
               ),
-              [],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'mounted': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [ScaffoldMessengerState.new] constructor
@@ -2323,7 +2070,8 @@ class $ScaffoldMessengerState implements $Instance {
         );
         return runtime.cachedCallback(
           (r as $Value?)! as EvalCallable,
-          "void Function(Duration);export=false" + ";types=$_callbackType0",
+          "void Function(Duration);export=false"
+          ";types=$_callbackType0",
           (_callable) => (Duration elapsed) {
             _callable.call(
               runtime,

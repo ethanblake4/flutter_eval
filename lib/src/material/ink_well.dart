@@ -69,50 +69,42 @@ class $InkWell implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/material/ink_well.dart',
           'InkResponse',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/material/ink_well.dart',
             'InkResponse',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatelessWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -129,13 +121,11 @@ class $InkWell implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -144,13 +134,11 @@ class $InkWell implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTap',
               BridgeTypeAnnotation(
@@ -159,15 +147,12 @@ class $InkWell implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onDoubleTap',
               BridgeTypeAnnotation(
@@ -176,15 +161,12 @@ class $InkWell implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onLongPress',
               BridgeTypeAnnotation(
@@ -193,15 +175,12 @@ class $InkWell implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onLongPressUp',
               BridgeTypeAnnotation(
@@ -210,15 +189,12 @@ class $InkWell implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTapDown',
               BridgeTypeAnnotation(
@@ -236,20 +212,17 @@ class $InkWell implements $Instance {
                               'package:flutter/src/gestures/tap.dart',
                               'TapDownDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTapUp',
               BridgeTypeAnnotation(
@@ -267,20 +240,17 @@ class $InkWell implements $Instance {
                               'package:flutter/src/gestures/tap.dart',
                               'TapUpDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTapCancel',
               BridgeTypeAnnotation(
@@ -289,15 +259,12 @@ class $InkWell implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryTap',
               BridgeTypeAnnotation(
@@ -306,15 +273,12 @@ class $InkWell implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryTapUp',
               BridgeTypeAnnotation(
@@ -332,20 +296,17 @@ class $InkWell implements $Instance {
                               'package:flutter/src/gestures/tap.dart',
                               'TapUpDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryTapDown',
               BridgeTypeAnnotation(
@@ -363,20 +324,17 @@ class $InkWell implements $Instance {
                               'package:flutter/src/gestures/tap.dart',
                               'TapDownDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryTapCancel',
               BridgeTypeAnnotation(
@@ -385,15 +343,12 @@ class $InkWell implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onHighlightChanged',
               BridgeTypeAnnotation(
@@ -406,22 +361,17 @@ class $InkWell implements $Instance {
                       BridgeParameter(
                         'value',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onHover',
               BridgeTypeAnnotation(
@@ -434,22 +384,17 @@ class $InkWell implements $Instance {
                       BridgeParameter(
                         'value',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'mouseCursor',
               BridgeTypeAnnotation(
@@ -458,40 +403,35 @@ class $InkWell implements $Instance {
                     'package:flutter/src/services/mouse_cursor.dart',
                     'MouseCursor',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'focusColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hoverColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'highlightColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'overlayColor',
               BridgeTypeAnnotation(
@@ -502,7 +442,7 @@ class $InkWell implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                       nullable: true,
                     ),
                   ],
@@ -511,16 +451,14 @@ class $InkWell implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'splashColor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'splashFactory',
               BridgeTypeAnnotation(
@@ -529,22 +467,19 @@ class $InkWell implements $Instance {
                     'package:flutter/src/material/ink_well.dart',
                     'InteractiveInkFeatureFactory',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'radius',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'borderRadius',
               BridgeTypeAnnotation(
@@ -553,13 +488,11 @@ class $InkWell implements $Instance {
                     'package:flutter/src/painting/border_radius.dart',
                     'BorderRadius',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'customBorder',
               BridgeTypeAnnotation(
@@ -568,31 +501,27 @@ class $InkWell implements $Instance {
                     'package:flutter/src/painting/borders.dart',
                     'ShapeBorder',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'enableFeedback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'excludeFromSemantics',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'focusNode',
               BridgeTypeAnnotation(
@@ -601,22 +530,19 @@ class $InkWell implements $Instance {
                     'package:flutter/src/widgets/focus_manager.dart',
                     'FocusNode',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'canRequestFocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "true",
             ),
-
             BridgeParameter(
               'onFocusChange',
               BridgeTypeAnnotation(
@@ -629,31 +555,25 @@ class $InkWell implements $Instance {
                       BridgeParameter(
                         'value',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'autofocus',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'statesController',
               BridgeTypeAnnotation(
@@ -662,34 +582,25 @@ class $InkWell implements $Instance {
                     'package:flutter/src/widgets/widget_state.dart',
                     'WidgetStatesController',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'hoverDuration',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [InkWell.new] constructor
@@ -777,8 +688,8 @@ class $InkWell implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg6OrNull! as EvalCallable,
-                  "void Function(TapDownDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(TapDownDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.TapDownDetails details) {
                     _callable.call(
                       runtime,
@@ -805,8 +716,8 @@ class $InkWell implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg7OrNull! as EvalCallable,
-                  "void Function(TapUpDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(TapUpDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.TapUpDetails details) {
                     _callable.call(
                       runtime,
@@ -851,8 +762,8 @@ class $InkWell implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg10OrNull! as EvalCallable,
-                  "void Function(TapUpDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(TapUpDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.TapUpDetails details) {
                     _callable.call(
                       runtime,
@@ -879,8 +790,8 @@ class $InkWell implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg11OrNull! as EvalCallable,
-                  "void Function(TapDownDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(TapDownDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.TapDownDetails details) {
                     _callable.call(
                       runtime,
@@ -913,7 +824,8 @@ class $InkWell implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg13OrNull! as EvalCallable,
-                  "void Function(bool);export=false" + ";types=$_callbackType0",
+                  "void Function(bool);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bool value) {
                     _callable.call(runtime, null, $bool(value), null, 1);
                   },
@@ -927,7 +839,8 @@ class $InkWell implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg14OrNull! as EvalCallable,
-                  "void Function(bool);export=false" + ";types=$_callbackType0",
+                  "void Function(bool);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bool value) {
                     _callable.call(runtime, null, $bool(value), null, 1);
                   },
@@ -961,7 +874,8 @@ class $InkWell implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg29OrNull! as EvalCallable,
-                  "void Function(bool);export=false" + ";types=$_callbackType0",
+                  "void Function(bool);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bool value) {
                     _callable.call(runtime, null, $bool(value), null, 1);
                   },

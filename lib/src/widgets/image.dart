@@ -35,7 +35,6 @@ import 'package:dart_eval/src/eval/runtime/runtime.dart';
 import 'package:dart_eval/src/eval/runtime/typed/typed_interop.dart';
 import './framework_wrappers.dart';
 import '../supporting/flutter_painting_image_stream.dart';
-import 'dart:ui';
 import 'dart:io';
 import '../painting/image_provider.dart';
 import '../sky_engine/ui/painting.dart';
@@ -105,43 +104,36 @@ class $Image implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatefulWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatefulWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -158,13 +150,11 @@ class $Image implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'image',
               BridgeTypeAnnotation(
@@ -175,14 +165,13 @@ class $Image implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                     ),
                   ],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'frameBuilder',
               BridgeTypeAnnotation(
@@ -194,7 +183,6 @@ class $Image implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -206,12 +194,10 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -220,40 +206,32 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'frame',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                           nullable: true,
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'wasSynchronouslyLoaded',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'loadingBuilder',
               BridgeTypeAnnotation(
@@ -265,7 +243,6 @@ class $Image implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -277,12 +254,10 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -291,12 +266,10 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'loadingProgress',
                         BridgeTypeAnnotation(
@@ -305,21 +278,18 @@ class $Image implements $Instance {
                               'package:flutter/src/painting/image_stream.dart',
                               'ImageChunkEvent',
                             ),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'errorBuilder',
               BridgeTypeAnnotation(
@@ -331,7 +301,6 @@ class $Image implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -343,88 +312,74 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'error',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'stackTrace',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'StackTrace'),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'semanticLabel',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'excludeFromSemantics',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'width',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'height',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'opacity',
               BridgeTypeAnnotation(
@@ -435,7 +390,7 @@ class $Image implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                     ),
                   ],
                 ),
@@ -443,16 +398,14 @@ class $Image implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'colorBlendMode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fit',
               BridgeTypeAnnotation(
@@ -461,13 +414,11 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/box_fit.dart',
                     'BoxFit',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'alignment',
               BridgeTypeAnnotation(
@@ -476,13 +427,11 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentGeometry',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Alignment.center",
             ),
-
             BridgeParameter(
               'repeat',
               BridgeTypeAnnotation(
@@ -491,66 +440,66 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/decoration_image.dart',
                     'ImageRepeat',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "ImageRepeat.noRepeat",
             ),
-
             BridgeParameter(
               'centerSlice',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'matchTextDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'gaplessPlayback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'isAntiAlias',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'filterQuality',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality')),
               ),
               true,
               defaultValueSource: "FilterQuality.medium",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
-
       'network': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
+          params: [
+            BridgeParameter(
+              'src',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+              ),
+              false,
+            ),
+          ],
           namedParams: [
             BridgeParameter(
               'key',
@@ -560,22 +509,19 @@ class $Image implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'frameBuilder',
               BridgeTypeAnnotation(
@@ -587,7 +533,6 @@ class $Image implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -599,12 +544,10 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -613,40 +556,32 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'frame',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                           nullable: true,
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'wasSynchronouslyLoaded',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'loadingBuilder',
               BridgeTypeAnnotation(
@@ -658,7 +593,6 @@ class $Image implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -670,12 +604,10 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -684,12 +616,10 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'loadingProgress',
                         BridgeTypeAnnotation(
@@ -698,21 +628,18 @@ class $Image implements $Instance {
                               'package:flutter/src/painting/image_stream.dart',
                               'ImageChunkEvent',
                             ),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'errorBuilder',
               BridgeTypeAnnotation(
@@ -724,7 +651,6 @@ class $Image implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -736,88 +662,74 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'error',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'stackTrace',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'StackTrace'),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'semanticLabel',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'excludeFromSemantics',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'width',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'height',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'opacity',
               BridgeTypeAnnotation(
@@ -828,7 +740,7 @@ class $Image implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                     ),
                   ],
                 ),
@@ -836,16 +748,14 @@ class $Image implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'colorBlendMode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fit',
               BridgeTypeAnnotation(
@@ -854,13 +764,11 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/box_fit.dart',
                     'BoxFit',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'alignment',
               BridgeTypeAnnotation(
@@ -869,13 +777,11 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentGeometry',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Alignment.center",
             ),
-
             BridgeParameter(
               'repeat',
               BridgeTypeAnnotation(
@@ -884,92 +790,82 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/decoration_image.dart',
                     'ImageRepeat',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "ImageRepeat.noRepeat",
             ),
-
             BridgeParameter(
               'centerSlice',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'matchTextDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'gaplessPlayback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'filterQuality',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality')),
               ),
               true,
               defaultValueSource: "FilterQuality.medium",
             ),
-
             BridgeParameter(
               'isAntiAlias',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'headers',
               BridgeTypeAnnotation(
                 BridgeTypeRef(BridgeTypeSpec('dart:core', 'Map'), [
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                   ),
                 ]),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cacheWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cacheHeight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'webHtmlElementStrategy',
               BridgeTypeAnnotation(
@@ -978,29 +874,26 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/image_provider.dart',
                     'WebHtmlElementStrategy',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "WebHtmlElementStrategy.never",
             ),
           ],
+        ),
+      ),
+      'file': BridgeConstructorDef(
+        BridgeFunctionDef(
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
-              'src',
+              'file',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:io', 'File')),
               ),
               false,
             ),
           ],
-        ),
-        isFactory: false,
-      ),
-
-      'file': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'key',
@@ -1010,22 +903,19 @@ class $Image implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'frameBuilder',
               BridgeTypeAnnotation(
@@ -1037,7 +927,6 @@ class $Image implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -1049,12 +938,10 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -1063,40 +950,32 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'frame',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                           nullable: true,
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'wasSynchronouslyLoaded',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'errorBuilder',
               BridgeTypeAnnotation(
@@ -1108,7 +987,6 @@ class $Image implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -1120,88 +998,74 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'error',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'stackTrace',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'StackTrace'),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'semanticLabel',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'excludeFromSemantics',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'width',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'height',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'opacity',
               BridgeTypeAnnotation(
@@ -1212,7 +1076,7 @@ class $Image implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                     ),
                   ],
                 ),
@@ -1220,16 +1084,14 @@ class $Image implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'colorBlendMode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fit',
               BridgeTypeAnnotation(
@@ -1238,13 +1100,11 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/box_fit.dart',
                     'BoxFit',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'alignment',
               BridgeTypeAnnotation(
@@ -1253,13 +1113,11 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentGeometry',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Alignment.center",
             ),
-
             BridgeParameter(
               'repeat',
               BridgeTypeAnnotation(
@@ -1268,92 +1126,82 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/decoration_image.dart',
                     'ImageRepeat',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "ImageRepeat.noRepeat",
             ),
-
             BridgeParameter(
               'centerSlice',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'matchTextDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'gaplessPlayback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'isAntiAlias',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'filterQuality',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality')),
               ),
               true,
               defaultValueSource: "FilterQuality.medium",
             ),
-
             BridgeParameter(
               'cacheWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cacheHeight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
           ],
+        ),
+      ),
+      'asset': BridgeConstructorDef(
+        BridgeFunctionDef(
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
-              'file',
+              'name',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:io', 'File'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
           ],
-        ),
-        isFactory: false,
-      ),
-
-      'asset': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'key',
@@ -1363,13 +1211,11 @@ class $Image implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'bundle',
               BridgeTypeAnnotation(
@@ -1378,13 +1224,11 @@ class $Image implements $Instance {
                     'package:flutter/src/services/asset_bundle.dart',
                     'AssetBundle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'frameBuilder',
               BridgeTypeAnnotation(
@@ -1396,7 +1240,6 @@ class $Image implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -1408,12 +1251,10 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -1422,40 +1263,32 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'frame',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                           nullable: true,
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'wasSynchronouslyLoaded',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'errorBuilder',
               BridgeTypeAnnotation(
@@ -1467,7 +1300,6 @@ class $Image implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -1479,97 +1311,82 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'error',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'stackTrace',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'StackTrace'),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'semanticLabel',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'excludeFromSemantics',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'scale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'width',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'height',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'opacity',
               BridgeTypeAnnotation(
@@ -1580,7 +1397,7 @@ class $Image implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                     ),
                   ],
                 ),
@@ -1588,16 +1405,14 @@ class $Image implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'colorBlendMode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fit',
               BridgeTypeAnnotation(
@@ -1606,13 +1421,11 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/box_fit.dart',
                     'BoxFit',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'alignment',
               BridgeTypeAnnotation(
@@ -1621,13 +1434,11 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentGeometry',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Alignment.center",
             ),
-
             BridgeParameter(
               'repeat',
               BridgeTypeAnnotation(
@@ -1636,101 +1447,90 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/decoration_image.dart',
                     'ImageRepeat',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "ImageRepeat.noRepeat",
             ),
-
             BridgeParameter(
               'centerSlice',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'matchTextDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'gaplessPlayback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'isAntiAlias',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'package',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'filterQuality',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality')),
               ),
               true,
               defaultValueSource: "FilterQuality.medium",
             ),
-
             BridgeParameter(
               'cacheWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cacheHeight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
           ],
+        ),
+      ),
+      'memory': BridgeConstructorDef(
+        BridgeFunctionDef(
+          returns: BridgeTypeAnnotation($type),
           params: [
             BridgeParameter(
-              'name',
+              'bytes',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               ),
               false,
             ),
           ],
-        ),
-        isFactory: false,
-      ),
-
-      'memory': BridgeConstructorDef(
-        BridgeFunctionDef(
-          returns: BridgeTypeAnnotation($type),
           namedParams: [
             BridgeParameter(
               'key',
@@ -1740,22 +1540,19 @@ class $Image implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'scale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'frameBuilder',
               BridgeTypeAnnotation(
@@ -1767,7 +1564,6 @@ class $Image implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -1779,12 +1575,10 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'child',
                         BridgeTypeAnnotation(
@@ -1793,40 +1587,32 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'Widget',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'frame',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                           nullable: true,
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'wasSynchronouslyLoaded',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'bool'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'errorBuilder',
               BridgeTypeAnnotation(
@@ -1838,7 +1624,6 @@ class $Image implements $Instance {
                           'package:flutter/src/widgets/framework.dart',
                           'Widget',
                         ),
-                        [],
                       ),
                     ),
                     params: [
@@ -1850,88 +1635,74 @@ class $Image implements $Instance {
                               'package:flutter/src/widgets/framework.dart',
                               'BuildContext',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'error',
                         BridgeTypeAnnotation(
-                          BridgeTypeRef(
-                            BridgeTypeSpec('dart:core', 'Object'),
-                            [],
-                          ),
+                          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                         ),
                         false,
                       ),
-
                       BridgeParameter(
                         'stackTrace',
                         BridgeTypeAnnotation(
                           BridgeTypeRef(
                             BridgeTypeSpec('dart:core', 'StackTrace'),
-                            [],
                           ),
                           nullable: true,
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'semanticLabel',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'excludeFromSemantics',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'width',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'height',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'color',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'opacity',
               BridgeTypeAnnotation(
@@ -1942,7 +1713,7 @@ class $Image implements $Instance {
                   ),
                   [
                     BridgeTypeAnnotation(
-                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                      BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                     ),
                   ],
                 ),
@@ -1950,16 +1721,14 @@ class $Image implements $Instance {
               ),
               true,
             ),
-
             BridgeParameter(
               'colorBlendMode',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'fit',
               BridgeTypeAnnotation(
@@ -1968,13 +1737,11 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/box_fit.dart',
                     'BoxFit',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'alignment',
               BridgeTypeAnnotation(
@@ -1983,13 +1750,11 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/alignment.dart',
                     'AlignmentGeometry',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Alignment.center",
             ),
-
             BridgeParameter(
               'repeat',
               BridgeTypeAnnotation(
@@ -1998,93 +1763,71 @@ class $Image implements $Instance {
                     'package:flutter/src/painting/decoration_image.dart',
                     'ImageRepeat',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "ImageRepeat.noRepeat",
             ),
-
             BridgeParameter(
               'centerSlice',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'matchTextDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'gaplessPlayback',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'isAntiAlias',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'filterQuality',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality')),
               ),
               true,
               defaultValueSource: "FilterQuality.medium",
             ),
-
             BridgeParameter(
               'cacheWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'cacheHeight',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [
-            BridgeParameter(
-              'bytes',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:typed_data', 'Uint8List'),
-                  [],
-                ),
-              ),
-              false,
-            ),
-          ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'createState': BridgeMethodDef(
         BridgeFunctionDef(
@@ -2094,28 +1837,14 @@ class $Image implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'State',
               ),
-              [
-                BridgeTypeAnnotation(
-                  BridgeTypeRef(
-                    BridgeTypeSpec(
-                      'package:flutter/src/widgets/image.dart',
-                      'Image',
-                    ),
-                    [],
-                  ),
-                ),
-              ],
+              [BridgeTypeAnnotation($type)],
             ),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -2125,7 +1854,6 @@ class $Image implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -2134,8 +1862,6 @@ class $Image implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'image': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -2146,14 +1872,12 @@ class $Image implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
               ),
             ],
           ),
         ),
-        isStatic: false,
       ),
-
       'frameBuilder': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2164,7 +1888,6 @@ class $Image implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               params: [
@@ -2176,12 +1899,10 @@ class $Image implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'BuildContext',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'child',
                   BridgeTypeAnnotation(
@@ -2190,37 +1911,31 @@ class $Image implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'Widget',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'frame',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                     nullable: true,
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'wasSynchronouslyLoaded',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'loadingBuilder': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2231,7 +1946,6 @@ class $Image implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               params: [
@@ -2243,12 +1957,10 @@ class $Image implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'BuildContext',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'child',
                   BridgeTypeAnnotation(
@@ -2257,12 +1969,10 @@ class $Image implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'Widget',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'loadingProgress',
                   BridgeTypeAnnotation(
@@ -2271,21 +1981,17 @@ class $Image implements $Instance {
                         'package:flutter/src/painting/image_stream.dart',
                         'ImageChunkEvent',
                       ),
-                      [],
                     ),
                     nullable: true,
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'errorBuilder': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2296,7 +2002,6 @@ class $Image implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               params: [
@@ -2308,64 +2013,49 @@ class $Image implements $Instance {
                         'package:flutter/src/widgets/framework.dart',
                         'BuildContext',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'error',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object'), []),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'Object')),
                   ),
                   false,
                 ),
-
                 BridgeParameter(
                   'stackTrace',
                   BridgeTypeAnnotation(
-                    BridgeTypeRef(
-                      BridgeTypeSpec('dart:core', 'StackTrace'),
-                      [],
-                    ),
+                    BridgeTypeRef(BridgeTypeSpec('dart:core', 'StackTrace')),
                     nullable: true,
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'width': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'height': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'color': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'opacity': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2375,30 +2065,24 @@ class $Image implements $Instance {
             ),
             [
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
             ],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'filterQuality': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FilterQuality')),
         ),
-        isStatic: false,
       ),
-
       'colorBlendMode': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'fit': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2406,13 +2090,10 @@ class $Image implements $Instance {
               'package:flutter/src/painting/box_fit.dart',
               'BoxFit',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'alignment': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2420,12 +2101,9 @@ class $Image implements $Instance {
               'package:flutter/src/painting/alignment.dart',
               'AlignmentGeometry',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'repeat': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -2433,58 +2111,44 @@ class $Image implements $Instance {
               'package:flutter/src/painting/decoration_image.dart',
               'ImageRepeat',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'centerSlice': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Rect')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'matchTextDirection': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'gaplessPlayback': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'semanticLabel': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'excludeFromSemantics': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'isAntiAlias': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Image.new] constructor
@@ -2537,8 +2201,8 @@ class $Image implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg2OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Widget, int?, bool);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2,$_callbackType3",
+                  "Widget Function(BuildContext, Widget, int?, bool);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2,$_callbackType3",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -2593,8 +2257,8 @@ class $Image implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg3OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Widget, ImageChunkEvent?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2",
+                  "Widget Function(BuildContext, Widget, ImageChunkEvent?);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -2647,8 +2311,8 @@ class $Image implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg4OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Object, StackTrace?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2",
+                  "Widget Function(BuildContext, Object, StackTrace?);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -2771,8 +2435,8 @@ class $Image implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg3OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Widget, int?, bool);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2,$_callbackType3",
+                  "Widget Function(BuildContext, Widget, int?, bool);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2,$_callbackType3",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -2827,8 +2491,8 @@ class $Image implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg4OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Widget, ImageChunkEvent?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2",
+                  "Widget Function(BuildContext, Widget, ImageChunkEvent?);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -2881,8 +2545,8 @@ class $Image implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg5OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Object, StackTrace?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2",
+                  "Widget Function(BuildContext, Object, StackTrace?);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -3011,8 +2675,8 @@ class $Image implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg3OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Widget, int?, bool);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2,$_callbackType3",
+                  "Widget Function(BuildContext, Widget, int?, bool);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2,$_callbackType3",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -3061,8 +2725,8 @@ class $Image implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg4OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Object, StackTrace?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2",
+                  "Widget Function(BuildContext, Object, StackTrace?);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -3186,8 +2850,8 @@ class $Image implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg3OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Widget, int?, bool);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2,$_callbackType3",
+                  "Widget Function(BuildContext, Widget, int?, bool);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2,$_callbackType3",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -3236,8 +2900,8 @@ class $Image implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg4OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Object, StackTrace?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2",
+                  "Widget Function(BuildContext, Object, StackTrace?);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -3361,8 +3025,8 @@ class $Image implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg3OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Widget, int?, bool);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2,$_callbackType3",
+                  "Widget Function(BuildContext, Widget, int?, bool);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2,$_callbackType3",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,
@@ -3411,8 +3075,8 @@ class $Image implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg4OrNull! as EvalCallable,
-                  "Widget Function(BuildContext, Object, StackTrace?);export=false" +
-                      ";types=$_callbackType0,$_callbackType1,$_callbackType2",
+                  "Widget Function(BuildContext, Object, StackTrace?);export=false"
+                  ";types=$_callbackType0,$_callbackType1,$_callbackType2",
                   (_callable) =>
                       (
                         bindgenNative0.BuildContext context,

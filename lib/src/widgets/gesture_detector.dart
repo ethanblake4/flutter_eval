@@ -82,43 +82,36 @@ class $GestureDetector implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatelessWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatelessWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -135,13 +128,11 @@ class $GestureDetector implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -150,13 +141,11 @@ class $GestureDetector implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTapDown',
               BridgeTypeAnnotation(
@@ -174,20 +163,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/tap.dart',
                               'TapDownDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTapUp',
               BridgeTypeAnnotation(
@@ -205,20 +191,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/tap.dart',
                               'TapUpDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTap',
               BridgeTypeAnnotation(
@@ -227,15 +210,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTapMove',
               BridgeTypeAnnotation(
@@ -253,20 +233,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/tap.dart',
                               'TapMoveDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTapCancel',
               BridgeTypeAnnotation(
@@ -275,15 +252,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryTap',
               BridgeTypeAnnotation(
@@ -292,15 +266,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryTapDown',
               BridgeTypeAnnotation(
@@ -318,20 +289,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/tap.dart',
                               'TapDownDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryTapUp',
               BridgeTypeAnnotation(
@@ -349,20 +317,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/tap.dart',
                               'TapUpDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryTapCancel',
               BridgeTypeAnnotation(
@@ -371,15 +336,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTertiaryTapDown',
               BridgeTypeAnnotation(
@@ -397,20 +359,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/tap.dart',
                               'TapDownDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTertiaryTapUp',
               BridgeTypeAnnotation(
@@ -428,20 +387,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/tap.dart',
                               'TapUpDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTertiaryTapCancel',
               BridgeTypeAnnotation(
@@ -450,15 +406,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onDoubleTapDown',
               BridgeTypeAnnotation(
@@ -476,20 +429,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/tap.dart',
                               'TapDownDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onDoubleTap',
               BridgeTypeAnnotation(
@@ -498,15 +448,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onDoubleTapCancel',
               BridgeTypeAnnotation(
@@ -515,15 +462,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onLongPressDown',
               BridgeTypeAnnotation(
@@ -541,20 +485,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/long_press.dart',
                               'LongPressDownDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onLongPressCancel',
               BridgeTypeAnnotation(
@@ -563,15 +504,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onLongPress',
               BridgeTypeAnnotation(
@@ -580,15 +518,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onLongPressStart',
               BridgeTypeAnnotation(
@@ -606,20 +541,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/long_press.dart',
                               'LongPressStartDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onLongPressMoveUpdate',
               BridgeTypeAnnotation(
@@ -637,20 +569,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/long_press.dart',
                               'LongPressMoveUpdateDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onLongPressUp',
               BridgeTypeAnnotation(
@@ -659,15 +588,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onLongPressEnd',
               BridgeTypeAnnotation(
@@ -685,20 +611,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/long_press.dart',
                               'LongPressEndDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryLongPressDown',
               BridgeTypeAnnotation(
@@ -716,20 +639,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/long_press.dart',
                               'LongPressDownDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryLongPressCancel',
               BridgeTypeAnnotation(
@@ -738,15 +658,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryLongPress',
               BridgeTypeAnnotation(
@@ -755,15 +672,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryLongPressStart',
               BridgeTypeAnnotation(
@@ -781,20 +695,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/long_press.dart',
                               'LongPressStartDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryLongPressMoveUpdate',
               BridgeTypeAnnotation(
@@ -812,20 +723,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/long_press.dart',
                               'LongPressMoveUpdateDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryLongPressUp',
               BridgeTypeAnnotation(
@@ -834,15 +742,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onSecondaryLongPressEnd',
               BridgeTypeAnnotation(
@@ -860,20 +765,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/long_press.dart',
                               'LongPressEndDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTertiaryLongPressDown',
               BridgeTypeAnnotation(
@@ -891,20 +793,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/long_press.dart',
                               'LongPressDownDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTertiaryLongPressCancel',
               BridgeTypeAnnotation(
@@ -913,15 +812,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTertiaryLongPress',
               BridgeTypeAnnotation(
@@ -930,15 +826,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTertiaryLongPressStart',
               BridgeTypeAnnotation(
@@ -956,20 +849,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/long_press.dart',
                               'LongPressStartDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTertiaryLongPressMoveUpdate',
               BridgeTypeAnnotation(
@@ -987,20 +877,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/long_press.dart',
                               'LongPressMoveUpdateDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTertiaryLongPressUp',
               BridgeTypeAnnotation(
@@ -1009,15 +896,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onTertiaryLongPressEnd',
               BridgeTypeAnnotation(
@@ -1035,20 +919,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/long_press.dart',
                               'LongPressEndDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onVerticalDragDown',
               BridgeTypeAnnotation(
@@ -1066,20 +947,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/drag_details.dart',
                               'DragDownDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onVerticalDragStart',
               BridgeTypeAnnotation(
@@ -1097,20 +975,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/drag_details.dart',
                               'DragStartDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onVerticalDragUpdate',
               BridgeTypeAnnotation(
@@ -1128,20 +1003,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/drag_details.dart',
                               'DragUpdateDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onVerticalDragEnd',
               BridgeTypeAnnotation(
@@ -1159,20 +1031,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/drag_details.dart',
                               'DragEndDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onVerticalDragCancel',
               BridgeTypeAnnotation(
@@ -1181,15 +1050,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onHorizontalDragDown',
               BridgeTypeAnnotation(
@@ -1207,20 +1073,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/drag_details.dart',
                               'DragDownDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onHorizontalDragStart',
               BridgeTypeAnnotation(
@@ -1238,20 +1101,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/drag_details.dart',
                               'DragStartDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onHorizontalDragUpdate',
               BridgeTypeAnnotation(
@@ -1269,20 +1129,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/drag_details.dart',
                               'DragUpdateDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onHorizontalDragEnd',
               BridgeTypeAnnotation(
@@ -1300,20 +1157,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/drag_details.dart',
                               'DragEndDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onHorizontalDragCancel',
               BridgeTypeAnnotation(
@@ -1322,15 +1176,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onForcePressStart',
               BridgeTypeAnnotation(
@@ -1348,20 +1199,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/force_press.dart',
                               'ForcePressDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onForcePressPeak',
               BridgeTypeAnnotation(
@@ -1379,20 +1227,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/force_press.dart',
                               'ForcePressDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onForcePressUpdate',
               BridgeTypeAnnotation(
@@ -1410,20 +1255,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/force_press.dart',
                               'ForcePressDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onForcePressEnd',
               BridgeTypeAnnotation(
@@ -1441,20 +1283,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/force_press.dart',
                               'ForcePressDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onPanDown',
               BridgeTypeAnnotation(
@@ -1472,20 +1311,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/drag_details.dart',
                               'DragDownDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onPanStart',
               BridgeTypeAnnotation(
@@ -1503,20 +1339,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/drag_details.dart',
                               'DragStartDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onPanUpdate',
               BridgeTypeAnnotation(
@@ -1534,20 +1367,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/drag_details.dart',
                               'DragUpdateDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onPanEnd',
               BridgeTypeAnnotation(
@@ -1565,20 +1395,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/drag_details.dart',
                               'DragEndDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onPanCancel',
               BridgeTypeAnnotation(
@@ -1587,15 +1414,12 @@ class $GestureDetector implements $Instance {
                     returns: BridgeTypeAnnotation(
                       BridgeTypeRef(CoreTypes.voidType),
                     ),
-                    params: [],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onScaleStart',
               BridgeTypeAnnotation(
@@ -1613,20 +1437,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/scale.dart',
                               'ScaleStartDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onScaleUpdate',
               BridgeTypeAnnotation(
@@ -1644,20 +1465,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/scale.dart',
                               'ScaleUpdateDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'onScaleEnd',
               BridgeTypeAnnotation(
@@ -1675,20 +1493,17 @@ class $GestureDetector implements $Instance {
                               'package:flutter/src/gestures/scale.dart',
                               'ScaleEndDetails',
                             ),
-                            [],
                           ),
                         ),
                         false,
                       ),
                     ],
-                    namedParams: [],
                   ),
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'behavior',
               BridgeTypeAnnotation(
@@ -1697,22 +1512,19 @@ class $GestureDetector implements $Instance {
                     'package:flutter/src/rendering/proxy_box.dart',
                     'HitTestBehavior',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'excludeFromSemantics',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'dragStartBehavior',
               BridgeTypeAnnotation(
@@ -1721,31 +1533,27 @@ class $GestureDetector implements $Instance {
                     'package:flutter/src/gestures/recognizer.dart',
                     'DragStartBehavior',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "DragStartBehavior.start",
             ),
-
             BridgeParameter(
               'trackpadScrollCausesScale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
               ),
               true,
               defaultValueSource: "false",
             ),
-
             BridgeParameter(
               'trackpadScrollToScaleFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               true,
               defaultValueSource: "kDefaultTrackpadScrollToScaleFactor",
             ),
-
             BridgeParameter(
               'supportedDevices',
               BridgeTypeAnnotation(
@@ -1753,7 +1561,6 @@ class $GestureDetector implements $Instance {
                   BridgeTypeAnnotation(
                     BridgeTypeRef(
                       BridgeTypeSpec('dart:ui', 'PointerDeviceKind'),
-                      [],
                     ),
                   ),
                 ]),
@@ -1762,12 +1569,9 @@ class $GestureDetector implements $Instance {
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'build': BridgeMethodDef(
         BridgeFunctionDef(
@@ -1777,10 +1581,8 @@ class $GestureDetector implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -1790,7 +1592,6 @@ class $GestureDetector implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1798,11 +1599,9 @@ class $GestureDetector implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -1812,7 +1611,6 @@ class $GestureDetector implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -1821,8 +1619,6 @@ class $GestureDetector implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'child': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -1831,13 +1627,10 @@ class $GestureDetector implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTapDown': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1852,20 +1645,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/tap.dart',
                         'TapDownDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTapUp': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1880,34 +1669,26 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/tap.dart',
                         'TapUpDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTap': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTapMove': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1922,48 +1703,36 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/tap.dart',
                         'TapMoveDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTapCancel': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onSecondaryTap': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onSecondaryTapDown': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -1978,20 +1747,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/tap.dart',
                         'TapDownDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onSecondaryTapUp': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2006,34 +1771,26 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/tap.dart',
                         'TapUpDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onSecondaryTapCancel': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTertiaryTapDown': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2048,20 +1805,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/tap.dart',
                         'TapDownDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTertiaryTapUp': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2076,34 +1829,26 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/tap.dart',
                         'TapUpDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTertiaryTapCancel': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onDoubleTapDown': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2118,48 +1863,36 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/tap.dart',
                         'TapDownDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onDoubleTap': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onDoubleTapCancel': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onLongPressDown': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2174,48 +1907,36 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/long_press.dart',
                         'LongPressDownDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onLongPressCancel': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onLongPress': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onLongPressStart': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2230,20 +1951,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/long_press.dart',
                         'LongPressStartDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onLongPressMoveUpdate': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2258,34 +1975,26 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/long_press.dart',
                         'LongPressMoveUpdateDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onLongPressUp': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onLongPressEnd': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2300,20 +2009,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/long_press.dart',
                         'LongPressEndDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onSecondaryLongPressDown': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2328,48 +2033,36 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/long_press.dart',
                         'LongPressDownDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onSecondaryLongPressCancel': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onSecondaryLongPress': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onSecondaryLongPressStart': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2384,20 +2077,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/long_press.dart',
                         'LongPressStartDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onSecondaryLongPressMoveUpdate': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2412,34 +2101,26 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/long_press.dart',
                         'LongPressMoveUpdateDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onSecondaryLongPressUp': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onSecondaryLongPressEnd': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2454,20 +2135,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/long_press.dart',
                         'LongPressEndDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTertiaryLongPressDown': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2482,48 +2159,36 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/long_press.dart',
                         'LongPressDownDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTertiaryLongPressCancel': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTertiaryLongPress': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTertiaryLongPressStart': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2538,20 +2203,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/long_press.dart',
                         'LongPressStartDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTertiaryLongPressMoveUpdate': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2566,34 +2227,26 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/long_press.dart',
                         'LongPressMoveUpdateDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTertiaryLongPressUp': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onTertiaryLongPressEnd': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2608,20 +2261,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/long_press.dart',
                         'LongPressEndDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onVerticalDragDown': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2636,20 +2285,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/drag_details.dart',
                         'DragDownDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onVerticalDragStart': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2664,20 +2309,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/drag_details.dart',
                         'DragStartDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onVerticalDragUpdate': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2692,20 +2333,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/drag_details.dart',
                         'DragUpdateDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onVerticalDragEnd': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2720,34 +2357,26 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/drag_details.dart',
                         'DragEndDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onVerticalDragCancel': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onHorizontalDragDown': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2762,20 +2391,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/drag_details.dart',
                         'DragDownDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onHorizontalDragStart': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2790,20 +2415,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/drag_details.dart',
                         'DragStartDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onHorizontalDragUpdate': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2818,20 +2439,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/drag_details.dart',
                         'DragUpdateDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onHorizontalDragEnd': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2846,34 +2463,26 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/drag_details.dart',
                         'DragEndDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onHorizontalDragCancel': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onPanDown': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2888,20 +2497,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/drag_details.dart',
                         'DragDownDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onPanStart': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2916,20 +2521,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/drag_details.dart',
                         'DragStartDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onPanUpdate': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2944,20 +2545,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/drag_details.dart',
                         'DragUpdateDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onPanEnd': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -2972,34 +2569,26 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/drag_details.dart',
                         'DragEndDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onPanCancel': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
             BridgeFunctionDef(
               returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-              params: [],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onScaleStart': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -3014,20 +2603,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/scale.dart',
                         'ScaleStartDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onScaleUpdate': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -3042,20 +2627,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/scale.dart',
                         'ScaleUpdateDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onScaleEnd': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -3070,20 +2651,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/scale.dart',
                         'ScaleEndDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onForcePressStart': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -3098,20 +2675,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/force_press.dart',
                         'ForcePressDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onForcePressPeak': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -3126,20 +2699,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/force_press.dart',
                         'ForcePressDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onForcePressUpdate': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -3154,20 +2723,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/force_press.dart',
                         'ForcePressDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'onForcePressEnd': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef.genericFunction(
@@ -3182,20 +2747,16 @@ class $GestureDetector implements $Instance {
                         'package:flutter/src/gestures/force_press.dart',
                         'ForcePressDetails',
                       ),
-                      [],
                     ),
                   ),
                   false,
                 ),
               ],
-              namedParams: [],
             ),
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'behavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -3203,20 +2764,15 @@ class $GestureDetector implements $Instance {
               'package:flutter/src/rendering/proxy_box.dart',
               'HitTestBehavior',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'excludeFromSemantics': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'dragStartBehavior': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -3224,40 +2780,32 @@ class $GestureDetector implements $Instance {
               'package:flutter/src/gestures/recognizer.dart',
               'DragStartBehavior',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'supportedDevices': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'Set'), [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind')),
             ),
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'trackpadScrollCausesScale': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
         ),
-        isStatic: false,
       ),
-
       'trackpadScrollToScaleFactor': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [GestureDetector.new] constructor
@@ -3342,8 +2890,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg2OrNull! as EvalCallable,
-                  "void Function(TapDownDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(TapDownDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.TapDownDetails details) {
                     _callable.call(
                       runtime,
@@ -3370,8 +2918,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg3OrNull! as EvalCallable,
-                  "void Function(TapUpDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(TapUpDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.TapUpDetails details) {
                     _callable.call(
                       runtime,
@@ -3407,8 +2955,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg5OrNull! as EvalCallable,
-                  "void Function(TapMoveDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(TapMoveDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.TapMoveDetails details) {
                     _callable.call(
                       runtime,
@@ -3453,8 +3001,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg8OrNull! as EvalCallable,
-                  "void Function(TapDownDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(TapDownDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.TapDownDetails details) {
                     _callable.call(
                       runtime,
@@ -3481,8 +3029,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg9OrNull! as EvalCallable,
-                  "void Function(TapUpDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(TapUpDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.TapUpDetails details) {
                     _callable.call(
                       runtime,
@@ -3518,8 +3066,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg11OrNull! as EvalCallable,
-                  "void Function(TapDownDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(TapDownDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.TapDownDetails details) {
                     _callable.call(
                       runtime,
@@ -3546,8 +3094,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg12OrNull! as EvalCallable,
-                  "void Function(TapUpDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(TapUpDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.TapUpDetails details) {
                     _callable.call(
                       runtime,
@@ -3583,8 +3131,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg14OrNull! as EvalCallable,
-                  "void Function(TapDownDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(TapDownDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative0.TapDownDetails details) {
                     _callable.call(
                       runtime,
@@ -3629,8 +3177,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg17OrNull! as EvalCallable,
-                  "void Function(LongPressDownDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(LongPressDownDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative1.LongPressDownDetails details) {
                     _callable.call(
                       runtime,
@@ -3675,8 +3223,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg20OrNull! as EvalCallable,
-                  "void Function(LongPressStartDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(LongPressStartDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) =>
                       (bindgenNative1.LongPressStartDetails details) {
                         _callable.call(
@@ -3704,8 +3252,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg21OrNull! as EvalCallable,
-                  "void Function(LongPressMoveUpdateDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(LongPressMoveUpdateDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) =>
                       (bindgenNative1.LongPressMoveUpdateDetails details) {
                         _callable.call(
@@ -3742,8 +3290,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg23OrNull! as EvalCallable,
-                  "void Function(LongPressEndDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(LongPressEndDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative1.LongPressEndDetails details) {
                     _callable.call(
                       runtime,
@@ -3770,8 +3318,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg24OrNull! as EvalCallable,
-                  "void Function(LongPressDownDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(LongPressDownDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative1.LongPressDownDetails details) {
                     _callable.call(
                       runtime,
@@ -3817,8 +3365,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg27OrNull! as EvalCallable,
-                  "void Function(LongPressStartDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(LongPressStartDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) =>
                       (bindgenNative1.LongPressStartDetails details) {
                         _callable.call(
@@ -3847,8 +3395,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg28OrNull! as EvalCallable,
-                  "void Function(LongPressMoveUpdateDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(LongPressMoveUpdateDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) =>
                       (bindgenNative1.LongPressMoveUpdateDetails details) {
                         _callable.call(
@@ -3885,8 +3433,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg30OrNull! as EvalCallable,
-                  "void Function(LongPressEndDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(LongPressEndDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative1.LongPressEndDetails details) {
                     _callable.call(
                       runtime,
@@ -3913,8 +3461,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg31OrNull! as EvalCallable,
-                  "void Function(LongPressDownDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(LongPressDownDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative1.LongPressDownDetails details) {
                     _callable.call(
                       runtime,
@@ -3959,8 +3507,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg34OrNull! as EvalCallable,
-                  "void Function(LongPressStartDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(LongPressStartDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) =>
                       (bindgenNative1.LongPressStartDetails details) {
                         _callable.call(
@@ -3989,8 +3537,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg35OrNull! as EvalCallable,
-                  "void Function(LongPressMoveUpdateDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(LongPressMoveUpdateDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) =>
                       (bindgenNative1.LongPressMoveUpdateDetails details) {
                         _callable.call(
@@ -4027,8 +3575,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg37OrNull! as EvalCallable,
-                  "void Function(LongPressEndDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(LongPressEndDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative1.LongPressEndDetails details) {
                     _callable.call(
                       runtime,
@@ -4055,8 +3603,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg38OrNull! as EvalCallable,
-                  "void Function(DragDownDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(DragDownDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.DragDownDetails details) {
                     _callable.call(
                       runtime,
@@ -4083,8 +3631,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg39OrNull! as EvalCallable,
-                  "void Function(DragStartDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(DragStartDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.DragStartDetails details) {
                     _callable.call(
                       runtime,
@@ -4111,8 +3659,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg40OrNull! as EvalCallable,
-                  "void Function(DragUpdateDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(DragUpdateDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.DragUpdateDetails details) {
                     _callable.call(
                       runtime,
@@ -4139,8 +3687,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg41OrNull! as EvalCallable,
-                  "void Function(DragEndDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(DragEndDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.DragEndDetails details) {
                     _callable.call(
                       runtime,
@@ -4176,8 +3724,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg43OrNull! as EvalCallable,
-                  "void Function(DragDownDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(DragDownDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.DragDownDetails details) {
                     _callable.call(
                       runtime,
@@ -4204,8 +3752,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg44OrNull! as EvalCallable,
-                  "void Function(DragStartDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(DragStartDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.DragStartDetails details) {
                     _callable.call(
                       runtime,
@@ -4232,8 +3780,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg45OrNull! as EvalCallable,
-                  "void Function(DragUpdateDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(DragUpdateDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.DragUpdateDetails details) {
                     _callable.call(
                       runtime,
@@ -4260,8 +3808,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg46OrNull! as EvalCallable,
-                  "void Function(DragEndDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(DragEndDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.DragEndDetails details) {
                     _callable.call(
                       runtime,
@@ -4297,8 +3845,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg48OrNull! as EvalCallable,
-                  "void Function(ForcePressDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(ForcePressDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative3.ForcePressDetails details) {
                     _callable.call(
                       runtime,
@@ -4325,8 +3873,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg49OrNull! as EvalCallable,
-                  "void Function(ForcePressDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(ForcePressDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative3.ForcePressDetails details) {
                     _callable.call(
                       runtime,
@@ -4353,8 +3901,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg50OrNull! as EvalCallable,
-                  "void Function(ForcePressDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(ForcePressDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative3.ForcePressDetails details) {
                     _callable.call(
                       runtime,
@@ -4381,8 +3929,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg51OrNull! as EvalCallable,
-                  "void Function(ForcePressDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(ForcePressDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative3.ForcePressDetails details) {
                     _callable.call(
                       runtime,
@@ -4409,8 +3957,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg52OrNull! as EvalCallable,
-                  "void Function(DragDownDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(DragDownDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.DragDownDetails details) {
                     _callable.call(
                       runtime,
@@ -4437,8 +3985,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg53OrNull! as EvalCallable,
-                  "void Function(DragStartDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(DragStartDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.DragStartDetails details) {
                     _callable.call(
                       runtime,
@@ -4465,8 +4013,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg54OrNull! as EvalCallable,
-                  "void Function(DragUpdateDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(DragUpdateDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.DragUpdateDetails details) {
                     _callable.call(
                       runtime,
@@ -4493,8 +4041,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg55OrNull! as EvalCallable,
-                  "void Function(DragEndDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(DragEndDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative2.DragEndDetails details) {
                     _callable.call(
                       runtime,
@@ -4530,8 +4078,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg57OrNull! as EvalCallable,
-                  "void Function(ScaleStartDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(ScaleStartDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative4.ScaleStartDetails details) {
                     _callable.call(
                       runtime,
@@ -4558,8 +4106,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg58OrNull! as EvalCallable,
-                  "void Function(ScaleUpdateDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(ScaleUpdateDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative4.ScaleUpdateDetails details) {
                     _callable.call(
                       runtime,
@@ -4586,8 +4134,8 @@ class $GestureDetector implements $Instance {
                 );
                 return runtime.cachedCallback(
                   _arg59OrNull! as EvalCallable,
-                  "void Function(ScaleEndDetails);export=false" +
-                      ";types=$_callbackType0",
+                  "void Function(ScaleEndDetails);export=false"
+                  ";types=$_callbackType0",
                   (_callable) => (bindgenNative4.ScaleEndDetails details) {
                     _callable.call(
                       runtime,

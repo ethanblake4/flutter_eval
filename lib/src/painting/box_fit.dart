@@ -67,7 +67,6 @@ class $BoxFit implements $Instance {
   /// Compile-time class declaration of [$BoxFit]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: [
       'fill',
       'contain',
@@ -77,30 +76,17 @@ class $BoxFit implements $Instance {
       'none',
       'scaleDown',
     ],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/painting/box_fit.dart',
-                  'BoxFit',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'fill': $BoxFit.wrap(BoxFit.fill),
     'contain': $BoxFit.wrap(BoxFit.contain),

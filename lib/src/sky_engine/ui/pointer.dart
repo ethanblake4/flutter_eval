@@ -246,7 +246,6 @@ class $PointerDeviceKind implements $Instance {
   /// Compile-time class declaration of [$PointerDeviceKind]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: [
       'touch',
       'mouse',
@@ -255,24 +254,17 @@ class $PointerDeviceKind implements $Instance {
       'trackpad',
       'unknown',
     ],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind'), []),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'touch': $PointerDeviceKind.wrap(PointerDeviceKind.touch),
     'mouse': $PointerDeviceKind.wrap(PointerDeviceKind.mouse),

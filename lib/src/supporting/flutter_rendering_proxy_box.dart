@@ -85,36 +85,26 @@ class $CustomClipper<T> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-
-      generics: {'T': BridgeGenericParam()},
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/foundation/change_notifier.dart',
           'Listenable',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/change_notifier.dart',
             'Listenable',
           ),
-          [],
         ),
       ],
+      isAbstract: true,
+      generics: {'T': BridgeGenericParam()},
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -170,53 +160,45 @@ class $RenderAspectRatio implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/proxy_box.dart',
             'RenderProxyBox',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/rendering/box.dart', 'RenderBox'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/object.dart',
             'RenderObject',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/hit_test.dart',
             'HitTestTarget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTreeMixin',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -230,7 +212,6 @@ class $RenderAspectRatio implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
           ],
@@ -247,7 +228,6 @@ class $RenderAspectRatio implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
           ],
@@ -255,13 +235,8 @@ class $RenderAspectRatio implements $Instance {
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -312,53 +287,45 @@ class $RenderClipRRect implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/proxy_box.dart',
             'RenderProxyBox',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/rendering/box.dart', 'RenderBox'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/object.dart',
             'RenderObject',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/hit_test.dart',
             'HitTestTarget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTreeMixin',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -372,7 +339,6 @@ class $RenderClipRRect implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
           ],
@@ -389,7 +355,6 @@ class $RenderClipRRect implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
           ],
@@ -397,13 +362,8 @@ class $RenderClipRRect implements $Instance {
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -454,53 +414,45 @@ class $RenderConstrainedBox implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/proxy_box.dart',
             'RenderProxyBox',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/rendering/box.dart', 'RenderBox'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/object.dart',
             'RenderObject',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/hit_test.dart',
             'HitTestTarget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTreeMixin',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -514,7 +466,6 @@ class $RenderConstrainedBox implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
           ],
@@ -531,7 +482,6 @@ class $RenderConstrainedBox implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
           ],
@@ -539,13 +489,8 @@ class $RenderConstrainedBox implements $Instance {
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -596,53 +541,45 @@ class $RenderFittedBox implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/proxy_box.dart',
             'RenderProxyBox',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/rendering/box.dart', 'RenderBox'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/object.dart',
             'RenderObject',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/hit_test.dart',
             'HitTestTarget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTreeMixin',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -656,7 +593,6 @@ class $RenderFittedBox implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
           ],
@@ -673,7 +609,6 @@ class $RenderFittedBox implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
           ],
@@ -681,13 +616,8 @@ class $RenderFittedBox implements $Instance {
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -738,46 +668,39 @@ class $RenderProxyBox implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/rendering/box.dart', 'RenderBox'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/object.dart',
             'RenderObject',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/hit_test.dart',
             'HitTestTarget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTreeMixin',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -791,7 +714,6 @@ class $RenderProxyBox implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
           ],
@@ -808,7 +730,6 @@ class $RenderProxyBox implements $Instance {
                   'package:flutter/src/rendering/box.dart',
                   'RenderBox',
                 ),
-                [],
               ),
             ),
           ],
@@ -816,13 +737,8 @@ class $RenderProxyBox implements $Instance {
       ],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -860,57 +776,39 @@ class $RenderProxyBoxMixin<T extends RenderBox> implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-      isAbstract: true,
-      generics: {
-        'T': BridgeGenericParam(
-          $extends: BridgeTypeRef(
-            BridgeTypeSpec(
-              'package:flutter/src/rendering/box.dart',
-              'RenderBox',
-            ),
-            [],
-          ),
-        ),
-      },
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec('package:flutter/src/rendering/box.dart', 'RenderBox'),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/rendering/object.dart',
             'RenderObject',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/hit_test.dart',
             'HitTestTarget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTreeMixin',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
@@ -920,10 +818,21 @@ class $RenderProxyBoxMixin<T extends RenderBox> implements $Instance {
           [BridgeTypeAnnotation(BridgeTypeRef.ref('T'))],
         ),
       ],
+      isAbstract: true,
+      generics: {
+        'T': BridgeGenericParam(
+          $extends: BridgeTypeRef(
+            BridgeTypeSpec(
+              'package:flutter/src/rendering/box.dart',
+              'RenderBox',
+            ),
+          ),
+        ),
+      },
     ),
     constructors: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
   static void configureForRuntime(Runtime runtime) {}
   static void configureForCompile(BridgeDeclarationRegistry registry) =>

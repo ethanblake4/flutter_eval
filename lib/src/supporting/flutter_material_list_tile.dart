@@ -82,32 +82,18 @@ class $ListTileControlAffinity implements $Instance {
   /// Compile-time class declaration of [$ListTileControlAffinity]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['leading', 'trailing', 'platform'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/material/list_tile.dart',
-                  'ListTileControlAffinity',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'leading': $ListTileControlAffinity.wrap(ListTileControlAffinity.leading),
     'trailing': $ListTileControlAffinity.wrap(ListTileControlAffinity.trailing),
@@ -191,32 +177,18 @@ class $ListTileStyle implements $Instance {
   /// Compile-time class declaration of [$ListTileStyle]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['list', 'drawer'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/material/list_tile.dart',
-                  'ListTileStyle',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'list': $ListTileStyle.wrap(ListTileStyle.list),
     'drawer': $ListTileStyle.wrap(ListTileStyle.drawer),
@@ -299,32 +271,18 @@ class $ListTileTitleAlignment implements $Instance {
   /// Compile-time class declaration of [$ListTileTitleAlignment]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['threeLine', 'titleHeight', 'top', 'center', 'bottom'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/material/list_tile.dart',
-                  'ListTileTitleAlignment',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'threeLine': $ListTileTitleAlignment.wrap(ListTileTitleAlignment.threeLine),
     'titleHeight': $ListTileTitleAlignment.wrap(

@@ -70,32 +70,18 @@ class $AnimationBehavior implements $Instance {
   /// Compile-time class declaration of [$AnimationBehavior]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['normal', 'preserve'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/animation/animation_controller.dart',
-                  'AnimationBehavior',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'normal': $AnimationBehavior.wrap(AnimationBehavior.normal),
     'preserve': $AnimationBehavior.wrap(AnimationBehavior.preserve),

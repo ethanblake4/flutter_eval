@@ -67,32 +67,18 @@ class $TargetPlatform implements $Instance {
   /// Compile-time class declaration of [$TargetPlatform]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['android', 'fuchsia', 'iOS', 'linux', 'macOS', 'windows'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/foundation/platform.dart',
-                  'TargetPlatform',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'android': $TargetPlatform.wrap(TargetPlatform.android),
     'fuchsia': $TargetPlatform.wrap(TargetPlatform.fuchsia),

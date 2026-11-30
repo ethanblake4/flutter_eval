@@ -46,7 +46,6 @@ import 'package:dart_eval/stdlib/typed_data.dart'
         $DragEndDetails;
 import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
-import 'dart:ui';
 import '../supporting/flutter_gestures_gesture_details.dart';
 import '../sky_engine/ui/geometry.dart';
 import '../sky_engine/ui/pointer.dart';
@@ -82,21 +81,18 @@ class $DragDownDetails implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/gesture_details.dart',
             'PositionedGestureDetails',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -108,32 +104,27 @@ class $DragDownDetails implements $Instance {
             BridgeParameter(
               'globalPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               true,
               defaultValueSource: "Offset.zero",
             ),
-
             BridgeParameter(
               'localPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -143,7 +134,6 @@ class $DragDownDetails implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -152,25 +142,20 @@ class $DragDownDetails implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'globalPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'localPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [DragDownDetails.new] constructor
@@ -265,21 +250,18 @@ class $DragStartDetails implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/gesture_details.dart',
             'PositionedGestureDetails',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -291,53 +273,43 @@ class $DragStartDetails implements $Instance {
             BridgeParameter(
               'globalPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               true,
               defaultValueSource: "Offset.zero",
             ),
-
             BridgeParameter(
               'localPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'sourceTimeStamp',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'kind',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'PointerDeviceKind'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -347,7 +319,6 @@ class $DragStartDetails implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -356,41 +327,32 @@ class $DragStartDetails implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'globalPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'localPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'sourceTimeStamp': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'kind': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [DragStartDetails.new] constructor
@@ -498,21 +460,18 @@ class $DragUpdateDetails implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/gesture_details.dart',
             'PositionedGestureDetails',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -524,70 +483,58 @@ class $DragUpdateDetails implements $Instance {
             BridgeParameter(
               'globalPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               false,
             ),
-
             BridgeParameter(
               'localPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'sourceTimeStamp',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'delta',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               true,
               defaultValueSource: "Offset.zero",
             ),
-
             BridgeParameter(
               'primaryDelta',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'kind',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'PointerDeviceKind'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -597,7 +544,6 @@ class $DragUpdateDetails implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -606,56 +552,43 @@ class $DragUpdateDetails implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'globalPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'localPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'sourceTimeStamp': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'Duration')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'delta': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'primaryDelta': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'kind': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [DragUpdateDetails.new] constructor
@@ -771,21 +704,18 @@ class $DragEndDetails implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/gesture_details.dart',
             'PositionedGestureDetails',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -797,21 +727,19 @@ class $DragEndDetails implements $Instance {
             BridgeParameter(
               'globalPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               true,
               defaultValueSource: "Offset.zero",
             ),
-
             BridgeParameter(
               'localPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'velocity',
               BridgeTypeAnnotation(
@@ -820,33 +748,27 @@ class $DragEndDetails implements $Instance {
                     'package:flutter/src/gestures/velocity_tracker.dart',
                     'Velocity',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Velocity.zero",
             ),
-
             BridgeParameter(
               'primaryVelocity',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -856,7 +778,6 @@ class $DragEndDetails implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -865,23 +786,17 @@ class $DragEndDetails implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'globalPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'localPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'velocity': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -889,22 +804,18 @@ class $DragEndDetails implements $Instance {
               'package:flutter/src/gestures/velocity_tracker.dart',
               'Velocity',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'primaryVelocity': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [DragEndDetails.new] constructor

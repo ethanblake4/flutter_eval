@@ -76,40 +76,35 @@ class $TextPainter implements $Instance {
                     'package:flutter/src/painting/inline_span.dart',
                     'InlineSpan',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textAlign',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextAlign'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextAlign')),
               ),
               true,
               defaultValueSource: "TextAlign.start",
             ),
-
             BridgeParameter(
               'textDirection',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textScaleFactor',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "1.0",
             ),
-
             BridgeParameter(
               'textScaler',
               BridgeTypeAnnotation(
@@ -118,40 +113,35 @@ class $TextPainter implements $Instance {
                     'package:flutter/src/painting/text_scaler.dart',
                     'TextScaler',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "const _UnspecifiedTextScaler()",
             ),
-
             BridgeParameter(
               'maxLines',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'int')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'ellipsis',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'locale',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Locale')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'strutStyle',
               BridgeTypeAnnotation(
@@ -160,13 +150,11 @@ class $TextPainter implements $Instance {
                     'package:flutter/src/painting/strut_style.dart',
                     'StrutStyle',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'textWidthBasis',
               BridgeTypeAnnotation(
@@ -175,31 +163,23 @@ class $TextPainter implements $Instance {
                     'package:flutter/src/painting/text_painter.dart',
                     'TextWidthBasis',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "TextWidthBasis.parent",
             ),
-
             BridgeParameter(
               'textHeightBehavior',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'TextHeightBehavior'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextHeightBehavior')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'layout': BridgeMethodDef(
         BridgeFunctionDef(
@@ -208,30 +188,25 @@ class $TextPainter implements $Instance {
             BridgeParameter(
               'minWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "0.0",
             ),
-
             BridgeParameter(
               'maxWidth',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
               ),
               true,
               defaultValueSource: "double.infinity",
             ),
           ],
-          params: [],
         ),
       ),
-
       'dispose': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
@@ -239,37 +214,27 @@ class $TextPainter implements $Instance {
       'width': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'height': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
-
       'didExceedMaxLines': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           ),
-          namedParams: [],
-          params: [],
         ),
       ),
     },
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [TextPainter.new] constructor

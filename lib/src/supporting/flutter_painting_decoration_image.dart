@@ -58,13 +58,8 @@ class $DecorationImage implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType($type),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
@@ -126,32 +121,18 @@ class $ImageRepeat implements $Instance {
   /// Compile-time class declaration of [$ImageRepeat]
   static const $declaration = BridgeEnumDef(
     $type,
-
     values: ['repeat', 'repeatX', 'repeatY', 'noRepeat'],
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'values': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-            BridgeTypeAnnotation(
-              BridgeTypeRef(
-                BridgeTypeSpec(
-                  'package:flutter/src/painting/decoration_image.dart',
-                  'ImageRepeat',
-                ),
-                [],
-              ),
-            ),
+            BridgeTypeAnnotation($type),
           ]),
         ),
         isStatic: true,
       ),
     },
   );
-
   static final _$values = {
     'repeat': $ImageRepeat.wrap(ImageRepeat.repeat),
     'repeatX': $ImageRepeat.wrap(ImageRepeat.repeatX),

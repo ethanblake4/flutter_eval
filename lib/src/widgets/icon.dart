@@ -69,43 +69,36 @@ class $Icon implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatelessWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatelessWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -113,134 +106,6 @@ class $Icon implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [
-            BridgeParameter(
-              'key',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec(
-                    'package:flutter/src/foundation/key.dart',
-                    'Key',
-                  ),
-                  [],
-                ),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'size',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'fill',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'weight',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'grade',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'opticalSize',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'color',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'shadows',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
-                  BridgeTypeAnnotation(
-                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow'), []),
-                  ),
-                ]),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'semanticLabel',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'textDirection',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'applyTextScaling',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'blendMode',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-
-            BridgeParameter(
-              'fontWeight',
-              BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
-                nullable: true,
-              ),
-              true,
-            ),
-          ],
           params: [
             BridgeParameter(
               'icon',
@@ -250,18 +115,130 @@ class $Icon implements $Instance {
                     'package:flutter/src/widgets/icon_data.dart',
                     'IconData',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               false,
             ),
           ],
+          namedParams: [
+            BridgeParameter(
+              'key',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(
+                  BridgeTypeSpec(
+                    'package:flutter/src/foundation/key.dart',
+                    'Key',
+                  ),
+                ),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'size',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'fill',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'weight',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'grade',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'opticalSize',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'color',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'shadows',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
+                  BridgeTypeAnnotation(
+                    BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow')),
+                  ),
+                ]),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'semanticLabel',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'textDirection',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'applyTextScaling',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'blendMode',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode')),
+                nullable: true,
+              ),
+              true,
+            ),
+            BridgeParameter(
+              'fontWeight',
+              BridgeTypeAnnotation(
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight')),
+                nullable: true,
+              ),
+              true,
+            ),
+          ],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'build': BridgeMethodDef(
         BridgeFunctionDef(
@@ -271,10 +248,8 @@ class $Icon implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -284,7 +259,6 @@ class $Icon implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -292,11 +266,9 @@ class $Icon implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -306,7 +278,6 @@ class $Icon implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -315,8 +286,6 @@ class $Icon implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'icon': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -325,115 +294,89 @@ class $Icon implements $Instance {
               'package:flutter/src/widgets/icon_data.dart',
               'IconData',
             ),
-            [],
           ),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'size': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'fill': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'weight': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'grade': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'opticalSize': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'double')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'color': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Color')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'shadows': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(BridgeTypeSpec('dart:core', 'List'), [
             BridgeTypeAnnotation(
-              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow'), []),
+              BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Shadow')),
             ),
           ]),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'semanticLabel': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'textDirection': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextDirection')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'applyTextScaling': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'bool')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'blendMode': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'BlendMode')),
           nullable: true,
         ),
-        isStatic: false,
       ),
-
       'fontWeight': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'FontWeight')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Icon.new] constructor

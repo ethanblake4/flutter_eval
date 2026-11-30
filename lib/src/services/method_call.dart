@@ -66,16 +66,14 @@ class $MethodCall implements $Instance {
       '': BridgeConstructorDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation($type),
-          namedParams: [],
           params: [
             BridgeParameter(
               'method',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
               ),
               false,
             ),
-
             BridgeParameter(
               'arguments',
               BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.dynamic)),
@@ -83,28 +81,20 @@ class $MethodCall implements $Instance {
             ),
           ],
         ),
-        isFactory: false,
       ),
     },
-
-    methods: {},
-    getters: {},
-    setters: {},
     fields: {
       'method': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:core', 'String')),
         ),
-        isStatic: false,
       ),
-
       'arguments': BridgeFieldDef(
         BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.dynamic)),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [MethodCall.new] constructor

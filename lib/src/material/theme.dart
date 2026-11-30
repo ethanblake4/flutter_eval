@@ -82,43 +82,36 @@ class $Theme implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $extends: BridgeTypeRef(
         BridgeTypeSpec(
           'package:flutter/src/widgets/framework.dart',
           'StatelessWidget',
         ),
-        [],
       ),
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'StatelessWidget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/widgets/framework.dart',
             'Widget',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'DiagnosticableTree',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -135,13 +128,11 @@ class $Theme implements $Instance {
                     'package:flutter/src/foundation/key.dart',
                     'Key',
                   ),
-                  [],
                 ),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'data',
               BridgeTypeAnnotation(
@@ -150,12 +141,10 @@ class $Theme implements $Instance {
                     'package:flutter/src/material/theme_data.dart',
                     'ThemeData',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
-
             BridgeParameter(
               'child',
               BridgeTypeAnnotation(
@@ -164,18 +153,14 @@ class $Theme implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'Widget',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'of': BridgeMethodDef(
         BridgeFunctionDef(
@@ -185,10 +170,8 @@ class $Theme implements $Instance {
                 'package:flutter/src/material/theme_data.dart',
                 'ThemeData',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -198,23 +181,19 @@ class $Theme implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'brightnessOf': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness')),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -224,24 +203,20 @@ class $Theme implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'maybeBrightnessOf': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
-            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness'), []),
+            BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Brightness')),
             nullable: true,
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -251,17 +226,14 @@ class $Theme implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
             ),
           ],
         ),
-
         isStatic: true,
       ),
-
       'build': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(
@@ -270,10 +242,8 @@ class $Theme implements $Instance {
                 'package:flutter/src/widgets/framework.dart',
                 'Widget',
               ),
-              [],
             ),
           ),
-          namedParams: [],
           params: [
             BridgeParameter(
               'context',
@@ -283,7 +253,6 @@ class $Theme implements $Instance {
                     'package:flutter/src/widgets/framework.dart',
                     'BuildContext',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -291,11 +260,9 @@ class $Theme implements $Instance {
           ],
         ),
       ),
-
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -305,7 +272,6 @@ class $Theme implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -314,8 +280,6 @@ class $Theme implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'data': BridgeFieldDef(
         BridgeTypeAnnotation(
@@ -324,12 +288,9 @@ class $Theme implements $Instance {
               'package:flutter/src/material/theme_data.dart',
               'ThemeData',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
-
       'child': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -337,14 +298,12 @@ class $Theme implements $Instance {
               'package:flutter/src/widgets/framework.dart',
               'Widget',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [Theme.new] constructor

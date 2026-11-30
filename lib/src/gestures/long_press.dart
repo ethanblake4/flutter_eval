@@ -46,7 +46,6 @@ import 'package:dart_eval/stdlib/typed_data.dart'
         $LongPressEndDetails;
 import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
-import 'dart:ui';
 import '../supporting/flutter_gestures_gesture_details.dart';
 import '../sky_engine/ui/geometry.dart';
 import '../sky_engine/ui/pointer.dart';
@@ -82,21 +81,18 @@ class $LongPressDownDetails implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/gesture_details.dart',
             'PositionedGestureDetails',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -108,44 +104,35 @@ class $LongPressDownDetails implements $Instance {
             BridgeParameter(
               'globalPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               true,
               defaultValueSource: "Offset.zero",
             ),
-
             BridgeParameter(
               'localPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'kind',
               BridgeTypeAnnotation(
-                BridgeTypeRef(
-                  BridgeTypeSpec('dart:ui', 'PointerDeviceKind'),
-                  [],
-                ),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -155,7 +142,6 @@ class $LongPressDownDetails implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -164,33 +150,26 @@ class $LongPressDownDetails implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'globalPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'localPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'kind': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'PointerDeviceKind')),
           nullable: true,
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [LongPressDownDetails.new] constructor
@@ -289,21 +268,18 @@ class $LongPressStartDetails implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/gesture_details.dart',
             'PositionedGestureDetails',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -315,32 +291,27 @@ class $LongPressStartDetails implements $Instance {
             BridgeParameter(
               'globalPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               true,
               defaultValueSource: "Offset.zero",
             ),
-
             BridgeParameter(
               'localPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -350,7 +321,6 @@ class $LongPressStartDetails implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -359,25 +329,20 @@ class $LongPressStartDetails implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'globalPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'localPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [LongPressStartDetails.new] constructor
@@ -472,21 +437,18 @@ class $LongPressMoveUpdateDetails implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/gesture_details.dart',
             'PositionedGestureDetails',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -498,50 +460,43 @@ class $LongPressMoveUpdateDetails implements $Instance {
             BridgeParameter(
               'globalPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               true,
               defaultValueSource: "Offset.zero",
             ),
-
             BridgeParameter(
               'localPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'offsetFromOrigin',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               true,
               defaultValueSource: "Offset.zero",
             ),
-
             BridgeParameter(
               'localOffsetFromOrigin',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
                 nullable: true,
               ),
               true,
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -551,7 +506,6 @@ class $LongPressMoveUpdateDetails implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -560,39 +514,30 @@ class $LongPressMoveUpdateDetails implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'globalPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'localPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'offsetFromOrigin': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'localOffsetFromOrigin': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [LongPressMoveUpdateDetails.new] constructor
@@ -700,21 +645,18 @@ class $LongPressEndDetails implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
       $implements: [
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/gestures/gesture_details.dart',
             'PositionedGestureDetails',
           ),
-          [],
         ),
         BridgeTypeRef(
           BridgeTypeSpec(
             'package:flutter/src/foundation/diagnostics.dart',
             'Diagnosticable',
           ),
-          [],
         ),
       ],
     ),
@@ -726,21 +668,19 @@ class $LongPressEndDetails implements $Instance {
             BridgeParameter(
               'globalPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
               ),
               true,
               defaultValueSource: "Offset.zero",
             ),
-
             BridgeParameter(
               'localPosition',
               BridgeTypeAnnotation(
-                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+                BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
                 nullable: true,
               ),
               true,
             ),
-
             BridgeParameter(
               'velocity',
               BridgeTypeAnnotation(
@@ -749,24 +689,19 @@ class $LongPressEndDetails implements $Instance {
                     'package:flutter/src/gestures/velocity_tracker.dart',
                     'Velocity',
                   ),
-                  [],
                 ),
               ),
               true,
               defaultValueSource: "Velocity.zero",
             ),
           ],
-          params: [],
         ),
-        isFactory: false,
       ),
     },
-
     methods: {
       'debugFillProperties': BridgeMethodDef(
         BridgeFunctionDef(
           returns: BridgeTypeAnnotation(BridgeTypeRef(CoreTypes.voidType)),
-          namedParams: [],
           params: [
             BridgeParameter(
               'properties',
@@ -776,7 +711,6 @@ class $LongPressEndDetails implements $Instance {
                     'package:flutter/src/foundation/diagnostics.dart',
                     'DiagnosticPropertiesBuilder',
                   ),
-                  [],
                 ),
               ),
               false,
@@ -785,23 +719,17 @@ class $LongPressEndDetails implements $Instance {
         ),
       ),
     },
-    getters: {},
-    setters: {},
     fields: {
       'globalPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'localPosition': BridgeFieldDef(
         BridgeTypeAnnotation(
-          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset'), []),
+          BridgeTypeRef(BridgeTypeSpec('dart:ui', 'Offset')),
         ),
-        isStatic: false,
       ),
-
       'velocity': BridgeFieldDef(
         BridgeTypeAnnotation(
           BridgeTypeRef(
@@ -809,14 +737,12 @@ class $LongPressEndDetails implements $Instance {
               'package:flutter/src/gestures/velocity_tracker.dart',
               'Velocity',
             ),
-            [],
           ),
         ),
-        isStatic: false,
       ),
     },
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   /// Wrapper for the [LongPressEndDetails.new] constructor

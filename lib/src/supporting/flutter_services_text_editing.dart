@@ -56,19 +56,12 @@ class $TextSelection implements $Instance {
   static const $declaration = BridgeClassDef(
     BridgeClassType(
       $type,
-
-      $extends: BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextRange'), []),
-
-      $implements: [BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextRange'), [])],
+      $extends: BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextRange')),
+      $implements: [BridgeTypeRef(BridgeTypeSpec('dart:ui', 'TextRange'))],
     ),
     constructors: {},
-
-    methods: {},
-    getters: {},
-    setters: {},
-    fields: {},
-    wrap: true,
     bridge: false,
+    wrap: true,
   );
 
   final $Instance _superclass;
