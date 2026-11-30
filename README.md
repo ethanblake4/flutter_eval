@@ -255,18 +255,18 @@ See [`.dart_eval/bindgen.yaml`](.dart_eval/bindgen.yaml) for the complete list o
 
 ## App size measurements
 
-| App | `arm64-v8a` Split APK | Combined APK (3 ABIs) |
-| --- | --- | --- |
-| Flutter Counter (baseline) | 14.8 MB | 42.1 MB |
-| with `EvalWidget` / `RuntimeWidget` | 25.8 MB (+11.0 MB) | 75.5 MB (+33.4 MB) |
-| with `CompilerWidget` | 30.2 MB (+15.4 MB) | 88.7 MB (+46.6 MB) |
+Measured on Flutter 3.47.0 with `flutter_eval` v1.0.1 (`flutter build apk --release --no-tree-shake-icons`):
 
-These measurements were taken with `flutter_eval` v1.0.1 and Flutter 3.47.0 (`flutter build apk --release --no-tree-shake-icons`). They do not include an EVC bytecode file, which is typically 20–100 KB (or 6–30 KB gzipped) and can be downloaded at runtime rather than bundled with the app.
+| App | Baseline (`arm64-v8a`) | with `EvalWidget` / `RuntimeWidget` | with `CompilerWidget` |
+| --- | --- | --- | --- |
+| [Material 3 Demo](https://github.com/flutter/samples/tree/main/material_3_demo) | 18.3 MB | 28.3 MB (+10.0 MB) | 32.7 MB (+14.4 MB) |
+| Flutter Counter | 14.8 MB | 25.8 MB (+11.0 MB) | 30.2 MB (+15.4 MB) |
+
+These sizes are for single-ABI `arm64-v8a` split APKs, which reflect typical Play Store / App Store downloads (combined 3-ABI APKs are ~3x larger: 53.0 MB → 83.0 MB / 96.2 MB for Material 3 Demo). They do not include an EVC bytecode file, which is typically 20–100 KB (or 6–30 KB gzipped) and can be downloaded at runtime rather than bundled with the app.
 
 Notes:
 - `EvalWidget` and `RuntimeWidget` tree-shake the `dart_eval` compiler out of release builds; `CompilerWidget` includes the compiler and `package:analyzer` for on-device compilation.
 - Release builds using `flutter_eval` currently require `--no-tree-shake-icons` due to dynamic `IconData` construction, which accounts for ~1.6 MB of the APK size increase (the full `MaterialIcons-Regular.otf` font).
-- Play Store / App Store installs deliver a single architecture (comparable to the `arm64-v8a` split APK column).
 
 ## Advanced usage
 
